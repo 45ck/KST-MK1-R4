@@ -1,0 +1,64 @@
+{
+  "review": {
+    "wearer_combined": {
+      "samples": 256,
+      "original_median": 59.0,
+      "candidate_median": 37.0,
+      "median_delta": -22.0,
+      "original_max": 66,
+      "candidate_max": 45,
+      "min_delta": -23,
+      "max_delta": -21,
+      "introduced": 0,
+      "removed": 5644,
+      "samples_with_introductions": 0,
+      "samples_with_fewer": 256,
+      "samples_with_no_candidate_contact": 0
+    },
+    "wearer_offset": {
+      "samples": 256,
+      "original_median": 68.0,
+      "candidate_median": 58.0,
+      "median_delta": -8.0,
+      "original_max": 85,
+      "candidate_max": 78,
+      "min_delta": -23,
+      "max_delta": -3,
+      "introduced": 0,
+      "removed": 2341,
+      "samples_with_introductions": 0,
+      "samples_with_fewer": 256,
+      "samples_with_no_candidate_contact": 0
+    },
+    "equipment_combined": {
+      "samples": 256,
+      "original_median": 125.0,
+      "candidate_median": 120.0,
+      "median_delta": -4.0,
+      "original_max": 135,
+      "candidate_max": 131,
+      "min_delta": -6,
+      "max_delta": -4,
+      "introduced": 0,
+      "removed": 1097,
+      "samples_with_introductions": 0,
+      "samples_with_fewer": 256,
+      "samples_with_no_candidate_contact": 0
+    },
+    "equipment_offset": {
+      "samples": 256,
+      "original_median": 128.0,
+      "candidate_median": 123.0,
+      "median_delta": -5.0,
+      "original_max": 128,
+      "candidate_max": 123,
+      "min_delta": -5,
+      "max_delta": -5,
+      "introduced": 0,
+      "removed": 1280,
+      "samples_with_introductions": 0,
+      "samples_with_fewer": 256,
+      "samples_with_no_candidate_contact": 0
+    }
+  }
+}

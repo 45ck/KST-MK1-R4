@@ -1,0 +1,119 @@
+{
+  "scope": "Off-body teaching diagram and fictional animation timeline only. No physical or protective performance is simulated.",
+  "run": "v24.24.0",
+  "baseline": {
+    "linkage": {
+      "tests": 20417,
+      "mutant": "Constant arm rejected by deadCentre",
+      "dataChecks": "Force cross product, perpendicular projection, angular work integral",
+      "maxWorkError_mJ": 0.000003558054658014953,
+      "layout": "Diagram margins and graph marker bounds checked",
+      "mockControls": "Play, pause, resume, complete, reset, zero pressure",
+      "baseline": {
+        "length": 72.11102550927978,
+        "lever": 33.28201177351375,
+        "travel": 19.195999287987974,
+        "volume": 1.9195999287987973,
+        "force": 0.4,
+        "torque": 13.312804709405501,
+        "work": 7.678399715195189,
+        "bx": 282,
+        "by": 266,
+        "x": 248.76923076923077,
+        "y": 216.15384615384613,
+        "rotation": 56.309932474020215
+      }
+    },
+    "energy": {
+      "test": "testEfficiencyPenalty",
+      "mutantRejected": true,
+      "independentCases": 972,
+      "invalidInputsRejected": 7,
+      "uiWithMockControls": "changed efficiency, shortfall, reset passed",
+      "baseline": {
+        "capacity": 1440,
+        "held": 288,
+        "available": 1152,
+        "input": 1000,
+        "waste": 200,
+        "minutes": 69.12,
+        "draw": 1000,
+        "required": 1000,
+        "work": 800,
+        "heat": 200,
+        "margin": 152
+      }
+    },
+    "field": {
+      "samples": 1201,
+      "level_step": 0.013634861006764032,
+      "finite_path_points": 102282,
+      "retained_field_mutant_rejected": true,
+      "pilot_stationary": true,
+      "scope": "Camera, curve generation and transforms only. No protective simulation."
+    }
+  },
+  "linkage": {
+    "pairs": 40817,
+    "maxAbsoluteErrors": {
+      "length": 2.842170943040401e-14,
+      "force": 1.1102230246251565e-16,
+      "torque": 1.7763568394002505e-14,
+      "travel": 4.263256414560601e-14,
+      "volume": 3.552713678800501e-15,
+      "work": 3.552713678800501e-14
+    },
+    "maxIdeal_mNm": 31.4233761939829,
+    "angleStep_deg": 0.05,
+    "pressureStep_kPa": 0.5
+  },
+  "history": {
+    "frames": 1201,
+    "setting_kPa": [
+      2,
+      6
+    ],
+    "switchTime_s": 6,
+    "work_mJ": 14.545803207416267,
+    "angularIntegral_mJ": 14.545801940703011,
+    "constant6_mJ": 28.25098426722491,
+    "overstatement_pct": 94.2208612640997
+  },
+  "controller": {
+    "states": 3602,
+    "events": 22,
+    "edges": 79244,
+    "resetEdges": 3602
+  },
+  "negativeControls": {
+    "factorOfTen": true,
+    "constantSettingAsHistory": true,
+    "stalenessMutation": {
+      "counterexample": [
+        "play",
+        "stale"
+      ],
+      "expected": [
+        "fault",
+        0
+      ],
+      "observed": {
+        "mode": "playing",
+        "frame": 1
+      }
+    }
+  },
+  "sha256": {
+    "camera-bounds.json": "31e84fd8fee63ac834d0de683584fd938ddd20001070628dd2e63780fc5f3755",
+    "field-test.cjs": "e16cd2f04bd0e5e1bd758987f43db6cf880f65f136cb064577a48dc90d511f57",
+    "field.js": "82d4af4b9a548b02faf3ec3dd42ff5017fef8a402fdc3a557f015bf42fcf04fb",
+    "linkage-test.cjs": "c4ccd9e9e182c641c9af300428c476632a9ea0182cf784631851709a79aac196",
+    "linkage.html": "1f00796f8296d1b1756de301672556a168d8c1877dcf51ce4b6a615009e0d6c2",
+    "linkage.js": "87835cdd334628140208343fa259166bb45cea3afd0e274ac923fecacb785919",
+    "scene.js": "a502b1b6316448898df4245606c82f3317a90c793ba7d85295eeb7936e269295",
+    "../viewer/render.js": "43164824f7c0283efe8e98800330674869f3d447e1a2cbdbe86eea79dd5f58de",
+    "../power/original/energy-test.cjs": "d120ae1add3b79810b98e8fa44e11c171e4b02267f66c4789dd6062b8a705494",
+    "../power/original/energy.js": "2a8f789c9605512999397b7dbfb26967143a9403ddc7d04489502a90d6925af8",
+    "../power/original/reality.html": "62a42c8571f80db8026fb9c2d330307de04c8fccc921994cedf2e6d39f3e6e0f"
+  }
+}

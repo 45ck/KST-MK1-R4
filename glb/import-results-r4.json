@@ -1,0 +1,15 @@
+{
+  "blender": "4.3.2",
+  "file": "Kestrel-HX-R4.glb",
+  "sha256": "059b2a670909a93ff78ac9caa5f7ea78d0981eb2a7a881e8f2d38192c71edd9d",
+  "objects": 74,
+  "triangles": 56432,
+  "actions": 0,
+  "groups_per_material": {
+    "wearer": 12,
+    "frame": 22,
+    "shell": 34,
+    "helmet": 6
+  },
+  "status": "PASS"
+}

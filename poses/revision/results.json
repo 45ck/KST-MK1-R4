@@ -1,0 +1,281 @@
+{
+  "sha256": "07dde9cf37f2acbadc1f3d3803bc0fd70aee660c1e724894067a9c77bbe67dcd",
+  "source_matches_reference": false,
+  "python_fcl": "0.7.0.11",
+  "numpy": "2.3.5",
+  "states_including_rest": 112,
+  "rest_wearer_pairs": 11,
+  "rest_equipment_pairs": 134,
+  "strict_original_additional_contacts": [],
+  "unique_wearer_pairs_across_all_poses": 92,
+  "unique_equipment_pairs_across_all_poses": 144,
+  "new_distinct_wearer_pairs": 81,
+  "new_distinct_equipment_pairs": 10,
+  "motion_poses": 81,
+  "motion_poses_with_new_wearer_pairs": 56,
+  "states_with_new_wearer_pairs": 81,
+  "states_with_new_equipment_pairs": 43,
+  "worst_wearer_pose": {
+    "pose": "P090",
+    "family": "registration_x",
+    "setting": -20,
+    "right_forward_deg": 0,
+    "left_forward_deg": 0,
+    "bend_deg": 0,
+    "lateral_deg": 0,
+    "dx_mm": -20,
+    "dy_mm": 0,
+    "dz_mm": 0,
+    "wearer_pairs": 62,
+    "new_wearer_pairs": 51,
+    "cleared_wearer_pairs": 0,
+    "equipment_pairs": 134,
+    "new_equipment_pairs": 0,
+    "cleared_equipment_pairs": 0,
+    "fcl_queries": 744,
+    "reused_unchanged_pairs": 1891
+  },
+  "worst_new_wearer_pose": {
+    "pose": "P090",
+    "family": "registration_x",
+    "setting": -20,
+    "right_forward_deg": 0,
+    "left_forward_deg": 0,
+    "bend_deg": 0,
+    "lateral_deg": 0,
+    "dx_mm": -20,
+    "dy_mm": 0,
+    "dz_mm": 0,
+    "wearer_pairs": 62,
+    "new_wearer_pairs": 51,
+    "cleared_wearer_pairs": 0,
+    "equipment_pairs": 134,
+    "new_equipment_pairs": 0,
+    "cleared_equipment_pairs": 0,
+    "fcl_queries": 744,
+    "reused_unchanged_pairs": 1891
+  },
+  "families": {
+    "forward": {
+      "states": 18,
+      "wearer_new_states": 17,
+      "equipment_new_states": 13,
+      "peak_new_wearer_pairs": 7,
+      "peak_new_equipment_pairs": 4,
+      "first_wearer": {
+        "pose": "P002",
+        "value": 10,
+        "new_pairs": [
+          [
+            5,
+            36
+          ],
+          [
+            9,
+            39
+          ]
+        ]
+      },
+      "first_equipment": {
+        "pose": "P002",
+        "value": 10,
+        "new_pairs": [
+          [
+            35,
+            50
+          ],
+          [
+            38,
+            54
+          ]
+        ]
+      }
+    },
+    "bend": {
+      "states": 22,
+      "wearer_new_states": 10,
+      "equipment_new_states": 10,
+      "peak_new_wearer_pairs": 6,
+      "peak_new_equipment_pairs": 6,
+      "first_wearer": {
+        "pose": "P031",
+        "value": 65,
+        "new_pairs": [
+          [
+            5,
+            52
+          ],
+          [
+            9,
+            56
+          ]
+        ]
+      },
+      "first_equipment": {
+        "pose": "P031",
+        "value": 65,
+        "new_pairs": [
+          [
+            20,
+            52
+          ],
+          [
+            28,
+            56
+          ],
+          [
+            50,
+            52
+          ],
+          [
+            54,
+            56
+          ]
+        ]
+      }
+    },
+    "side": {
+      "states": 14,
+      "wearer_new_states": 5,
+      "equipment_new_states": 0,
+      "peak_new_wearer_pairs": 2,
+      "peak_new_equipment_pairs": 0,
+      "first_wearer": {
+        "pose": "P046",
+        "value": 30,
+        "new_pairs": [
+          [
+            1,
+            19
+          ]
+        ]
+      }
+    },
+    "opposed": {
+      "states": 12,
+      "wearer_new_states": 10,
+      "equipment_new_states": 10,
+      "peak_new_wearer_pairs": 6,
+      "peak_new_equipment_pairs": 1,
+      "first_wearer": {
+        "pose": "P057",
+        "value": -10,
+        "new_pairs": [
+          [
+            1,
+            50
+          ],
+          [
+            9,
+            39
+          ]
+        ]
+      },
+      "first_equipment": {
+        "pose": "P057",
+        "value": -10,
+        "new_pairs": [
+          [
+            38,
+            54
+          ]
+        ]
+      }
+    },
+    "reach": {
+      "states": 15,
+      "wearer_new_states": 14,
+      "equipment_new_states": 10,
+      "peak_new_wearer_pairs": 8,
+      "peak_new_equipment_pairs": 8,
+      "first_wearer": {
+        "pose": "P068",
+        "value": 10,
+        "new_pairs": [
+          [
+            5,
+            36
+          ],
+          [
+            9,
+            39
+          ]
+        ]
+      },
+      "first_equipment": {
+        "pose": "P068",
+        "value": 10,
+        "new_pairs": [
+          [
+            35,
+            50
+          ],
+          [
+            38,
+            54
+          ]
+        ]
+      }
+    },
+    "registration_x": {
+      "states": 10,
+      "wearer_new_states": 9,
+      "equipment_new_states": 0,
+      "peak_new_wearer_pairs": 51,
+      "peak_new_equipment_pairs": 0,
+      "first_wearer": {
+        "pose": "P083",
+        "value": 1,
+        "new_pairs": [
+          [
+            1,
+            23
+          ]
+        ]
+      }
+    },
+    "registration_y": {
+      "states": 10,
+      "wearer_new_states": 10,
+      "equipment_new_states": 0,
+      "peak_new_wearer_pairs": 51,
+      "peak_new_equipment_pairs": 0,
+      "first_wearer": {
+        "pose": "P092",
+        "value": -1,
+        "new_pairs": [
+          [
+            9,
+            27
+          ]
+        ]
+      }
+    },
+    "registration_z": {
+      "states": 10,
+      "wearer_new_states": 6,
+      "equipment_new_states": 0,
+      "peak_new_wearer_pairs": 31,
+      "peak_new_equipment_pairs": 0,
+      "first_wearer": {
+        "pose": "P104",
+        "value": -2,
+        "new_pairs": [
+          [
+            2,
+            69
+          ]
+        ]
+      }
+    }
+  },
+  "checks": [
+    "planted crossing rejected",
+    "translated original clear",
+    "tangent counted separately",
+    "reset replays all 2,635 original pairs",
+    "global registration leaves equipment pair set unchanged",
+    "orthogonal rotations and stationary hinge centres"
+  ],
+  "scope": "Display geometry only. FCL triangle contacts include tangencies. Existing and new pairs count once each. They do not imply penetration, damage, fit or human capability. Full containment, simultaneous intermediate positions and forces are outside this test."
+}

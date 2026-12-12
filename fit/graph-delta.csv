@@ -1,0 +1,876 @@
+﻿variant,action,island_A,group_A,name_A,island_B,group_B,name_B
+revision,added,12,13,Dorsal spine,21,13,Dorsal spine
+revision,added,13,13,Dorsal spine,21,13,Dorsal spine
+revision,added,14,13,Dorsal spine,21,13,Dorsal spine
+revision,added,15,13,Dorsal spine,21,13,Dorsal spine
+revision,added,16,13,Dorsal spine,21,13,Dorsal spine
+revision,added,17,13,Dorsal spine,21,13,Dorsal spine
+revision,added,18,13,Dorsal spine,21,13,Dorsal spine
+revision,added,19,13,Dorsal spine,21,13,Dorsal spine
+revision,added,20,13,Dorsal spine,21,13,Dorsal spine
+revision,added,21,13,Dorsal spine,72,16,Pack cradle
+revision,added,25,14,Chest harness,29,14,Chest harness
+revision,added,25,14,Chest harness,38,14,Chest harness
+revision,added,25,14,Chest harness,39,14,Chest harness
+revision,added,25,14,Chest harness,48,14,Chest harness
+revision,added,25,14,Chest harness,49,14,Chest harness
+revision,added,25,14,Chest harness,53,14,Chest harness
+revision,added,25,14,Chest harness,350,42,Abdominal segment 1
+revision,added,25,14,Chest harness,355,43,Abdominal segment 2
+revision,added,26,14,Chest harness,292,35,Right chest shell
+revision,added,27,14,Chest harness,355,43,Abdominal segment 2
+revision,added,29,14,Chest harness,349,42,Abdominal segment 1
+revision,added,32,14,Chest harness,37,14,Chest harness
+revision,added,33,14,Chest harness,293,35,Right chest shell
+revision,added,37,14,Chest harness,354,43,Abdominal segment 2
+revision,added,40,14,Chest harness,293,35,Right chest shell
+revision,added,40,14,Chest harness,351,42,Abdominal segment 1
+revision,added,47,14,Chest harness,51,14,Chest harness
+revision,added,47,14,Chest harness,354,43,Abdominal segment 2
+revision,added,50,14,Chest harness,317,38,Left chest shell
+revision,added,50,14,Chest harness,353,42,Abdominal segment 1
+revision,added,52,14,Chest harness,317,38,Left chest shell
+revision,added,53,14,Chest harness,349,42,Abdominal segment 1
+revision,added,53,14,Chest harness,354,43,Abdominal segment 2
+revision,added,59,14,Chest harness,316,38,Left chest shell
+revision,added,60,15,Pelvic girdle,63,15,Pelvic girdle
+revision,added,60,15,Pelvic girdle,64,15,Pelvic girdle
+revision,added,60,15,Pelvic girdle,68,15,Pelvic girdle
+revision,added,61,15,Pelvic girdle,359,44,Abdominal segment 3
+revision,added,61,15,Pelvic girdle,365,45,Abdominal segment 4
+revision,added,63,15,Pelvic girdle,369,46,Pelvic arch
+revision,added,64,15,Pelvic girdle,369,46,Pelvic arch
+revision,added,68,15,Pelvic girdle,369,46,Pelvic arch
+revision,added,126,19,Right shoulder rocker,141,20,Right upper-arm strut
+revision,added,138,20,Right upper-arm strut,396,50,Right bicep shell
+revision,added,140,20,Right upper-arm strut,292,35,Right chest shell
+revision,added,140,20,Right upper-arm strut,393,50,Right bicep shell
+revision,added,140,20,Right upper-arm strut,396,50,Right bicep shell
+revision,added,144,21,Right elbow and forearm,407,51,Right elbow bezel
+revision,added,146,21,Right elbow and forearm,409,52,Right forearm shell
+revision,added,148,21,Right elbow and forearm,408,52,Right forearm shell
+revision,added,154,21,Right elbow and forearm,410,52,Right forearm shell
+revision,added,166,23,Right hip ring,179,24,Right thigh cylinder
+revision,added,180,24,Right thigh cylinder,471,57,Right thigh shell
+revision,added,181,24,Right thigh cylinder,257,32,Left thigh cylinder
+revision,added,181,24,Right thigh cylinder,470,57,Right thigh shell
+revision,added,181,24,Right thigh cylinder,471,57,Right thigh shell
+revision,added,183,25,Right knee and shin,185,25,Right knee and shin
+revision,added,183,25,Right knee and shin,511,62,Right boot
+revision,added,185,25,Right knee and shin,511,62,Right boot
+revision,added,195,25,Right knee and shin,499,60,Right shin shell
+revision,added,203,26,Right ankle stirrup,206,26,Right ankle stirrup
+revision,added,206,26,Right ankle stirrup,498,60,Right shin shell
+revision,added,206,26,Right ankle stirrup,507,61,Right ankle cuff
+revision,added,206,26,Right ankle stirrup,513,62,Right boot
+revision,added,211,27,Left shoulder rocker,220,28,Left upper-arm strut
+revision,added,217,28,Left upper-arm strut,316,38,Left chest shell
+revision,added,217,28,Left upper-arm strut,435,54,Left bicep shell
+revision,added,217,28,Left upper-arm strut,436,54,Left bicep shell
+revision,added,218,28,Left upper-arm strut,436,54,Left bicep shell
+revision,added,227,29,Left elbow and forearm,451,56,Left forearm shell
+revision,added,229,29,Left elbow and forearm,450,56,Left forearm shell
+revision,added,231,29,Left elbow and forearm,445,55,Left elbow bezel
+revision,added,232,29,Left elbow and forearm,454,56,Left forearm shell
+revision,added,251,31,Left hip ring,263,32,Left thigh cylinder
+revision,added,257,32,Left thigh cylinder,519,63,Left thigh shell
+revision,added,257,32,Left thigh cylinder,521,63,Left thigh shell
+revision,added,258,32,Left thigh cylinder,519,63,Left thigh shell
+revision,added,261,32,Left thigh cylinder,524,63,Left thigh shell
+revision,added,267,33,Left knee and shin,547,66,Left shin shell
+revision,added,270,33,Left knee and shin,274,33,Left knee and shin
+revision,added,270,33,Left knee and shin,564,68,Left boot
+revision,added,274,33,Left knee and shin,564,68,Left boot
+revision,added,281,34,Left ankle stirrup,546,66,Left shin shell
+revision,added,281,34,Left ankle stirrup,560,67,Left ankle cuff
+revision,added,281,34,Left ankle stirrup,566,68,Left boot
+revision,added,294,35,Right chest shell,388,49,Right shoulder dome
+revision,added,297,35,Right chest shell,385,49,Right shoulder dome
+revision,added,318,38,Left chest shell,424,53,Left shoulder dome
+revision,added,319,38,Left chest shell,425,53,Left shoulder dome
+revision,added,405,51,Right elbow bezel,407,51,Right elbow bezel
+revision,added,445,55,Left elbow bezel,447,55,Left elbow bezel
+revision,added,492,60,Right shin shell,511,62,Right boot
+revision,added,498,60,Right shin shell,507,61,Right ankle cuff
+revision,added,506,61,Right ankle cuff,511,62,Right boot
+revision,added,506,61,Right ankle cuff,514,62,Right boot
+revision,added,508,62,Right boot,510,62,Right boot
+revision,added,545,66,Left shin shell,564,68,Left boot
+revision,added,546,66,Left shin shell,560,67,Left ankle cuff
+revision,added,559,67,Left ankle cuff,564,68,Left boot
+revision,added,559,67,Left ankle cuff,567,68,Left boot
+revision,added,561,68,Left boot,563,68,Left boot
+revision,lost,21,13,Dorsal spine,25,14,Chest harness
+revision,lost,21,13,Dorsal spine,27,14,Chest harness
+revision,lost,21,13,Dorsal spine,61,15,Pelvic girdle
+revision,lost,28,14,Chest harness,31,14,Chest harness
+revision,lost,30,14,Chest harness,31,14,Chest harness
+revision,lost,31,14,Chest harness,388,49,Right shoulder dome
+revision,lost,32,14,Chest harness,313,37,Right side ribs
+revision,lost,51,14,Chest harness,338,40,Left side ribs
+revision,lost,56,14,Chest harness,58,14,Chest harness
+revision,lost,57,14,Chest harness,58,14,Chest harness
+revision,lost,58,14,Chest harness,425,53,Left shoulder dome
+revision,lost,60,15,Pelvic girdle,364,45,Abdominal segment 4
+revision,lost,126,19,Right shoulder rocker,132,19,Right shoulder rocker
+revision,lost,135,20,Right upper-arm strut,141,20,Right upper-arm strut
+revision,lost,136,20,Right upper-arm strut,138,20,Right upper-arm strut
+revision,lost,203,26,Right ankle stirrup,207,26,Right ankle stirrup
+revision,lost,209,27,Left shoulder rocker,211,27,Left shoulder rocker
+revision,lost,218,28,Left upper-arm strut,219,28,Left upper-arm strut
+revision,lost,220,28,Left upper-arm strut,221,28,Left upper-arm strut
+revision,lost,228,29,Left elbow and forearm,242,30,Left wrist cuff
+revision,lost,282,34,Left ankle stirrup,283,34,Left ankle stirrup
+revision,lost,310,37,Right side ribs,393,50,Right bicep shell
+revision,lost,342,40,Left side ribs,435,54,Left bicep shell
+uniform,added,3,13,Dorsal spine,60,15,Pelvic girdle
+uniform,added,12,13,Dorsal spine,21,13,Dorsal spine
+uniform,added,13,13,Dorsal spine,21,13,Dorsal spine
+uniform,added,14,13,Dorsal spine,21,13,Dorsal spine
+uniform,added,15,13,Dorsal spine,21,13,Dorsal spine
+uniform,added,16,13,Dorsal spine,21,13,Dorsal spine
+uniform,added,17,13,Dorsal spine,21,13,Dorsal spine
+uniform,added,18,13,Dorsal spine,21,13,Dorsal spine
+uniform,added,19,13,Dorsal spine,21,13,Dorsal spine
+uniform,added,20,13,Dorsal spine,21,13,Dorsal spine
+uniform,added,21,13,Dorsal spine,71,16,Pack cradle
+uniform,added,21,13,Dorsal spine,72,16,Pack cradle
+uniform,added,25,14,Chest harness,29,14,Chest harness
+uniform,added,25,14,Chest harness,38,14,Chest harness
+uniform,added,25,14,Chest harness,39,14,Chest harness
+uniform,added,25,14,Chest harness,48,14,Chest harness
+uniform,added,25,14,Chest harness,49,14,Chest harness
+uniform,added,25,14,Chest harness,53,14,Chest harness
+uniform,added,25,14,Chest harness,138,20,Right upper-arm strut
+uniform,added,25,14,Chest harness,218,28,Left upper-arm strut
+uniform,added,25,14,Chest harness,350,42,Abdominal segment 1
+uniform,added,25,14,Chest harness,355,43,Abdominal segment 2
+uniform,added,25,14,Chest harness,396,50,Right bicep shell
+uniform,added,25,14,Chest harness,436,54,Left bicep shell
+uniform,added,27,14,Chest harness,29,14,Chest harness
+uniform,added,27,14,Chest harness,37,14,Chest harness
+uniform,added,27,14,Chest harness,47,14,Chest harness
+uniform,added,27,14,Chest harness,53,14,Chest harness
+uniform,added,27,14,Chest harness,355,43,Abdominal segment 2
+uniform,added,28,14,Chest harness,293,35,Right chest shell
+uniform,added,28,14,Chest harness,294,35,Right chest shell
+uniform,added,28,14,Chest harness,308,36,Right collar arc
+uniform,added,29,14,Chest harness,349,42,Abdominal segment 1
+uniform,added,32,14,Chest harness,37,14,Chest harness
+uniform,added,32,14,Chest harness,61,15,Pelvic girdle
+uniform,added,32,14,Chest harness,356,43,Abdominal segment 2
+uniform,added,32,14,Chest harness,365,45,Abdominal segment 4
+uniform,added,33,14,Chest harness,36,14,Chest harness
+uniform,added,33,14,Chest harness,41,14,Chest harness
+uniform,added,33,14,Chest harness,293,35,Right chest shell
+uniform,added,35,14,Chest harness,297,35,Right chest shell
+uniform,added,36,14,Chest harness,40,14,Chest harness
+uniform,added,36,14,Chest harness,349,42,Abdominal segment 1
+uniform,added,37,14,Chest harness,354,43,Abdominal segment 2
+uniform,added,40,14,Chest harness,293,35,Right chest shell
+uniform,added,40,14,Chest harness,351,42,Abdominal segment 1
+uniform,added,42,14,Chest harness,295,35,Right chest shell
+uniform,added,42,14,Chest harness,297,35,Right chest shell
+uniform,added,42,14,Chest harness,318,38,Left chest shell
+uniform,added,42,14,Chest harness,325,38,Left chest shell
+uniform,added,43,14,Chest harness,351,42,Abdominal segment 1
+uniform,added,43,14,Chest harness,353,42,Abdominal segment 1
+uniform,added,45,14,Chest harness,318,38,Left chest shell
+uniform,added,46,14,Chest harness,50,14,Chest harness
+uniform,added,46,14,Chest harness,52,14,Chest harness
+uniform,added,46,14,Chest harness,349,42,Abdominal segment 1
+uniform,added,47,14,Chest harness,51,14,Chest harness
+uniform,added,47,14,Chest harness,354,43,Abdominal segment 2
+uniform,added,50,14,Chest harness,317,38,Left chest shell
+uniform,added,50,14,Chest harness,353,42,Abdominal segment 1
+uniform,added,51,14,Chest harness,61,15,Pelvic girdle
+uniform,added,51,14,Chest harness,358,43,Abdominal segment 2
+uniform,added,51,14,Chest harness,365,45,Abdominal segment 4
+uniform,added,52,14,Chest harness,55,14,Chest harness
+uniform,added,52,14,Chest harness,317,38,Left chest shell
+uniform,added,52,14,Chest harness,325,38,Left chest shell
+uniform,added,53,14,Chest harness,349,42,Abdominal segment 1
+uniform,added,53,14,Chest harness,354,43,Abdominal segment 2
+uniform,added,57,14,Chest harness,317,38,Left chest shell
+uniform,added,57,14,Chest harness,319,38,Left chest shell
+uniform,added,57,14,Chest harness,335,39,Left collar arc
+uniform,added,60,15,Pelvic girdle,64,15,Pelvic girdle
+uniform,added,60,15,Pelvic girdle,99,18,Pump housing
+uniform,added,60,15,Pelvic girdle,119,18,Pump housing
+uniform,added,61,15,Pelvic girdle,63,15,Pelvic girdle
+uniform,added,61,15,Pelvic girdle,64,15,Pelvic girdle
+uniform,added,61,15,Pelvic girdle,68,15,Pelvic girdle
+uniform,added,61,15,Pelvic girdle,171,23,Right hip ring
+uniform,added,61,15,Pelvic girdle,250,31,Left hip ring
+uniform,added,61,15,Pelvic girdle,314,37,Right side ribs
+uniform,added,61,15,Pelvic girdle,340,40,Left side ribs
+uniform,added,61,15,Pelvic girdle,359,44,Abdominal segment 3
+uniform,added,61,15,Pelvic girdle,365,45,Abdominal segment 4
+uniform,added,62,15,Pelvic girdle,371,46,Pelvic arch
+uniform,added,63,15,Pelvic girdle,369,46,Pelvic arch
+uniform,added,64,15,Pelvic girdle,369,46,Pelvic arch
+uniform,added,64,15,Pelvic girdle,371,46,Pelvic arch
+uniform,added,65,15,Pelvic girdle,369,46,Pelvic arch
+uniform,added,67,15,Pelvic girdle,371,46,Pelvic arch
+uniform,added,68,15,Pelvic girdle,369,46,Pelvic arch
+uniform,added,124,19,Right shoulder rocker,125,19,Right shoulder rocker
+uniform,added,126,19,Right shoulder rocker,141,20,Right upper-arm strut
+uniform,added,126,19,Right shoulder rocker,385,49,Right shoulder dome
+uniform,added,127,19,Right shoulder rocker,388,49,Right shoulder dome
+uniform,added,129,19,Right shoulder rocker,385,49,Right shoulder dome
+uniform,added,130,19,Right shoulder rocker,136,20,Right upper-arm strut
+uniform,added,131,19,Right shoulder rocker,132,19,Right shoulder rocker
+uniform,added,133,20,Right upper-arm strut,407,51,Right elbow bezel
+uniform,added,134,20,Right upper-arm strut,407,51,Right elbow bezel
+uniform,added,138,20,Right upper-arm strut,311,37,Right side ribs
+uniform,added,138,20,Right upper-arm strut,396,50,Right bicep shell
+uniform,added,140,20,Right upper-arm strut,393,50,Right bicep shell
+uniform,added,140,20,Right upper-arm strut,394,50,Right bicep shell
+uniform,added,140,20,Right upper-arm strut,396,50,Right bicep shell
+uniform,added,140,20,Right upper-arm strut,398,50,Right bicep shell
+uniform,added,140,20,Right upper-arm strut,399,50,Right bicep shell
+uniform,added,143,21,Right elbow and forearm,407,51,Right elbow bezel
+uniform,added,144,21,Right elbow and forearm,151,21,Right elbow and forearm
+uniform,added,144,21,Right elbow and forearm,154,21,Right elbow and forearm
+uniform,added,144,21,Right elbow and forearm,407,51,Right elbow bezel
+uniform,added,146,21,Right elbow and forearm,409,52,Right forearm shell
+uniform,added,148,21,Right elbow and forearm,408,52,Right forearm shell
+uniform,added,154,21,Right elbow and forearm,163,22,Right wrist cuff
+uniform,added,154,21,Right elbow and forearm,409,52,Right forearm shell
+uniform,added,154,21,Right elbow and forearm,410,52,Right forearm shell
+uniform,added,154,21,Right elbow and forearm,411,52,Right forearm shell
+uniform,added,155,21,Right elbow and forearm,406,51,Right elbow bezel
+uniform,added,155,21,Right elbow and forearm,407,51,Right elbow bezel
+uniform,added,156,21,Right elbow and forearm,411,52,Right forearm shell
+uniform,added,158,22,Right wrist cuff,159,22,Right wrist cuff
+uniform,added,158,22,Right wrist cuff,160,22,Right wrist cuff
+uniform,added,158,22,Right wrist cuff,161,22,Right wrist cuff
+uniform,added,158,22,Right wrist cuff,162,22,Right wrist cuff
+uniform,added,163,22,Right wrist cuff,409,52,Right forearm shell
+uniform,added,166,23,Right hip ring,179,24,Right thigh cylinder
+uniform,added,166,23,Right hip ring,486,58,Right outer thigh vane
+uniform,added,173,24,Right thigh cylinder,175,24,Right thigh cylinder
+uniform,added,175,24,Right thigh cylinder,485,58,Right outer thigh vane
+uniform,added,176,24,Right thigh cylinder,190,25,Right knee and shin
+uniform,added,177,24,Right thigh cylinder,469,57,Right thigh shell
+uniform,added,177,24,Right thigh cylinder,486,58,Right outer thigh vane
+uniform,added,178,24,Right thigh cylinder,486,58,Right outer thigh vane
+uniform,added,180,24,Right thigh cylinder,471,57,Right thigh shell
+uniform,added,181,24,Right thigh cylinder,257,32,Left thigh cylinder
+uniform,added,181,24,Right thigh cylinder,470,57,Right thigh shell
+uniform,added,181,24,Right thigh cylinder,471,57,Right thigh shell
+uniform,added,181,24,Right thigh cylinder,472,57,Right thigh shell
+uniform,added,182,25,Right knee and shin,206,26,Right ankle stirrup
+uniform,added,182,25,Right knee and shin,511,62,Right boot
+uniform,added,183,25,Right knee and shin,195,25,Right knee and shin
+uniform,added,183,25,Right knee and shin,511,62,Right boot
+uniform,added,185,25,Right knee and shin,511,62,Right boot
+uniform,added,191,25,Right knee and shin,194,25,Right knee and shin
+uniform,added,194,25,Right knee and shin,506,61,Right ankle cuff
+uniform,added,195,25,Right knee and shin,498,60,Right shin shell
+uniform,added,196,25,Right knee and shin,500,60,Right shin shell
+uniform,added,198,26,Right ankle stirrup,200,26,Right ankle stirrup
+uniform,added,198,26,Right ankle stirrup,202,26,Right ankle stirrup
+uniform,added,199,26,Right ankle stirrup,206,26,Right ankle stirrup
+uniform,added,203,26,Right ankle stirrup,206,26,Right ankle stirrup
+uniform,added,206,26,Right ankle stirrup,507,61,Right ankle cuff
+uniform,added,206,26,Right ankle stirrup,513,62,Right boot
+uniform,added,210,27,Left shoulder rocker,216,27,Left shoulder rocker
+uniform,added,211,27,Left shoulder rocker,220,28,Left upper-arm strut
+uniform,added,211,27,Left shoulder rocker,424,53,Left shoulder dome
+uniform,added,212,27,Left shoulder rocker,425,53,Left shoulder dome
+uniform,added,214,27,Left shoulder rocker,424,53,Left shoulder dome
+uniform,added,215,27,Left shoulder rocker,219,28,Left upper-arm strut
+uniform,added,217,28,Left upper-arm strut,435,54,Left bicep shell
+uniform,added,217,28,Left upper-arm strut,436,54,Left bicep shell
+uniform,added,217,28,Left upper-arm strut,437,54,Left bicep shell
+uniform,added,217,28,Left upper-arm strut,438,54,Left bicep shell
+uniform,added,217,28,Left upper-arm strut,442,54,Left bicep shell
+uniform,added,218,28,Left upper-arm strut,339,40,Left side ribs
+uniform,added,218,28,Left upper-arm strut,436,54,Left bicep shell
+uniform,added,222,28,Left upper-arm strut,445,55,Left elbow bezel
+uniform,added,225,28,Left upper-arm strut,445,55,Left elbow bezel
+uniform,added,226,29,Left elbow and forearm,452,56,Left forearm shell
+uniform,added,227,29,Left elbow and forearm,231,29,Left elbow and forearm
+uniform,added,227,29,Left elbow and forearm,451,56,Left forearm shell
+uniform,added,227,29,Left elbow and forearm,452,56,Left forearm shell
+uniform,added,227,29,Left elbow and forearm,454,56,Left forearm shell
+uniform,added,229,29,Left elbow and forearm,450,56,Left forearm shell
+uniform,added,231,29,Left elbow and forearm,236,29,Left elbow and forearm
+uniform,added,231,29,Left elbow and forearm,445,55,Left elbow bezel
+uniform,added,232,29,Left elbow and forearm,454,56,Left forearm shell
+uniform,added,233,29,Left elbow and forearm,445,55,Left elbow bezel
+uniform,added,233,29,Left elbow and forearm,446,55,Left elbow bezel
+uniform,added,234,29,Left elbow and forearm,445,55,Left elbow bezel
+uniform,added,241,30,Left wrist cuff,454,56,Left forearm shell
+uniform,added,242,30,Left wrist cuff,243,30,Left wrist cuff
+uniform,added,242,30,Left wrist cuff,244,30,Left wrist cuff
+uniform,added,242,30,Left wrist cuff,245,30,Left wrist cuff
+uniform,added,242,30,Left wrist cuff,246,30,Left wrist cuff
+uniform,added,251,31,Left hip ring,263,32,Left thigh cylinder
+uniform,added,251,31,Left hip ring,534,64,Left outer thigh vane
+uniform,added,253,31,Left hip ring,262,32,Left thigh cylinder
+uniform,added,257,32,Left thigh cylinder,519,63,Left thigh shell
+uniform,added,257,32,Left thigh cylinder,521,63,Left thigh shell
+uniform,added,257,32,Left thigh cylinder,522,63,Left thigh shell
+uniform,added,258,32,Left thigh cylinder,519,63,Left thigh shell
+uniform,added,259,32,Left thigh cylinder,278,33,Left knee and shin
+uniform,added,260,32,Left thigh cylinder,534,64,Left outer thigh vane
+uniform,added,261,32,Left thigh cylinder,524,63,Left thigh shell
+uniform,added,261,32,Left thigh cylinder,534,64,Left outer thigh vane
+uniform,added,262,32,Left thigh cylinder,264,32,Left thigh cylinder
+uniform,added,262,32,Left thigh cylinder,535,64,Left outer thigh vane
+uniform,added,266,33,Left knee and shin,548,66,Left shin shell
+uniform,added,267,33,Left knee and shin,270,33,Left knee and shin
+uniform,added,267,33,Left knee and shin,546,66,Left shin shell
+uniform,added,268,33,Left knee and shin,559,67,Left ankle cuff
+uniform,added,270,33,Left knee and shin,564,68,Left boot
+uniform,added,274,33,Left knee and shin,564,68,Left boot
+uniform,added,275,33,Left knee and shin,281,34,Left ankle stirrup
+uniform,added,275,33,Left knee and shin,564,68,Left boot
+uniform,added,281,34,Left ankle stirrup,283,34,Left ankle stirrup
+uniform,added,281,34,Left ankle stirrup,287,34,Left ankle stirrup
+uniform,added,281,34,Left ankle stirrup,560,67,Left ankle cuff
+uniform,added,281,34,Left ankle stirrup,566,68,Left boot
+uniform,added,285,34,Left ankle stirrup,287,34,Left ankle stirrup
+uniform,added,285,34,Left ankle stirrup,288,34,Left ankle stirrup
+uniform,added,285,34,Left ankle stirrup,290,34,Left ankle stirrup
+uniform,added,292,35,Right chest shell,295,35,Right chest shell
+uniform,added,292,35,Right chest shell,297,35,Right chest shell
+uniform,added,292,35,Right chest shell,386,49,Right shoulder dome
+uniform,added,293,35,Right chest shell,307,36,Right collar arc
+uniform,added,293,35,Right chest shell,349,42,Abdominal segment 1
+uniform,added,293,35,Right chest shell,388,49,Right shoulder dome
+uniform,added,294,35,Right chest shell,307,36,Right collar arc
+uniform,added,294,35,Right chest shell,388,49,Right shoulder dome
+uniform,added,296,35,Right chest shell,385,49,Right shoulder dome
+uniform,added,297,35,Right chest shell,307,36,Right collar arc
+uniform,added,297,35,Right chest shell,385,49,Right shoulder dome
+uniform,added,307,36,Right collar arc,386,49,Right shoulder dome
+uniform,added,307,36,Right collar arc,389,49,Right shoulder dome
+uniform,added,307,36,Right collar arc,392,49,Right shoulder dome
+uniform,added,311,37,Right side ribs,396,50,Right bicep shell
+uniform,added,316,38,Left chest shell,318,38,Left chest shell
+uniform,added,316,38,Left chest shell,325,38,Left chest shell
+uniform,added,316,38,Left chest shell,427,53,Left shoulder dome
+uniform,added,317,38,Left chest shell,334,39,Left collar arc
+uniform,added,317,38,Left chest shell,349,42,Abdominal segment 1
+uniform,added,317,38,Left chest shell,425,53,Left shoulder dome
+uniform,added,318,38,Left chest shell,334,39,Left collar arc
+uniform,added,318,38,Left chest shell,424,53,Left shoulder dome
+uniform,added,319,38,Left chest shell,334,39,Left collar arc
+uniform,added,319,38,Left chest shell,425,53,Left shoulder dome
+uniform,added,333,38,Left chest shell,424,53,Left shoulder dome
+uniform,added,334,39,Left collar arc,427,53,Left shoulder dome
+uniform,added,334,39,Left collar arc,428,53,Left shoulder dome
+uniform,added,334,39,Left collar arc,429,53,Left shoulder dome
+uniform,added,339,40,Left side ribs,436,54,Left bicep shell
+uniform,added,349,42,Abdominal segment 1,351,42,Abdominal segment 1
+uniform,added,349,42,Abdominal segment 1,353,42,Abdominal segment 1
+uniform,added,354,43,Abdominal segment 2,357,43,Abdominal segment 2
+uniform,added,369,46,Pelvic arch,371,46,Pelvic arch
+uniform,added,369,46,Pelvic arch,372,46,Pelvic arch
+uniform,added,369,46,Pelvic arch,373,46,Pelvic arch
+uniform,added,369,46,Pelvic arch,375,46,Pelvic arch
+uniform,added,369,46,Pelvic arch,377,47,Right hip guard
+uniform,added,369,46,Pelvic arch,378,47,Right hip guard
+uniform,added,369,46,Pelvic arch,380,48,Left hip guard
+uniform,added,369,46,Pelvic arch,381,48,Left hip guard
+uniform,added,383,49,Right shoulder dome,388,49,Right shoulder dome
+uniform,added,384,49,Right shoulder dome,385,49,Right shoulder dome
+uniform,added,385,49,Right shoulder dome,387,49,Right shoulder dome
+uniform,added,385,49,Right shoulder dome,390,49,Right shoulder dome
+uniform,added,385,49,Right shoulder dome,391,49,Right shoulder dome
+uniform,added,385,49,Right shoulder dome,392,49,Right shoulder dome
+uniform,added,386,49,Right shoulder dome,388,49,Right shoulder dome
+uniform,added,388,49,Right shoulder dome,389,49,Right shoulder dome
+uniform,added,388,49,Right shoulder dome,391,49,Right shoulder dome
+uniform,added,388,49,Right shoulder dome,392,49,Right shoulder dome
+uniform,added,393,50,Right bicep shell,394,50,Right bicep shell
+uniform,added,403,51,Right elbow bezel,407,51,Right elbow bezel
+uniform,added,404,51,Right elbow bezel,407,51,Right elbow bezel
+uniform,added,424,53,Left shoulder dome,429,53,Left shoulder dome
+uniform,added,424,53,Left shoulder dome,430,53,Left shoulder dome
+uniform,added,424,53,Left shoulder dome,431,53,Left shoulder dome
+uniform,added,424,53,Left shoulder dome,432,53,Left shoulder dome
+uniform,added,424,53,Left shoulder dome,433,53,Left shoulder dome
+uniform,added,425,53,Left shoulder dome,426,53,Left shoulder dome
+uniform,added,425,53,Left shoulder dome,427,53,Left shoulder dome
+uniform,added,425,53,Left shoulder dome,428,53,Left shoulder dome
+uniform,added,425,53,Left shoulder dome,429,53,Left shoulder dome
+uniform,added,425,53,Left shoulder dome,430,53,Left shoulder dome
+uniform,added,435,54,Left bicep shell,437,54,Left bicep shell
+uniform,added,445,55,Left elbow bezel,448,55,Left elbow bezel
+uniform,added,445,55,Left elbow bezel,449,55,Left elbow bezel
+uniform,added,467,57,Right thigh shell,470,57,Right thigh shell
+uniform,added,470,57,Right thigh shell,487,59,Right knee shell
+uniform,added,471,57,Right thigh shell,474,57,Right thigh shell
+uniform,added,492,60,Right shin shell,511,62,Right boot
+uniform,added,492,60,Right shin shell,514,62,Right boot
+uniform,added,498,60,Right shin shell,507,61,Right ankle cuff
+uniform,added,499,60,Right shin shell,501,60,Right shin shell
+uniform,added,499,60,Right shin shell,503,60,Right shin shell
+uniform,added,499,60,Right shin shell,504,60,Right shin shell
+uniform,added,500,60,Right shin shell,504,60,Right shin shell
+uniform,added,506,61,Right ankle cuff,507,61,Right ankle cuff
+uniform,added,506,61,Right ankle cuff,511,62,Right boot
+uniform,added,506,61,Right ankle cuff,514,62,Right boot
+uniform,added,512,62,Right boot,513,62,Right boot
+uniform,added,519,63,Left thigh shell,525,63,Left thigh shell
+uniform,added,520,63,Left thigh shell,521,63,Left thigh shell
+uniform,added,521,63,Left thigh shell,540,65,Left knee shell
+uniform,added,545,66,Left shin shell,564,68,Left boot
+uniform,added,545,66,Left shin shell,567,68,Left boot
+uniform,added,546,66,Left shin shell,560,67,Left ankle cuff
+uniform,added,547,66,Left shin shell,550,66,Left shin shell
+uniform,added,547,66,Left shin shell,551,66,Left shin shell
+uniform,added,547,66,Left shin shell,553,66,Left shin shell
+uniform,added,548,66,Left shin shell,553,66,Left shin shell
+uniform,added,559,67,Left ankle cuff,560,67,Left ankle cuff
+uniform,added,559,67,Left ankle cuff,564,68,Left boot
+uniform,added,559,67,Left ankle cuff,567,68,Left boot
+uniform,added,565,68,Left boot,566,68,Left boot
+uniform,lost,3,13,Dorsal spine,12,13,Dorsal spine
+uniform,lost,21,13,Dorsal spine,25,14,Chest harness
+uniform,lost,21,13,Dorsal spine,27,14,Chest harness
+uniform,lost,21,13,Dorsal spine,61,15,Pelvic girdle
+uniform,lost,27,14,Chest harness,359,44,Abdominal segment 3
+uniform,lost,28,14,Chest harness,31,14,Chest harness
+uniform,lost,28,14,Chest harness,33,14,Chest harness
+uniform,lost,28,14,Chest harness,388,49,Right shoulder dome
+uniform,lost,30,14,Chest harness,31,14,Chest harness
+uniform,lost,30,14,Chest harness,34,14,Chest harness
+uniform,lost,31,14,Chest harness,307,36,Right collar arc
+uniform,lost,31,14,Chest harness,388,49,Right shoulder dome
+uniform,lost,32,14,Chest harness,313,37,Right side ribs
+uniform,lost,32,14,Chest harness,315,37,Right side ribs
+uniform,lost,35,14,Chest harness,350,42,Abdominal segment 1
+uniform,lost,44,14,Chest harness,56,14,Chest harness
+uniform,lost,45,14,Chest harness,350,42,Abdominal segment 1
+uniform,lost,51,14,Chest harness,337,40,Left side ribs
+uniform,lost,51,14,Chest harness,338,40,Left side ribs
+uniform,lost,52,14,Chest harness,57,14,Chest harness
+uniform,lost,56,14,Chest harness,58,14,Chest harness
+uniform,lost,57,14,Chest harness,58,14,Chest harness
+uniform,lost,57,14,Chest harness,425,53,Left shoulder dome
+uniform,lost,58,14,Chest harness,334,39,Left collar arc
+uniform,lost,58,14,Chest harness,425,53,Left shoulder dome
+uniform,lost,60,15,Pelvic girdle,364,45,Abdominal segment 4
+uniform,lost,124,19,Right shoulder rocker,126,19,Right shoulder rocker
+uniform,lost,126,19,Right shoulder rocker,132,19,Right shoulder rocker
+uniform,lost,130,19,Right shoulder rocker,388,49,Right shoulder dome
+uniform,lost,132,19,Right shoulder rocker,388,49,Right shoulder dome
+uniform,lost,134,20,Right upper-arm strut,135,20,Right upper-arm strut
+uniform,lost,134,20,Right upper-arm strut,140,20,Right upper-arm strut
+uniform,lost,134,20,Right upper-arm strut,388,49,Right shoulder dome
+uniform,lost,135,20,Right upper-arm strut,140,20,Right upper-arm strut
+uniform,lost,135,20,Right upper-arm strut,141,20,Right upper-arm strut
+uniform,lost,136,20,Right upper-arm strut,140,20,Right upper-arm strut
+uniform,lost,136,20,Right upper-arm strut,388,49,Right shoulder dome
+uniform,lost,139,20,Right upper-arm strut,140,20,Right upper-arm strut
+uniform,lost,140,20,Right upper-arm strut,388,49,Right shoulder dome
+uniform,lost,145,21,Right elbow and forearm,158,22,Right wrist cuff
+uniform,lost,165,23,Right hip ring,166,23,Right hip ring
+uniform,lost,176,24,Right thigh cylinder,180,24,Right thigh cylinder
+uniform,lost,197,26,Right ankle stirrup,198,26,Right ankle stirrup
+uniform,lost,203,26,Right ankle stirrup,207,26,Right ankle stirrup
+uniform,lost,204,26,Right ankle stirrup,205,26,Right ankle stirrup
+uniform,lost,204,26,Right ankle stirrup,508,62,Right boot
+uniform,lost,205,26,Right ankle stirrup,508,62,Right boot
+uniform,lost,209,27,Left shoulder rocker,210,27,Left shoulder rocker
+uniform,lost,209,27,Left shoulder rocker,211,27,Left shoulder rocker
+uniform,lost,209,27,Left shoulder rocker,425,53,Left shoulder dome
+uniform,lost,211,27,Left shoulder rocker,216,27,Left shoulder rocker
+uniform,lost,215,27,Left shoulder rocker,425,53,Left shoulder dome
+uniform,lost,217,28,Left upper-arm strut,219,28,Left upper-arm strut
+uniform,lost,217,28,Left upper-arm strut,221,28,Left upper-arm strut
+uniform,lost,217,28,Left upper-arm strut,222,28,Left upper-arm strut
+uniform,lost,217,28,Left upper-arm strut,223,28,Left upper-arm strut
+uniform,lost,217,28,Left upper-arm strut,425,53,Left shoulder dome
+uniform,lost,219,28,Left upper-arm strut,425,53,Left shoulder dome
+uniform,lost,220,28,Left upper-arm strut,221,28,Left upper-arm strut
+uniform,lost,221,28,Left upper-arm strut,222,28,Left upper-arm strut
+uniform,lost,222,28,Left upper-arm strut,425,53,Left shoulder dome
+uniform,lost,228,29,Left elbow and forearm,242,30,Left wrist cuff
+uniform,lost,251,31,Left hip ring,256,31,Left hip ring
+uniform,lost,258,32,Left thigh cylinder,259,32,Left thigh cylinder
+uniform,lost,282,34,Left ankle stirrup,283,34,Left ankle stirrup
+uniform,lost,284,34,Left ankle stirrup,286,34,Left ankle stirrup
+uniform,lost,284,34,Left ankle stirrup,561,68,Left boot
+uniform,lost,285,34,Left ankle stirrup,291,34,Left ankle stirrup
+uniform,lost,286,34,Left ankle stirrup,561,68,Left boot
+uniform,lost,310,37,Right side ribs,393,50,Right bicep shell
+uniform,lost,314,37,Right side ribs,315,37,Right side ribs
+uniform,lost,337,40,Left side ribs,340,40,Left side ribs
+uniform,lost,342,40,Left side ribs,435,54,Left bicep shell
+uniform,lost,369,46,Pelvic arch,467,57,Right thigh shell
+uniform,lost,369,46,Pelvic arch,470,57,Right thigh shell
+uniform,lost,369,46,Pelvic arch,520,63,Left thigh shell
+uniform,lost,369,46,Pelvic arch,521,63,Left thigh shell
+uniform,lost,370,46,Pelvic arch,376,47,Right hip guard
+uniform,lost,370,46,Pelvic arch,379,48,Left hip guard
+uniform,lost,406,51,Right elbow bezel,407,51,Right elbow bezel
+uniform,lost,445,55,Left elbow bezel,446,55,Left elbow bezel
+uniform,lost,498,60,Right shin shell,514,62,Right boot
+uniform,lost,508,62,Right boot,512,62,Right boot
+uniform,lost,508,62,Right boot,515,62,Right boot
+uniform,lost,510,62,Right boot,511,62,Right boot
+uniform,lost,511,62,Right boot,512,62,Right boot
+uniform,lost,546,66,Left shin shell,567,68,Left boot
+uniform,lost,561,68,Left boot,565,68,Left boot
+uniform,lost,561,68,Left boot,568,68,Left boot
+uniform,lost,563,68,Left boot,564,68,Left boot
+uniform,lost,564,68,Left boot,565,68,Left boot
+small,added,37,14,Chest harness,354,43,Abdominal segment 2
+small,added,47,14,Chest harness,354,43,Abdominal segment 2
+small,added,53,14,Chest harness,354,43,Abdominal segment 2
+small,added,198,26,Right ankle stirrup,200,26,Right ankle stirrup
+small,added,198,26,Right ankle stirrup,202,26,Right ankle stirrup
+small,added,285,34,Left ankle stirrup,287,34,Left ankle stirrup
+small,added,285,34,Left ankle stirrup,288,34,Left ankle stirrup
+small,added,285,34,Left ankle stirrup,290,34,Left ankle stirrup
+small,added,354,43,Abdominal segment 2,357,43,Abdominal segment 2
+small,added,499,60,Right shin shell,501,60,Right shin shell
+small,added,499,60,Right shin shell,503,60,Right shin shell
+small,added,499,60,Right shin shell,504,60,Right shin shell
+small,added,547,66,Left shin shell,550,66,Left shin shell
+small,added,547,66,Left shin shell,551,66,Left shin shell
+small,added,547,66,Left shin shell,553,66,Left shin shell
+small,lost,27,14,Chest harness,354,43,Abdominal segment 2
+small,lost,27,14,Chest harness,359,44,Abdominal segment 3
+small,lost,60,15,Pelvic girdle,376,47,Right hip guard
+small,lost,60,15,Pelvic girdle,379,48,Left hip guard
+small,lost,196,25,Right knee and shin,499,60,Right shin shell
+small,lost,197,26,Right ankle stirrup,198,26,Right ankle stirrup
+small,lost,266,33,Left knee and shin,547,66,Left shin shell
+small,lost,285,34,Left ankle stirrup,291,34,Left ankle stirrup
+small,lost,370,46,Pelvic arch,376,47,Right hip guard
+small,lost,370,46,Pelvic arch,379,48,Left hip guard
+balanced,added,12,13,Dorsal spine,21,13,Dorsal spine
+balanced,added,13,13,Dorsal spine,21,13,Dorsal spine
+balanced,added,14,13,Dorsal spine,21,13,Dorsal spine
+balanced,added,15,13,Dorsal spine,21,13,Dorsal spine
+balanced,added,16,13,Dorsal spine,21,13,Dorsal spine
+balanced,added,17,13,Dorsal spine,21,13,Dorsal spine
+balanced,added,18,13,Dorsal spine,21,13,Dorsal spine
+balanced,added,19,13,Dorsal spine,21,13,Dorsal spine
+balanced,added,20,13,Dorsal spine,21,13,Dorsal spine
+balanced,added,21,13,Dorsal spine,71,16,Pack cradle
+balanced,added,21,13,Dorsal spine,72,16,Pack cradle
+balanced,added,29,14,Chest harness,349,42,Abdominal segment 1
+balanced,added,36,14,Chest harness,349,42,Abdominal segment 1
+balanced,added,37,14,Chest harness,354,43,Abdominal segment 2
+balanced,added,46,14,Chest harness,349,42,Abdominal segment 1
+balanced,added,47,14,Chest harness,354,43,Abdominal segment 2
+balanced,added,53,14,Chest harness,349,42,Abdominal segment 1
+balanced,added,53,14,Chest harness,354,43,Abdominal segment 2
+balanced,added,133,20,Right upper-arm strut,407,51,Right elbow bezel
+balanced,added,134,20,Right upper-arm strut,407,51,Right elbow bezel
+balanced,added,143,21,Right elbow and forearm,163,22,Right wrist cuff
+balanced,added,143,21,Right elbow and forearm,407,51,Right elbow bezel
+balanced,added,144,21,Right elbow and forearm,154,21,Right elbow and forearm
+balanced,added,144,21,Right elbow and forearm,407,51,Right elbow bezel
+balanced,added,146,21,Right elbow and forearm,409,52,Right forearm shell
+balanced,added,148,21,Right elbow and forearm,408,52,Right forearm shell
+balanced,added,154,21,Right elbow and forearm,163,22,Right wrist cuff
+balanced,added,154,21,Right elbow and forearm,408,52,Right forearm shell
+balanced,added,154,21,Right elbow and forearm,409,52,Right forearm shell
+balanced,added,154,21,Right elbow and forearm,410,52,Right forearm shell
+balanced,added,154,21,Right elbow and forearm,411,52,Right forearm shell
+balanced,added,155,21,Right elbow and forearm,407,51,Right elbow bezel
+balanced,added,156,21,Right elbow and forearm,411,52,Right forearm shell
+balanced,added,159,22,Right wrist cuff,163,22,Right wrist cuff
+balanced,added,160,22,Right wrist cuff,163,22,Right wrist cuff
+balanced,added,161,22,Right wrist cuff,163,22,Right wrist cuff
+balanced,added,162,22,Right wrist cuff,163,22,Right wrist cuff
+balanced,added,163,22,Right wrist cuff,409,52,Right forearm shell
+balanced,added,183,25,Right knee and shin,195,25,Right knee and shin
+balanced,added,191,25,Right knee and shin,194,25,Right knee and shin
+balanced,added,194,25,Right knee and shin,506,61,Right ankle cuff
+balanced,added,195,25,Right knee and shin,498,60,Right shin shell
+balanced,added,196,25,Right knee and shin,492,60,Right shin shell
+balanced,added,196,25,Right knee and shin,500,60,Right shin shell
+balanced,added,198,26,Right ankle stirrup,200,26,Right ankle stirrup
+balanced,added,198,26,Right ankle stirrup,202,26,Right ankle stirrup
+balanced,added,222,28,Left upper-arm strut,445,55,Left elbow bezel
+balanced,added,225,28,Left upper-arm strut,445,55,Left elbow bezel
+balanced,added,226,29,Left elbow and forearm,452,56,Left forearm shell
+balanced,added,227,29,Left elbow and forearm,231,29,Left elbow and forearm
+balanced,added,227,29,Left elbow and forearm,241,30,Left wrist cuff
+balanced,added,227,29,Left elbow and forearm,450,56,Left forearm shell
+balanced,added,227,29,Left elbow and forearm,451,56,Left forearm shell
+balanced,added,227,29,Left elbow and forearm,452,56,Left forearm shell
+balanced,added,227,29,Left elbow and forearm,454,56,Left forearm shell
+balanced,added,229,29,Left elbow and forearm,450,56,Left forearm shell
+balanced,added,231,29,Left elbow and forearm,445,55,Left elbow bezel
+balanced,added,232,29,Left elbow and forearm,454,56,Left forearm shell
+balanced,added,233,29,Left elbow and forearm,445,55,Left elbow bezel
+balanced,added,234,29,Left elbow and forearm,241,30,Left wrist cuff
+balanced,added,234,29,Left elbow and forearm,445,55,Left elbow bezel
+balanced,added,241,30,Left wrist cuff,243,30,Left wrist cuff
+balanced,added,241,30,Left wrist cuff,244,30,Left wrist cuff
+balanced,added,241,30,Left wrist cuff,245,30,Left wrist cuff
+balanced,added,241,30,Left wrist cuff,246,30,Left wrist cuff
+balanced,added,241,30,Left wrist cuff,454,56,Left forearm shell
+balanced,added,266,33,Left knee and shin,545,66,Left shin shell
+balanced,added,266,33,Left knee and shin,548,66,Left shin shell
+balanced,added,267,33,Left knee and shin,270,33,Left knee and shin
+balanced,added,267,33,Left knee and shin,546,66,Left shin shell
+balanced,added,268,33,Left knee and shin,559,67,Left ankle cuff
+balanced,added,285,34,Left ankle stirrup,287,34,Left ankle stirrup
+balanced,added,285,34,Left ankle stirrup,288,34,Left ankle stirrup
+balanced,added,285,34,Left ankle stirrup,290,34,Left ankle stirrup
+balanced,added,293,35,Right chest shell,349,42,Abdominal segment 1
+balanced,added,317,38,Left chest shell,349,42,Abdominal segment 1
+balanced,added,349,42,Abdominal segment 1,351,42,Abdominal segment 1
+balanced,added,349,42,Abdominal segment 1,353,42,Abdominal segment 1
+balanced,added,354,43,Abdominal segment 2,357,43,Abdominal segment 2
+balanced,added,393,50,Right bicep shell,394,50,Right bicep shell
+balanced,added,403,51,Right elbow bezel,407,51,Right elbow bezel
+balanced,added,404,51,Right elbow bezel,407,51,Right elbow bezel
+balanced,added,435,54,Left bicep shell,437,54,Left bicep shell
+balanced,added,445,55,Left elbow bezel,448,55,Left elbow bezel
+balanced,added,445,55,Left elbow bezel,449,55,Left elbow bezel
+balanced,added,499,60,Right shin shell,501,60,Right shin shell
+balanced,added,499,60,Right shin shell,503,60,Right shin shell
+balanced,added,499,60,Right shin shell,504,60,Right shin shell
+balanced,added,547,66,Left shin shell,550,66,Left shin shell
+balanced,added,547,66,Left shin shell,551,66,Left shin shell
+balanced,added,547,66,Left shin shell,553,66,Left shin shell
+balanced,lost,3,13,Dorsal spine,12,13,Dorsal spine
+balanced,lost,21,13,Dorsal spine,25,14,Chest harness
+balanced,lost,21,13,Dorsal spine,27,14,Chest harness
+balanced,lost,21,13,Dorsal spine,60,15,Pelvic girdle
+balanced,lost,21,13,Dorsal spine,61,15,Pelvic girdle
+balanced,lost,25,14,Chest harness,349,42,Abdominal segment 1
+balanced,lost,25,14,Chest harness,393,50,Right bicep shell
+balanced,lost,25,14,Chest harness,435,54,Left bicep shell
+balanced,lost,27,14,Chest harness,354,43,Abdominal segment 2
+balanced,lost,27,14,Chest harness,359,44,Abdominal segment 3
+balanced,lost,60,15,Pelvic girdle,376,47,Right hip guard
+balanced,lost,60,15,Pelvic girdle,379,48,Left hip guard
+balanced,lost,145,21,Right elbow and forearm,158,22,Right wrist cuff
+balanced,lost,194,25,Right knee and shin,511,62,Right boot
+balanced,lost,197,26,Right ankle stirrup,198,26,Right ankle stirrup
+balanced,lost,228,29,Left elbow and forearm,242,30,Left wrist cuff
+balanced,lost,268,33,Left knee and shin,564,68,Left boot
+balanced,lost,285,34,Left ankle stirrup,291,34,Left ankle stirrup
+balanced,lost,310,37,Right side ribs,393,50,Right bicep shell
+balanced,lost,311,37,Right side ribs,393,50,Right bicep shell
+balanced,lost,339,40,Left side ribs,435,54,Left bicep shell
+balanced,lost,342,40,Left side ribs,435,54,Left bicep shell
+balanced,lost,370,46,Pelvic arch,376,47,Right hip guard
+balanced,lost,370,46,Pelvic arch,379,48,Left hip guard
+balanced,lost,406,51,Right elbow bezel,407,51,Right elbow bezel
+balanced,lost,445,55,Left elbow bezel,446,55,Left elbow bezel
+large,added,12,13,Dorsal spine,21,13,Dorsal spine
+large,added,13,13,Dorsal spine,21,13,Dorsal spine
+large,added,14,13,Dorsal spine,21,13,Dorsal spine
+large,added,15,13,Dorsal spine,21,13,Dorsal spine
+large,added,16,13,Dorsal spine,21,13,Dorsal spine
+large,added,17,13,Dorsal spine,21,13,Dorsal spine
+large,added,18,13,Dorsal spine,21,13,Dorsal spine
+large,added,19,13,Dorsal spine,21,13,Dorsal spine
+large,added,20,13,Dorsal spine,21,13,Dorsal spine
+large,added,21,13,Dorsal spine,71,16,Pack cradle
+large,added,21,13,Dorsal spine,72,16,Pack cradle
+large,added,25,14,Chest harness,29,14,Chest harness
+large,added,25,14,Chest harness,38,14,Chest harness
+large,added,25,14,Chest harness,39,14,Chest harness
+large,added,25,14,Chest harness,48,14,Chest harness
+large,added,25,14,Chest harness,49,14,Chest harness
+large,added,25,14,Chest harness,53,14,Chest harness
+large,added,25,14,Chest harness,350,42,Abdominal segment 1
+large,added,25,14,Chest harness,355,43,Abdominal segment 2
+large,added,25,14,Chest harness,396,50,Right bicep shell
+large,added,25,14,Chest harness,436,54,Left bicep shell
+large,added,26,14,Chest harness,292,35,Right chest shell
+large,added,27,14,Chest harness,29,14,Chest harness
+large,added,27,14,Chest harness,37,14,Chest harness
+large,added,27,14,Chest harness,47,14,Chest harness
+large,added,27,14,Chest harness,53,14,Chest harness
+large,added,27,14,Chest harness,355,43,Abdominal segment 2
+large,added,28,14,Chest harness,293,35,Right chest shell
+large,added,28,14,Chest harness,294,35,Right chest shell
+large,added,28,14,Chest harness,308,36,Right collar arc
+large,added,29,14,Chest harness,349,42,Abdominal segment 1
+large,added,32,14,Chest harness,37,14,Chest harness
+large,added,32,14,Chest harness,356,43,Abdominal segment 2
+large,added,32,14,Chest harness,365,45,Abdominal segment 4
+large,added,33,14,Chest harness,36,14,Chest harness
+large,added,33,14,Chest harness,41,14,Chest harness
+large,added,33,14,Chest harness,293,35,Right chest shell
+large,added,36,14,Chest harness,40,14,Chest harness
+large,added,36,14,Chest harness,349,42,Abdominal segment 1
+large,added,37,14,Chest harness,354,43,Abdominal segment 2
+large,added,40,14,Chest harness,293,35,Right chest shell
+large,added,40,14,Chest harness,351,42,Abdominal segment 1
+large,added,42,14,Chest harness,295,35,Right chest shell
+large,added,42,14,Chest harness,297,35,Right chest shell
+large,added,42,14,Chest harness,318,38,Left chest shell
+large,added,42,14,Chest harness,325,38,Left chest shell
+large,added,46,14,Chest harness,50,14,Chest harness
+large,added,46,14,Chest harness,52,14,Chest harness
+large,added,46,14,Chest harness,349,42,Abdominal segment 1
+large,added,47,14,Chest harness,51,14,Chest harness
+large,added,47,14,Chest harness,354,43,Abdominal segment 2
+large,added,50,14,Chest harness,317,38,Left chest shell
+large,added,50,14,Chest harness,353,42,Abdominal segment 1
+large,added,51,14,Chest harness,358,43,Abdominal segment 2
+large,added,51,14,Chest harness,365,45,Abdominal segment 4
+large,added,52,14,Chest harness,55,14,Chest harness
+large,added,52,14,Chest harness,317,38,Left chest shell
+large,added,52,14,Chest harness,325,38,Left chest shell
+large,added,53,14,Chest harness,349,42,Abdominal segment 1
+large,added,53,14,Chest harness,354,43,Abdominal segment 2
+large,added,57,14,Chest harness,317,38,Left chest shell
+large,added,57,14,Chest harness,319,38,Left chest shell
+large,added,57,14,Chest harness,335,39,Left collar arc
+large,added,59,14,Chest harness,316,38,Left chest shell
+large,added,63,15,Pelvic girdle,369,46,Pelvic arch
+large,added,64,15,Pelvic girdle,369,46,Pelvic arch
+large,added,65,15,Pelvic girdle,369,46,Pelvic arch
+large,added,68,15,Pelvic girdle,369,46,Pelvic arch
+large,added,124,19,Right shoulder rocker,125,19,Right shoulder rocker
+large,added,125,19,Right shoulder rocker,385,49,Right shoulder dome
+large,added,126,19,Right shoulder rocker,141,20,Right upper-arm strut
+large,added,126,19,Right shoulder rocker,385,49,Right shoulder dome
+large,added,131,19,Right shoulder rocker,132,19,Right shoulder rocker
+large,added,133,20,Right upper-arm strut,407,51,Right elbow bezel
+large,added,134,20,Right upper-arm strut,407,51,Right elbow bezel
+large,added,143,21,Right elbow and forearm,163,22,Right wrist cuff
+large,added,143,21,Right elbow and forearm,407,51,Right elbow bezel
+large,added,144,21,Right elbow and forearm,154,21,Right elbow and forearm
+large,added,144,21,Right elbow and forearm,407,51,Right elbow bezel
+large,added,146,21,Right elbow and forearm,409,52,Right forearm shell
+large,added,148,21,Right elbow and forearm,408,52,Right forearm shell
+large,added,154,21,Right elbow and forearm,163,22,Right wrist cuff
+large,added,154,21,Right elbow and forearm,408,52,Right forearm shell
+large,added,154,21,Right elbow and forearm,409,52,Right forearm shell
+large,added,154,21,Right elbow and forearm,410,52,Right forearm shell
+large,added,154,21,Right elbow and forearm,411,52,Right forearm shell
+large,added,155,21,Right elbow and forearm,407,51,Right elbow bezel
+large,added,156,21,Right elbow and forearm,411,52,Right forearm shell
+large,added,159,22,Right wrist cuff,163,22,Right wrist cuff
+large,added,160,22,Right wrist cuff,163,22,Right wrist cuff
+large,added,161,22,Right wrist cuff,163,22,Right wrist cuff
+large,added,162,22,Right wrist cuff,163,22,Right wrist cuff
+large,added,163,22,Right wrist cuff,409,52,Right forearm shell
+large,added,183,25,Right knee and shin,195,25,Right knee and shin
+large,added,191,25,Right knee and shin,194,25,Right knee and shin
+large,added,194,25,Right knee and shin,506,61,Right ankle cuff
+large,added,195,25,Right knee and shin,498,60,Right shin shell
+large,added,196,25,Right knee and shin,492,60,Right shin shell
+large,added,196,25,Right knee and shin,500,60,Right shin shell
+large,added,198,26,Right ankle stirrup,200,26,Right ankle stirrup
+large,added,198,26,Right ankle stirrup,202,26,Right ankle stirrup
+large,added,208,27,Left shoulder rocker,209,27,Left shoulder rocker
+large,added,210,27,Left shoulder rocker,216,27,Left shoulder rocker
+large,added,210,27,Left shoulder rocker,424,53,Left shoulder dome
+large,added,211,27,Left shoulder rocker,220,28,Left upper-arm strut
+large,added,211,27,Left shoulder rocker,424,53,Left shoulder dome
+large,added,222,28,Left upper-arm strut,445,55,Left elbow bezel
+large,added,225,28,Left upper-arm strut,445,55,Left elbow bezel
+large,added,226,29,Left elbow and forearm,452,56,Left forearm shell
+large,added,227,29,Left elbow and forearm,231,29,Left elbow and forearm
+large,added,227,29,Left elbow and forearm,241,30,Left wrist cuff
+large,added,227,29,Left elbow and forearm,450,56,Left forearm shell
+large,added,227,29,Left elbow and forearm,451,56,Left forearm shell
+large,added,227,29,Left elbow and forearm,452,56,Left forearm shell
+large,added,227,29,Left elbow and forearm,454,56,Left forearm shell
+large,added,229,29,Left elbow and forearm,450,56,Left forearm shell
+large,added,231,29,Left elbow and forearm,445,55,Left elbow bezel
+large,added,232,29,Left elbow and forearm,454,56,Left forearm shell
+large,added,233,29,Left elbow and forearm,445,55,Left elbow bezel
+large,added,234,29,Left elbow and forearm,241,30,Left wrist cuff
+large,added,234,29,Left elbow and forearm,445,55,Left elbow bezel
+large,added,241,30,Left wrist cuff,243,30,Left wrist cuff
+large,added,241,30,Left wrist cuff,244,30,Left wrist cuff
+large,added,241,30,Left wrist cuff,245,30,Left wrist cuff
+large,added,241,30,Left wrist cuff,246,30,Left wrist cuff
+large,added,241,30,Left wrist cuff,454,56,Left forearm shell
+large,added,266,33,Left knee and shin,545,66,Left shin shell
+large,added,266,33,Left knee and shin,548,66,Left shin shell
+large,added,267,33,Left knee and shin,270,33,Left knee and shin
+large,added,267,33,Left knee and shin,546,66,Left shin shell
+large,added,268,33,Left knee and shin,559,67,Left ankle cuff
+large,added,285,34,Left ankle stirrup,287,34,Left ankle stirrup
+large,added,285,34,Left ankle stirrup,288,34,Left ankle stirrup
+large,added,285,34,Left ankle stirrup,290,34,Left ankle stirrup
+large,added,293,35,Right chest shell,349,42,Abdominal segment 1
+large,added,317,38,Left chest shell,349,42,Abdominal segment 1
+large,added,349,42,Abdominal segment 1,351,42,Abdominal segment 1
+large,added,349,42,Abdominal segment 1,353,42,Abdominal segment 1
+large,added,354,43,Abdominal segment 2,357,43,Abdominal segment 2
+large,added,369,46,Pelvic arch,371,46,Pelvic arch
+large,added,369,46,Pelvic arch,372,46,Pelvic arch
+large,added,369,46,Pelvic arch,373,46,Pelvic arch
+large,added,369,46,Pelvic arch,377,47,Right hip guard
+large,added,369,46,Pelvic arch,378,47,Right hip guard
+large,added,369,46,Pelvic arch,380,48,Left hip guard
+large,added,369,46,Pelvic arch,381,48,Left hip guard
+large,added,393,50,Right bicep shell,394,50,Right bicep shell
+large,added,403,51,Right elbow bezel,407,51,Right elbow bezel
+large,added,404,51,Right elbow bezel,407,51,Right elbow bezel
+large,added,435,54,Left bicep shell,437,54,Left bicep shell
+large,added,445,55,Left elbow bezel,448,55,Left elbow bezel
+large,added,445,55,Left elbow bezel,449,55,Left elbow bezel
+large,added,499,60,Right shin shell,501,60,Right shin shell
+large,added,499,60,Right shin shell,503,60,Right shin shell
+large,added,499,60,Right shin shell,504,60,Right shin shell
+large,added,547,66,Left shin shell,550,66,Left shin shell
+large,added,547,66,Left shin shell,551,66,Left shin shell
+large,added,547,66,Left shin shell,553,66,Left shin shell
+large,lost,3,13,Dorsal spine,12,13,Dorsal spine
+large,lost,21,13,Dorsal spine,25,14,Chest harness
+large,lost,21,13,Dorsal spine,27,14,Chest harness
+large,lost,21,13,Dorsal spine,60,15,Pelvic girdle
+large,lost,21,13,Dorsal spine,61,15,Pelvic girdle
+large,lost,25,14,Chest harness,310,37,Right side ribs
+large,lost,25,14,Chest harness,311,37,Right side ribs
+large,lost,25,14,Chest harness,339,40,Left side ribs
+large,lost,25,14,Chest harness,342,40,Left side ribs
+large,lost,26,14,Chest harness,61,15,Pelvic girdle
+large,lost,27,14,Chest harness,359,44,Abdominal segment 3
+large,lost,28,14,Chest harness,31,14,Chest harness
+large,lost,28,14,Chest harness,33,14,Chest harness
+large,lost,30,14,Chest harness,31,14,Chest harness
+large,lost,31,14,Chest harness,307,36,Right collar arc
+large,lost,31,14,Chest harness,388,49,Right shoulder dome
+large,lost,32,14,Chest harness,313,37,Right side ribs
+large,lost,32,14,Chest harness,315,37,Right side ribs
+large,lost,51,14,Chest harness,337,40,Left side ribs
+large,lost,51,14,Chest harness,338,40,Left side ribs
+large,lost,52,14,Chest harness,57,14,Chest harness
+large,lost,56,14,Chest harness,58,14,Chest harness
+large,lost,57,14,Chest harness,58,14,Chest harness
+large,lost,58,14,Chest harness,334,39,Left collar arc
+large,lost,58,14,Chest harness,425,53,Left shoulder dome
+large,lost,59,14,Chest harness,61,15,Pelvic girdle
+large,lost,60,15,Pelvic girdle,376,47,Right hip guard
+large,lost,60,15,Pelvic girdle,379,48,Left hip guard
+large,lost,124,19,Right shoulder rocker,126,19,Right shoulder rocker
+large,lost,125,19,Right shoulder rocker,141,20,Right upper-arm strut
+large,lost,126,19,Right shoulder rocker,132,19,Right shoulder rocker
+large,lost,145,21,Right elbow and forearm,158,22,Right wrist cuff
+large,lost,194,25,Right knee and shin,511,62,Right boot
+large,lost,197,26,Right ankle stirrup,198,26,Right ankle stirrup
+large,lost,209,27,Left shoulder rocker,210,27,Left shoulder rocker
+large,lost,209,27,Left shoulder rocker,211,27,Left shoulder rocker
+large,lost,210,27,Left shoulder rocker,220,28,Left upper-arm strut
+large,lost,211,27,Left shoulder rocker,216,27,Left shoulder rocker
+large,lost,228,29,Left elbow and forearm,242,30,Left wrist cuff
+large,lost,268,33,Left knee and shin,564,68,Left boot
+large,lost,285,34,Left ankle stirrup,291,34,Left ankle stirrup
+large,lost,310,37,Right side ribs,393,50,Right bicep shell
+large,lost,311,37,Right side ribs,393,50,Right bicep shell
+large,lost,339,40,Left side ribs,435,54,Left bicep shell
+large,lost,342,40,Left side ribs,435,54,Left bicep shell
+large,lost,369,46,Pelvic arch,467,57,Right thigh shell
+large,lost,369,46,Pelvic arch,470,57,Right thigh shell
+large,lost,369,46,Pelvic arch,520,63,Left thigh shell
+large,lost,369,46,Pelvic arch,521,63,Left thigh shell
+large,lost,370,46,Pelvic arch,376,47,Right hip guard
+large,lost,370,46,Pelvic arch,379,48,Left hip guard
+large,lost,406,51,Right elbow bezel,407,51,Right elbow bezel
+large,lost,445,55,Left elbow bezel,446,55,Left elbow bezel

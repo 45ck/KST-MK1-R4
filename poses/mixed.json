@@ -1,0 +1,34 @@
+{
+  "review": {
+    "wearer_joint_shift": {
+      "samples": 128,
+      "original_median": 65.0,
+      "candidate_median": 57.0,
+      "median_delta": -8.0,
+      "original_max": 80,
+      "candidate_max": 76,
+      "min_delta": -20,
+      "max_delta": -1,
+      "introduced": 0,
+      "removed": 1058,
+      "samples_with_introductions": 0,
+      "samples_with_fewer": 128,
+      "samples_with_no_candidate_contact": 0
+    },
+    "equipment_joint_shift": {
+      "samples": 128,
+      "original_median": 124.5,
+      "candidate_median": 120.0,
+      "median_delta": -4.0,
+      "original_max": 134,
+      "candidate_max": 132,
+      "min_delta": -6,
+      "max_delta": -2,
+      "introduced": 2,
+      "removed": 550,
+      "samples_with_introductions": 1,
+      "samples_with_fewer": 128,
+      "samples_with_no_candidate_contact": 0
+    }
+  }
+}

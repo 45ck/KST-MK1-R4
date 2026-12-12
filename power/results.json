@@ -1,0 +1,291 @@
+{
+  "scope": "Off-body illustrative model. No measured data or human safety claims.",
+  "nominal_Wh": 1440,
+  "reserve_fraction": 0.2,
+  "source": "original/energy.js",
+  "source_sha256": {
+    "energy-results.json": "803c3b265c8aae55eb7ca0906b57b3d1833ca6e6c0d1e7ec018837597b85e292",
+    "energy-test.cjs": "d120ae1add3b79810b98e8fa44e11c171e4b02267f66c4789dd6062b8a705494",
+    "energy.js": "2a8f789c9605512999397b7dbfb26967143a9403ddc7d04489502a90d6925af8",
+    "reality.html": "62a42c8571f80db8026fb9c2d330307de04c8fccc921994cedf2e6d39f3e6e0f"
+  },
+  "grid": {
+    "delivery": [
+      0.8,
+      0.9,
+      1.0
+    ],
+    "shaft_W": [
+      400,
+      600,
+      800
+    ],
+    "duty": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "efficiency": [
+      0.6,
+      0.7,
+      0.8
+    ],
+    "aux_W": [
+      0,
+      50,
+      100
+    ],
+    "C_J_K": [
+      3000,
+      6000,
+      12000
+    ],
+    "G_W_K": [
+      4,
+      8,
+      16
+    ]
+  },
+  "grid_summary": {
+    "cases": 2187,
+    "completed_hour": 1935,
+    "runtime_min_range": [
+      38.57860465116279,
+      552.24
+    ],
+    "peak_rise_K_range": [
+      1.5964354791594046,
+      154.99042211283304
+    ],
+    "distinct_load_cases": 243,
+    "missed_hour": 28,
+    "misses_at_continuous_duty": 28,
+    "misses_by_output_W": {
+      "400": 0,
+      "600": 6,
+      "800": 22
+    },
+    "continuous_base_min_delivery_fraction": 0.9114583333333334
+  },
+  "examples": {
+    "archive": {
+      "inputs": {
+        "delivery": 1.0,
+        "shaft_W": 800,
+        "duty": 1.0,
+        "efficiency": 0.8,
+        "aux_W": 0,
+        "C_J_K": 6000,
+        "G_W_K": 8
+      },
+      "output": {
+        "available_Wh": 1152.0,
+        "mean_bus_W": 1000.0,
+        "peak_bus_W": 1000.0,
+        "one_hour_margin_Wh": 152.0,
+        "runtime_min": 69.11999999999999,
+        "ledger_min": 60.0,
+        "draw_Wh": 1000.0,
+        "shaft_Wh": 800.0,
+        "loss_Wh": 200.0,
+        "stored_heat_Wh": 41.32376053962416,
+        "room_heat_Wh": 158.67623946037583,
+        "peak_rise_K": 24.794256323774498,
+        "end_rise_K": 24.794256323774498,
+        "remaining_Wh": 152.0
+      }
+    },
+    "continuous": {
+      "inputs": {
+        "delivery": 1.0,
+        "shaft_W": 800,
+        "duty": 1.0,
+        "efficiency": 0.8,
+        "aux_W": 50,
+        "C_J_K": 6000,
+        "G_W_K": 8
+      },
+      "output": {
+        "available_Wh": 1152.0,
+        "mean_bus_W": 1050.0,
+        "peak_bus_W": 1050.0,
+        "one_hour_margin_Wh": 102.0,
+        "runtime_min": 65.82857142857144,
+        "ledger_min": 60.0,
+        "draw_Wh": 1050.0,
+        "shaft_Wh": 800.0,
+        "loss_Wh": 250.0,
+        "stored_heat_Wh": 51.65470067453021,
+        "room_heat_Wh": 198.3452993254698,
+        "peak_rise_K": 30.992820404718124,
+        "end_rise_K": 30.992820404718124,
+        "remaining_Wh": 102.0
+      }
+    },
+    "delivery_90pct": {
+      "inputs": {
+        "delivery": 0.9,
+        "shaft_W": 800,
+        "duty": 1.0,
+        "efficiency": 0.8,
+        "aux_W": 50,
+        "C_J_K": 6000,
+        "G_W_K": 8
+      },
+      "output": {
+        "available_Wh": 1036.8,
+        "mean_bus_W": 1050.0,
+        "peak_bus_W": 1050.0,
+        "one_hour_margin_Wh": -13.200000000000045,
+        "runtime_min": 59.245714285714286,
+        "ledger_min": 59.245714285714286,
+        "draw_Wh": 1036.8,
+        "shaft_Wh": 789.9428571428572,
+        "loss_Wh": 246.85714285714286,
+        "stored_heat_Wh": 51.62803943716594,
+        "room_heat_Wh": 195.22910341997692,
+        "peak_rise_K": 30.976823662299562,
+        "end_rise_K": 30.976823662299562,
+        "remaining_Wh": 0.0
+      }
+    },
+    "efficiency_60pct": {
+      "inputs": {
+        "delivery": 1.0,
+        "shaft_W": 800,
+        "duty": 1.0,
+        "efficiency": 0.6,
+        "aux_W": 50,
+        "C_J_K": 6000,
+        "G_W_K": 8
+      },
+      "output": {
+        "available_Wh": 1152.0,
+        "mean_bus_W": 1383.3333333333335,
+        "peak_bus_W": 1383.3333333333335,
+        "one_hour_margin_Wh": -231.33333333333348,
+        "runtime_min": 49.966265060240964,
+        "ledger_min": 49.966265060240964,
+        "draw_Wh": 1152.0,
+        "shaft_Wh": 666.2168674698795,
+        "loss_Wh": 485.7831325301205,
+        "stored_heat_Wh": 119.29590363448341,
+        "room_heat_Wh": 366.48722889563714,
+        "peak_rise_K": 71.57754218069005,
+        "end_rise_K": 71.57754218069005,
+        "remaining_Wh": 0.0
+      }
+    },
+    "half_pulsed": {
+      "inputs": {
+        "delivery": 1.0,
+        "shaft_W": 800,
+        "duty": 0.5,
+        "efficiency": 0.8,
+        "aux_W": 50,
+        "C_J_K": 6000,
+        "G_W_K": 8
+      },
+      "output": {
+        "available_Wh": 1152.0,
+        "mean_bus_W": 550.0,
+        "peak_bus_W": 1050.0,
+        "one_hour_margin_Wh": 602.0,
+        "runtime_min": 125.35238095238095,
+        "ledger_min": 60.0,
+        "draw_Wh": 550.0,
+        "shaft_Wh": 400.0,
+        "loss_Wh": 150.0,
+        "stored_heat_Wh": 30.57963788885496,
+        "room_heat_Wh": 119.42036211114502,
+        "peak_rise_K": 18.841502612670787,
+        "end_rise_K": 18.34778273331298,
+        "remaining_Wh": 602.0
+      }
+    },
+    "steady_400W": {
+      "inputs": {
+        "delivery": 1.0,
+        "shaft_W": 400,
+        "duty": 1.0,
+        "efficiency": 0.8,
+        "aux_W": 50,
+        "C_J_K": 6000,
+        "G_W_K": 8
+      },
+      "output": {
+        "available_Wh": 1152.0,
+        "mean_bus_W": 550.0,
+        "peak_bus_W": 550.0,
+        "one_hour_margin_Wh": 602.0,
+        "runtime_min": 125.67272727272727,
+        "ledger_min": 60.0,
+        "draw_Wh": 550.0,
+        "shaft_Wh": 400.0,
+        "loss_Wh": 150.0,
+        "stored_heat_Wh": 30.992820404718117,
+        "room_heat_Wh": 119.00717959528187,
+        "peak_rise_K": 18.59569224283087,
+        "end_rise_K": 18.59569224283087,
+        "remaining_Wh": 602.0
+      }
+    },
+    "no_extra_heat": {
+      "inputs": {
+        "delivery": 1.0,
+        "shaft_W": 800,
+        "duty": 1.0,
+        "efficiency": 1.0,
+        "aux_W": 0,
+        "C_J_K": 6000,
+        "G_W_K": 8
+      },
+      "output": {
+        "available_Wh": 1152.0,
+        "mean_bus_W": 800.0,
+        "peak_bus_W": 800.0,
+        "one_hour_margin_Wh": 352.0,
+        "runtime_min": 86.4,
+        "ledger_min": 60.0,
+        "draw_Wh": 800.0,
+        "shaft_Wh": 800.0,
+        "loss_Wh": 0.0,
+        "stored_heat_Wh": 0.0,
+        "room_heat_Wh": 0.0,
+        "peak_rise_K": 0.0,
+        "end_rise_K": 0.0,
+        "remaining_Wh": 352.0
+      }
+    }
+  },
+  "tests": {
+    "original_replay": {
+      "test": "testEfficiencyPenalty",
+      "mutantRejected": true,
+      "independentCases": 972,
+      "invalidInputsRejected": 7,
+      "uiWithMockControls": "changed efficiency, shortfall, reset passed",
+      "baseline": {
+        "capacity": 1440,
+        "held": 288,
+        "available": 1152,
+        "input": 1000,
+        "waste": 200,
+        "minutes": 69.12,
+        "draw": 1000,
+        "required": 1000,
+        "work": 800,
+        "heat": 200,
+        "margin": 152
+      }
+    },
+    "missing_auxiliary_load_rejected": true,
+    "corrected_reserve_test": true,
+    "invalid_inputs_rejected": 8,
+    "max_runtime_error_min": 3.069544618483633e-12,
+    "max_balance_error_Wh": 3.3661962106634746e-12,
+    "max_RK4_error_K": 3.907985046680551e-14,
+    "max_RK4_room_error_Wh": 1.9895196601282805e-13,
+    "RK4_profiles": 5
+  }
+}

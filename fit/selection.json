@@ -1,0 +1,54 @@
+{
+  "unchanged": {
+    "cap_mm": 0,
+    "islands": 646,
+    "variable_islands": 116,
+    "choices": 116,
+    "changed_islands": 0,
+    "changed_triangles": 0,
+    "max_displacement_mm": 0.0,
+    "wearer_pairs": 61,
+    "other_pairs": 128,
+    "new_pairs": 0,
+    "finite_mip_gap": 0.0
+  },
+  "small": {
+    "cap_mm": 15,
+    "islands": 646,
+    "variable_islands": 116,
+    "choices": 330,
+    "changed_islands": 8,
+    "changed_triangles": 1140,
+    "max_displacement_mm": 15.0,
+    "wearer_pairs": 51,
+    "other_pairs": 126,
+    "new_pairs": 0,
+    "finite_mip_gap": 0.0
+  },
+  "balanced": {
+    "cap_mm": 35,
+    "islands": 646,
+    "variable_islands": 116,
+    "choices": 666,
+    "changed_islands": 41,
+    "changed_triangles": 4812,
+    "max_displacement_mm": 33.0417,
+    "wearer_pairs": 31,
+    "other_pairs": 120,
+    "new_pairs": 0,
+    "finite_mip_gap": 0.0
+  },
+  "large": {
+    "cap_mm": 55,
+    "islands": 646,
+    "variable_islands": 116,
+    "choices": 786,
+    "changed_islands": 66,
+    "changed_triangles": 7184,
+    "max_displacement_mm": 50.0,
+    "wearer_pairs": 25,
+    "other_pairs": 120,
+    "new_pairs": 0,
+    "finite_mip_gap": 0.0
+  }
+}

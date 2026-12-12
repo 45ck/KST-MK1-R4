@@ -1,0 +1,77 @@
+{
+  "linked_solution": {
+    "cap_mm": 55,
+    "islands": 646,
+    "variable_islands": 116,
+    "choices": 786,
+    "changed_islands": 4,
+    "changed_triangles": 112,
+    "max_displacement_mm": 25.2532,
+    "wearer_pairs": 57,
+    "other_pairs": 128,
+    "new_pairs": 0,
+    "finite_mip_gap": 0.0,
+    "strict": {
+      "strict_pairs": 55,
+      "equipment_groups": 39,
+      "strict_triangles": 8958,
+      "new_pairs": [],
+      "normal_turn_over_90": 0,
+      "min_area_ratio": 0.9506105834280566,
+      "max_area_ratio": 1.0,
+      "max_vertex_shift_mm": 25.25317356933983,
+      "triangles_changed": 112
+    }
+  },
+  "graphs": {
+    "mesh": {
+      "edges": 1174,
+      "added": 0,
+      "lost": 0,
+      "isolated": 112,
+      "newly_isolated": 0
+    },
+    "revision": {
+      "edges": 1252,
+      "added": 101,
+      "lost": 23,
+      "isolated": 112,
+      "newly_isolated": 0
+    },
+    "uniform": {
+      "edges": 1390,
+      "added": 307,
+      "lost": 91,
+      "isolated": 76,
+      "newly_isolated": 4
+    },
+    "small": {
+      "edges": 1179,
+      "added": 15,
+      "lost": 10,
+      "isolated": 107,
+      "newly_isolated": 2
+    },
+    "balanced": {
+      "edges": 1239,
+      "added": 91,
+      "lost": 26,
+      "isolated": 98,
+      "newly_isolated": 2
+    },
+    "large": {
+      "edges": 1279,
+      "added": 158,
+      "lost": 53,
+      "isolated": 97,
+      "newly_isolated": 2
+    },
+    "linked": {
+      "edges": 1174,
+      "added": 0,
+      "lost": 0,
+      "isolated": 112,
+      "newly_isolated": 0
+    }
+  }
+}

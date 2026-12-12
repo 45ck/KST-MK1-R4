@@ -1,0 +1,745 @@
+﻿wearer_id,wearer,equipment_id,equipment,layer,mesh,revision,uniform,small,balanced,large
+1,Pilot • flight garment,13,Dorsal spine,frame,177,0,0,177,0,0
+1,Pilot • flight garment,14,Chest harness,frame,1414,0,0,1414,1358,0
+1,Pilot • flight garment,15,Pelvic girdle,frame,658,0,0,658,658,658
+1,Pilot • flight garment,16,Pack cradle,frame,0,0,0,0,0,0
+1,Pilot • flight garment,17,Return reservoir,frame,0,0,0,0,0,0
+1,Pilot • flight garment,18,Pump housing,frame,0,0,0,0,0,0
+1,Pilot • flight garment,19,Right shoulder rocker,frame,20,0,0,20,20,0
+1,Pilot • flight garment,20,Right upper-arm strut,frame,22,30,32,22,22,22
+1,Pilot • flight garment,21,Right elbow and forearm,frame,0,0,0,0,0,0
+1,Pilot • flight garment,22,Right wrist cuff,frame,0,0,0,0,0,0
+1,Pilot • flight garment,23,Right hip ring,frame,78,0,0,78,0,0
+1,Pilot • flight garment,24,Right thigh cylinder,frame,0,0,0,0,0,0
+1,Pilot • flight garment,25,Right knee and shin,frame,0,0,0,0,0,0
+1,Pilot • flight garment,26,Right ankle stirrup,frame,0,0,0,0,0,0
+1,Pilot • flight garment,27,Left shoulder rocker,frame,20,0,0,20,20,0
+1,Pilot • flight garment,28,Left upper-arm strut,frame,24,28,34,24,24,24
+1,Pilot • flight garment,29,Left elbow and forearm,frame,0,0,0,0,0,0
+1,Pilot • flight garment,30,Left wrist cuff,frame,0,0,0,0,0,0
+1,Pilot • flight garment,31,Left hip ring,frame,83,0,0,83,0,0
+1,Pilot • flight garment,32,Left thigh cylinder,frame,0,0,0,0,0,0
+1,Pilot • flight garment,33,Left knee and shin,frame,0,0,0,0,0,0
+1,Pilot • flight garment,34,Left ankle stirrup,frame,0,0,0,0,0,0
+1,Pilot • flight garment,35,Right chest shell,shell,0,0,0,0,0,0
+1,Pilot • flight garment,36,Right collar arc,shell,85,0,0,85,85,85
+1,Pilot • flight garment,37,Right side ribs,shell,124,0,0,124,124,124
+1,Pilot • flight garment,38,Left chest shell,shell,0,0,0,0,0,0
+1,Pilot • flight garment,39,Left collar arc,shell,83,0,0,83,83,83
+1,Pilot • flight garment,40,Left side ribs,shell,124,0,0,124,124,124
+1,Pilot • flight garment,41,Chest bridge,shell,0,0,0,0,0,0
+1,Pilot • flight garment,42,Abdominal segment 1,shell,198,0,0,198,0,0
+1,Pilot • flight garment,43,Abdominal segment 2,shell,148,0,0,0,0,0
+1,Pilot • flight garment,44,Abdominal segment 3,shell,42,0,0,0,0,0
+1,Pilot • flight garment,45,Abdominal segment 4,shell,0,0,0,0,0,0
+1,Pilot • flight garment,46,Pelvic arch,shell,177,0,0,177,177,0
+1,Pilot • flight garment,47,Right hip guard,shell,22,0,0,0,0,0
+1,Pilot • flight garment,48,Left hip guard,shell,22,0,0,0,0,0
+1,Pilot • flight garment,49,Right shoulder dome,shell,194,38,0,194,194,194
+1,Pilot • flight garment,50,Right bicep shell,shell,18,0,0,18,0,0
+1,Pilot • flight garment,51,Right elbow bezel,shell,0,0,0,0,0,0
+1,Pilot • flight garment,52,Right forearm shell,shell,0,0,0,0,0,0
+1,Pilot • flight garment,53,Left shoulder dome,shell,196,42,0,196,196,196
+1,Pilot • flight garment,54,Left bicep shell,shell,22,0,0,22,0,0
+1,Pilot • flight garment,55,Left elbow bezel,shell,0,0,0,0,0,0
+1,Pilot • flight garment,56,Left forearm shell,shell,0,0,0,0,0,0
+1,Pilot • flight garment,57,Right thigh shell,shell,0,0,0,0,0,0
+1,Pilot • flight garment,58,Right outer thigh vane,shell,0,0,0,0,0,0
+1,Pilot • flight garment,59,Right knee shell,shell,0,0,0,0,0,0
+1,Pilot • flight garment,60,Right shin shell,shell,0,0,0,0,0,0
+1,Pilot • flight garment,61,Right ankle cuff,shell,0,0,0,0,0,0
+1,Pilot • flight garment,62,Right boot,shell,0,0,0,0,0,0
+1,Pilot • flight garment,63,Left thigh shell,shell,0,0,0,0,0,0
+1,Pilot • flight garment,64,Left outer thigh vane,shell,0,0,0,0,0,0
+1,Pilot • flight garment,65,Left knee shell,shell,0,0,0,0,0,0
+1,Pilot • flight garment,66,Left shin shell,shell,0,0,0,0,0,0
+1,Pilot • flight garment,67,Left ankle cuff,shell,0,0,0,0,0,0
+1,Pilot • flight garment,68,Left boot,shell,0,0,0,0,0,0
+1,Pilot • flight garment,69,Carbon hood,helmet,0,0,0,0,0,0
+1,Pilot • flight garment,70,Crown plates,helmet,0,0,0,0,0,0
+1,Pilot • flight garment,71,Mirrored faceplate,helmet,0,0,0,0,0,0
+1,Pilot • flight garment,72,Jaw and neck guard,helmet,0,0,0,0,0,0
+1,Pilot • flight garment,73,Side terminal R,helmet,0,0,0,0,0,0
+1,Pilot • flight garment,74,Side terminal L,helmet,0,0,0,0,0,0
+2,Pilot • neck and collar,13,Dorsal spine,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,14,Chest harness,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,15,Pelvic girdle,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,16,Pack cradle,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,17,Return reservoir,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,18,Pump housing,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,19,Right shoulder rocker,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,20,Right upper-arm strut,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,21,Right elbow and forearm,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,22,Right wrist cuff,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,23,Right hip ring,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,24,Right thigh cylinder,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,25,Right knee and shin,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,26,Right ankle stirrup,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,27,Left shoulder rocker,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,28,Left upper-arm strut,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,29,Left elbow and forearm,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,30,Left wrist cuff,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,31,Left hip ring,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,32,Left thigh cylinder,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,33,Left knee and shin,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,34,Left ankle stirrup,frame,0,0,0,0,0,0
+2,Pilot • neck and collar,35,Right chest shell,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,36,Right collar arc,shell,7,0,0,7,7,7
+2,Pilot • neck and collar,37,Right side ribs,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,38,Left chest shell,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,39,Left collar arc,shell,7,0,0,7,7,7
+2,Pilot • neck and collar,40,Left side ribs,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,41,Chest bridge,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,42,Abdominal segment 1,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,43,Abdominal segment 2,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,44,Abdominal segment 3,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,45,Abdominal segment 4,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,46,Pelvic arch,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,47,Right hip guard,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,48,Left hip guard,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,49,Right shoulder dome,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,50,Right bicep shell,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,51,Right elbow bezel,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,52,Right forearm shell,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,53,Left shoulder dome,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,54,Left bicep shell,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,55,Left elbow bezel,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,56,Left forearm shell,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,57,Right thigh shell,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,58,Right outer thigh vane,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,59,Right knee shell,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,60,Right shin shell,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,61,Right ankle cuff,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,62,Right boot,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,63,Left thigh shell,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,64,Left outer thigh vane,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,65,Left knee shell,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,66,Left shin shell,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,67,Left ankle cuff,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,68,Left boot,shell,0,0,0,0,0,0
+2,Pilot • neck and collar,69,Carbon hood,helmet,0,0,0,0,0,0
+2,Pilot • neck and collar,70,Crown plates,helmet,0,0,0,0,0,0
+2,Pilot • neck and collar,71,Mirrored faceplate,helmet,0,0,0,0,0,0
+2,Pilot • neck and collar,72,Jaw and neck guard,helmet,0,0,0,0,0,0
+2,Pilot • neck and collar,73,Side terminal R,helmet,0,0,0,0,0,0
+2,Pilot • neck and collar,74,Side terminal L,helmet,0,0,0,0,0,0
+3,Right leg • flight suit,13,Dorsal spine,frame,0,0,0,0,0,0
+3,Right leg • flight suit,14,Chest harness,frame,0,0,0,0,0,0
+3,Right leg • flight suit,15,Pelvic girdle,frame,0,0,0,0,0,0
+3,Right leg • flight suit,16,Pack cradle,frame,0,0,0,0,0,0
+3,Right leg • flight suit,17,Return reservoir,frame,0,0,0,0,0,0
+3,Right leg • flight suit,18,Pump housing,frame,0,0,0,0,0,0
+3,Right leg • flight suit,19,Right shoulder rocker,frame,0,0,0,0,0,0
+3,Right leg • flight suit,20,Right upper-arm strut,frame,0,0,0,0,0,0
+3,Right leg • flight suit,21,Right elbow and forearm,frame,0,0,0,0,0,0
+3,Right leg • flight suit,22,Right wrist cuff,frame,0,0,0,0,0,0
+3,Right leg • flight suit,23,Right hip ring,frame,46,0,0,46,29,29
+3,Right leg • flight suit,24,Right thigh cylinder,frame,373,0,0,373,373,373
+3,Right leg • flight suit,25,Right knee and shin,frame,199,0,0,199,0,0
+3,Right leg • flight suit,26,Right ankle stirrup,frame,0,0,10,0,0,0
+3,Right leg • flight suit,27,Left shoulder rocker,frame,0,0,0,0,0,0
+3,Right leg • flight suit,28,Left upper-arm strut,frame,0,0,0,0,0,0
+3,Right leg • flight suit,29,Left elbow and forearm,frame,0,0,0,0,0,0
+3,Right leg • flight suit,30,Left wrist cuff,frame,0,0,0,0,0,0
+3,Right leg • flight suit,31,Left hip ring,frame,0,0,0,0,0,0
+3,Right leg • flight suit,32,Left thigh cylinder,frame,0,0,0,0,0,0
+3,Right leg • flight suit,33,Left knee and shin,frame,0,0,0,0,0,0
+3,Right leg • flight suit,34,Left ankle stirrup,frame,0,0,0,0,0,0
+3,Right leg • flight suit,35,Right chest shell,shell,0,0,0,0,0,0
+3,Right leg • flight suit,36,Right collar arc,shell,0,0,0,0,0,0
+3,Right leg • flight suit,37,Right side ribs,shell,0,0,0,0,0,0
+3,Right leg • flight suit,38,Left chest shell,shell,0,0,0,0,0,0
+3,Right leg • flight suit,39,Left collar arc,shell,0,0,0,0,0,0
+3,Right leg • flight suit,40,Left side ribs,shell,0,0,0,0,0,0
+3,Right leg • flight suit,41,Chest bridge,shell,0,0,0,0,0,0
+3,Right leg • flight suit,42,Abdominal segment 1,shell,0,0,0,0,0,0
+3,Right leg • flight suit,43,Abdominal segment 2,shell,0,0,0,0,0,0
+3,Right leg • flight suit,44,Abdominal segment 3,shell,0,0,0,0,0,0
+3,Right leg • flight suit,45,Abdominal segment 4,shell,0,0,0,0,0,0
+3,Right leg • flight suit,46,Pelvic arch,shell,0,0,0,0,0,0
+3,Right leg • flight suit,47,Right hip guard,shell,16,0,0,0,0,0
+3,Right leg • flight suit,48,Left hip guard,shell,0,0,0,0,0,0
+3,Right leg • flight suit,49,Right shoulder dome,shell,0,0,0,0,0,0
+3,Right leg • flight suit,50,Right bicep shell,shell,0,0,0,0,0,0
+3,Right leg • flight suit,51,Right elbow bezel,shell,0,0,0,0,0,0
+3,Right leg • flight suit,52,Right forearm shell,shell,0,0,0,0,0,0
+3,Right leg • flight suit,53,Left shoulder dome,shell,0,0,0,0,0,0
+3,Right leg • flight suit,54,Left bicep shell,shell,0,0,0,0,0,0
+3,Right leg • flight suit,55,Left elbow bezel,shell,0,0,0,0,0,0
+3,Right leg • flight suit,56,Left forearm shell,shell,0,0,0,0,0,0
+3,Right leg • flight suit,57,Right thigh shell,shell,0,0,0,0,0,0
+3,Right leg • flight suit,58,Right outer thigh vane,shell,0,0,0,0,0,0
+3,Right leg • flight suit,59,Right knee shell,shell,0,0,0,0,0,0
+3,Right leg • flight suit,60,Right shin shell,shell,48,0,0,0,0,0
+3,Right leg • flight suit,61,Right ankle cuff,shell,0,0,0,0,0,0
+3,Right leg • flight suit,62,Right boot,shell,52,50,52,52,52,52
+3,Right leg • flight suit,63,Left thigh shell,shell,0,0,0,0,0,0
+3,Right leg • flight suit,64,Left outer thigh vane,shell,0,0,0,0,0,0
+3,Right leg • flight suit,65,Left knee shell,shell,0,0,0,0,0,0
+3,Right leg • flight suit,66,Left shin shell,shell,0,0,0,0,0,0
+3,Right leg • flight suit,67,Left ankle cuff,shell,0,0,0,0,0,0
+3,Right leg • flight suit,68,Left boot,shell,0,0,0,0,0,0
+3,Right leg • flight suit,69,Carbon hood,helmet,0,0,0,0,0,0
+3,Right leg • flight suit,70,Crown plates,helmet,0,0,0,0,0,0
+3,Right leg • flight suit,71,Mirrored faceplate,helmet,0,0,0,0,0,0
+3,Right leg • flight suit,72,Jaw and neck guard,helmet,0,0,0,0,0,0
+3,Right leg • flight suit,73,Side terminal R,helmet,0,0,0,0,0,0
+3,Right leg • flight suit,74,Side terminal L,helmet,0,0,0,0,0,0
+4,Right foot • soft boot,13,Dorsal spine,frame,0,0,0,0,0,0
+4,Right foot • soft boot,14,Chest harness,frame,0,0,0,0,0,0
+4,Right foot • soft boot,15,Pelvic girdle,frame,0,0,0,0,0,0
+4,Right foot • soft boot,16,Pack cradle,frame,0,0,0,0,0,0
+4,Right foot • soft boot,17,Return reservoir,frame,0,0,0,0,0,0
+4,Right foot • soft boot,18,Pump housing,frame,0,0,0,0,0,0
+4,Right foot • soft boot,19,Right shoulder rocker,frame,0,0,0,0,0,0
+4,Right foot • soft boot,20,Right upper-arm strut,frame,0,0,0,0,0,0
+4,Right foot • soft boot,21,Right elbow and forearm,frame,0,0,0,0,0,0
+4,Right foot • soft boot,22,Right wrist cuff,frame,0,0,0,0,0,0
+4,Right foot • soft boot,23,Right hip ring,frame,0,0,0,0,0,0
+4,Right foot • soft boot,24,Right thigh cylinder,frame,0,0,0,0,0,0
+4,Right foot • soft boot,25,Right knee and shin,frame,20,0,0,20,0,0
+4,Right foot • soft boot,26,Right ankle stirrup,frame,225,0,36,203,203,203
+4,Right foot • soft boot,27,Left shoulder rocker,frame,0,0,0,0,0,0
+4,Right foot • soft boot,28,Left upper-arm strut,frame,0,0,0,0,0,0
+4,Right foot • soft boot,29,Left elbow and forearm,frame,0,0,0,0,0,0
+4,Right foot • soft boot,30,Left wrist cuff,frame,0,0,0,0,0,0
+4,Right foot • soft boot,31,Left hip ring,frame,0,0,0,0,0,0
+4,Right foot • soft boot,32,Left thigh cylinder,frame,0,0,0,0,0,0
+4,Right foot • soft boot,33,Left knee and shin,frame,0,0,0,0,0,0
+4,Right foot • soft boot,34,Left ankle stirrup,frame,0,0,0,0,0,0
+4,Right foot • soft boot,35,Right chest shell,shell,0,0,0,0,0,0
+4,Right foot • soft boot,36,Right collar arc,shell,0,0,0,0,0,0
+4,Right foot • soft boot,37,Right side ribs,shell,0,0,0,0,0,0
+4,Right foot • soft boot,38,Left chest shell,shell,0,0,0,0,0,0
+4,Right foot • soft boot,39,Left collar arc,shell,0,0,0,0,0,0
+4,Right foot • soft boot,40,Left side ribs,shell,0,0,0,0,0,0
+4,Right foot • soft boot,41,Chest bridge,shell,0,0,0,0,0,0
+4,Right foot • soft boot,42,Abdominal segment 1,shell,0,0,0,0,0,0
+4,Right foot • soft boot,43,Abdominal segment 2,shell,0,0,0,0,0,0
+4,Right foot • soft boot,44,Abdominal segment 3,shell,0,0,0,0,0,0
+4,Right foot • soft boot,45,Abdominal segment 4,shell,0,0,0,0,0,0
+4,Right foot • soft boot,46,Pelvic arch,shell,0,0,0,0,0,0
+4,Right foot • soft boot,47,Right hip guard,shell,0,0,0,0,0,0
+4,Right foot • soft boot,48,Left hip guard,shell,0,0,0,0,0,0
+4,Right foot • soft boot,49,Right shoulder dome,shell,0,0,0,0,0,0
+4,Right foot • soft boot,50,Right bicep shell,shell,0,0,0,0,0,0
+4,Right foot • soft boot,51,Right elbow bezel,shell,0,0,0,0,0,0
+4,Right foot • soft boot,52,Right forearm shell,shell,0,0,0,0,0,0
+4,Right foot • soft boot,53,Left shoulder dome,shell,0,0,0,0,0,0
+4,Right foot • soft boot,54,Left bicep shell,shell,0,0,0,0,0,0
+4,Right foot • soft boot,55,Left elbow bezel,shell,0,0,0,0,0,0
+4,Right foot • soft boot,56,Left forearm shell,shell,0,0,0,0,0,0
+4,Right foot • soft boot,57,Right thigh shell,shell,0,0,0,0,0,0
+4,Right foot • soft boot,58,Right outer thigh vane,shell,0,0,0,0,0,0
+4,Right foot • soft boot,59,Right knee shell,shell,0,0,0,0,0,0
+4,Right foot • soft boot,60,Right shin shell,shell,0,0,0,0,0,0
+4,Right foot • soft boot,61,Right ankle cuff,shell,0,0,0,0,0,0
+4,Right foot • soft boot,62,Right boot,shell,266,115,91,266,266,266
+4,Right foot • soft boot,63,Left thigh shell,shell,0,0,0,0,0,0
+4,Right foot • soft boot,64,Left outer thigh vane,shell,0,0,0,0,0,0
+4,Right foot • soft boot,65,Left knee shell,shell,0,0,0,0,0,0
+4,Right foot • soft boot,66,Left shin shell,shell,0,0,0,0,0,0
+4,Right foot • soft boot,67,Left ankle cuff,shell,0,0,0,0,0,0
+4,Right foot • soft boot,68,Left boot,shell,0,0,0,0,0,0
+4,Right foot • soft boot,69,Carbon hood,helmet,0,0,0,0,0,0
+4,Right foot • soft boot,70,Crown plates,helmet,0,0,0,0,0,0
+4,Right foot • soft boot,71,Mirrored faceplate,helmet,0,0,0,0,0,0
+4,Right foot • soft boot,72,Jaw and neck guard,helmet,0,0,0,0,0,0
+4,Right foot • soft boot,73,Side terminal R,helmet,0,0,0,0,0,0
+4,Right foot • soft boot,74,Side terminal L,helmet,0,0,0,0,0,0
+5,Right arm • sleeve,13,Dorsal spine,frame,0,0,0,0,0,0
+5,Right arm • sleeve,14,Chest harness,frame,19,0,0,19,0,0
+5,Right arm • sleeve,15,Pelvic girdle,frame,0,0,0,0,0,0
+5,Right arm • sleeve,16,Pack cradle,frame,0,0,0,0,0,0
+5,Right arm • sleeve,17,Return reservoir,frame,0,0,0,0,0,0
+5,Right arm • sleeve,18,Pump housing,frame,0,0,0,0,0,0
+5,Right arm • sleeve,19,Right shoulder rocker,frame,87,22,0,87,87,0
+5,Right arm • sleeve,20,Right upper-arm strut,frame,706,101,134,706,706,706
+5,Right arm • sleeve,21,Right elbow and forearm,frame,271,0,0,271,0,0
+5,Right arm • sleeve,22,Right wrist cuff,frame,179,0,0,179,0,0
+5,Right arm • sleeve,23,Right hip ring,frame,0,0,0,0,0,0
+5,Right arm • sleeve,24,Right thigh cylinder,frame,0,0,0,0,0,0
+5,Right arm • sleeve,25,Right knee and shin,frame,0,0,0,0,0,0
+5,Right arm • sleeve,26,Right ankle stirrup,frame,0,0,0,0,0,0
+5,Right arm • sleeve,27,Left shoulder rocker,frame,0,0,0,0,0,0
+5,Right arm • sleeve,28,Left upper-arm strut,frame,0,0,0,0,0,0
+5,Right arm • sleeve,29,Left elbow and forearm,frame,0,0,0,0,0,0
+5,Right arm • sleeve,30,Left wrist cuff,frame,0,0,0,0,0,0
+5,Right arm • sleeve,31,Left hip ring,frame,0,0,0,0,0,0
+5,Right arm • sleeve,32,Left thigh cylinder,frame,0,0,0,0,0,0
+5,Right arm • sleeve,33,Left knee and shin,frame,0,0,0,0,0,0
+5,Right arm • sleeve,34,Left ankle stirrup,frame,0,0,0,0,0,0
+5,Right arm • sleeve,35,Right chest shell,shell,0,0,0,0,0,0
+5,Right arm • sleeve,36,Right collar arc,shell,37,0,20,37,37,37
+5,Right arm • sleeve,37,Right side ribs,shell,0,0,0,0,0,0
+5,Right arm • sleeve,38,Left chest shell,shell,0,0,0,0,0,0
+5,Right arm • sleeve,39,Left collar arc,shell,0,0,0,0,0,0
+5,Right arm • sleeve,40,Left side ribs,shell,0,0,0,0,0,0
+5,Right arm • sleeve,41,Chest bridge,shell,0,0,0,0,0,0
+5,Right arm • sleeve,42,Abdominal segment 1,shell,0,0,0,0,0,0
+5,Right arm • sleeve,43,Abdominal segment 2,shell,0,0,0,0,0,0
+5,Right arm • sleeve,44,Abdominal segment 3,shell,0,0,0,0,0,0
+5,Right arm • sleeve,45,Abdominal segment 4,shell,0,0,0,0,0,0
+5,Right arm • sleeve,46,Pelvic arch,shell,0,0,0,0,0,0
+5,Right arm • sleeve,47,Right hip guard,shell,0,0,0,0,0,0
+5,Right arm • sleeve,48,Left hip guard,shell,0,0,0,0,0,0
+5,Right arm • sleeve,49,Right shoulder dome,shell,0,0,0,0,0,0
+5,Right arm • sleeve,50,Right bicep shell,shell,0,0,0,0,0,0
+5,Right arm • sleeve,51,Right elbow bezel,shell,42,0,0,42,0,0
+5,Right arm • sleeve,52,Right forearm shell,shell,0,0,0,0,0,0
+5,Right arm • sleeve,53,Left shoulder dome,shell,0,0,0,0,0,0
+5,Right arm • sleeve,54,Left bicep shell,shell,0,0,0,0,0,0
+5,Right arm • sleeve,55,Left elbow bezel,shell,0,0,0,0,0,0
+5,Right arm • sleeve,56,Left forearm shell,shell,0,0,0,0,0,0
+5,Right arm • sleeve,57,Right thigh shell,shell,0,0,0,0,0,0
+5,Right arm • sleeve,58,Right outer thigh vane,shell,0,0,0,0,0,0
+5,Right arm • sleeve,59,Right knee shell,shell,0,0,0,0,0,0
+5,Right arm • sleeve,60,Right shin shell,shell,0,0,0,0,0,0
+5,Right arm • sleeve,61,Right ankle cuff,shell,0,0,0,0,0,0
+5,Right arm • sleeve,62,Right boot,shell,0,0,0,0,0,0
+5,Right arm • sleeve,63,Left thigh shell,shell,0,0,0,0,0,0
+5,Right arm • sleeve,64,Left outer thigh vane,shell,0,0,0,0,0,0
+5,Right arm • sleeve,65,Left knee shell,shell,0,0,0,0,0,0
+5,Right arm • sleeve,66,Left shin shell,shell,0,0,0,0,0,0
+5,Right arm • sleeve,67,Left ankle cuff,shell,0,0,0,0,0,0
+5,Right arm • sleeve,68,Left boot,shell,0,0,0,0,0,0
+5,Right arm • sleeve,69,Carbon hood,helmet,0,0,0,0,0,0
+5,Right arm • sleeve,70,Crown plates,helmet,0,0,0,0,0,0
+5,Right arm • sleeve,71,Mirrored faceplate,helmet,0,0,0,0,0,0
+5,Right arm • sleeve,72,Jaw and neck guard,helmet,0,0,0,0,0,0
+5,Right arm • sleeve,73,Side terminal R,helmet,0,0,0,0,0,0
+5,Right arm • sleeve,74,Side terminal L,helmet,0,0,0,0,0,0
+6,Right hand • glove,13,Dorsal spine,frame,0,0,0,0,0,0
+6,Right hand • glove,14,Chest harness,frame,0,0,0,0,0,0
+6,Right hand • glove,15,Pelvic girdle,frame,0,0,0,0,0,0
+6,Right hand • glove,16,Pack cradle,frame,0,0,0,0,0,0
+6,Right hand • glove,17,Return reservoir,frame,0,0,0,0,0,0
+6,Right hand • glove,18,Pump housing,frame,0,0,0,0,0,0
+6,Right hand • glove,19,Right shoulder rocker,frame,0,0,0,0,0,0
+6,Right hand • glove,20,Right upper-arm strut,frame,0,0,0,0,0,0
+6,Right hand • glove,21,Right elbow and forearm,frame,0,0,0,0,0,0
+6,Right hand • glove,22,Right wrist cuff,frame,39,0,0,39,0,0
+6,Right hand • glove,23,Right hip ring,frame,0,0,0,0,0,0
+6,Right hand • glove,24,Right thigh cylinder,frame,0,0,0,0,0,0
+6,Right hand • glove,25,Right knee and shin,frame,0,0,0,0,0,0
+6,Right hand • glove,26,Right ankle stirrup,frame,0,0,0,0,0,0
+6,Right hand • glove,27,Left shoulder rocker,frame,0,0,0,0,0,0
+6,Right hand • glove,28,Left upper-arm strut,frame,0,0,0,0,0,0
+6,Right hand • glove,29,Left elbow and forearm,frame,0,0,0,0,0,0
+6,Right hand • glove,30,Left wrist cuff,frame,0,0,0,0,0,0
+6,Right hand • glove,31,Left hip ring,frame,0,0,0,0,0,0
+6,Right hand • glove,32,Left thigh cylinder,frame,0,0,0,0,0,0
+6,Right hand • glove,33,Left knee and shin,frame,0,0,0,0,0,0
+6,Right hand • glove,34,Left ankle stirrup,frame,0,0,0,0,0,0
+6,Right hand • glove,35,Right chest shell,shell,0,0,0,0,0,0
+6,Right hand • glove,36,Right collar arc,shell,0,0,0,0,0,0
+6,Right hand • glove,37,Right side ribs,shell,0,0,0,0,0,0
+6,Right hand • glove,38,Left chest shell,shell,0,0,0,0,0,0
+6,Right hand • glove,39,Left collar arc,shell,0,0,0,0,0,0
+6,Right hand • glove,40,Left side ribs,shell,0,0,0,0,0,0
+6,Right hand • glove,41,Chest bridge,shell,0,0,0,0,0,0
+6,Right hand • glove,42,Abdominal segment 1,shell,0,0,0,0,0,0
+6,Right hand • glove,43,Abdominal segment 2,shell,0,0,0,0,0,0
+6,Right hand • glove,44,Abdominal segment 3,shell,0,0,0,0,0,0
+6,Right hand • glove,45,Abdominal segment 4,shell,0,0,0,0,0,0
+6,Right hand • glove,46,Pelvic arch,shell,0,0,0,0,0,0
+6,Right hand • glove,47,Right hip guard,shell,0,0,0,0,0,0
+6,Right hand • glove,48,Left hip guard,shell,0,0,0,0,0,0
+6,Right hand • glove,49,Right shoulder dome,shell,0,0,0,0,0,0
+6,Right hand • glove,50,Right bicep shell,shell,0,0,0,0,0,0
+6,Right hand • glove,51,Right elbow bezel,shell,0,0,0,0,0,0
+6,Right hand • glove,52,Right forearm shell,shell,0,0,0,0,0,0
+6,Right hand • glove,53,Left shoulder dome,shell,0,0,0,0,0,0
+6,Right hand • glove,54,Left bicep shell,shell,0,0,0,0,0,0
+6,Right hand • glove,55,Left elbow bezel,shell,0,0,0,0,0,0
+6,Right hand • glove,56,Left forearm shell,shell,0,0,0,0,0,0
+6,Right hand • glove,57,Right thigh shell,shell,0,0,0,0,0,0
+6,Right hand • glove,58,Right outer thigh vane,shell,0,0,0,0,0,0
+6,Right hand • glove,59,Right knee shell,shell,0,0,0,0,0,0
+6,Right hand • glove,60,Right shin shell,shell,0,0,0,0,0,0
+6,Right hand • glove,61,Right ankle cuff,shell,0,0,0,0,0,0
+6,Right hand • glove,62,Right boot,shell,0,0,0,0,0,0
+6,Right hand • glove,63,Left thigh shell,shell,0,0,0,0,0,0
+6,Right hand • glove,64,Left outer thigh vane,shell,0,0,0,0,0,0
+6,Right hand • glove,65,Left knee shell,shell,0,0,0,0,0,0
+6,Right hand • glove,66,Left shin shell,shell,0,0,0,0,0,0
+6,Right hand • glove,67,Left ankle cuff,shell,0,0,0,0,0,0
+6,Right hand • glove,68,Left boot,shell,0,0,0,0,0,0
+6,Right hand • glove,69,Carbon hood,helmet,0,0,0,0,0,0
+6,Right hand • glove,70,Crown plates,helmet,0,0,0,0,0,0
+6,Right hand • glove,71,Mirrored faceplate,helmet,0,0,0,0,0,0
+6,Right hand • glove,72,Jaw and neck guard,helmet,0,0,0,0,0,0
+6,Right hand • glove,73,Side terminal R,helmet,0,0,0,0,0,0
+6,Right hand • glove,74,Side terminal L,helmet,0,0,0,0,0,0
+7,Left leg • flight suit,13,Dorsal spine,frame,0,0,0,0,0,0
+7,Left leg • flight suit,14,Chest harness,frame,0,0,0,0,0,0
+7,Left leg • flight suit,15,Pelvic girdle,frame,0,0,0,0,0,0
+7,Left leg • flight suit,16,Pack cradle,frame,0,0,0,0,0,0
+7,Left leg • flight suit,17,Return reservoir,frame,0,0,0,0,0,0
+7,Left leg • flight suit,18,Pump housing,frame,0,0,0,0,0,0
+7,Left leg • flight suit,19,Right shoulder rocker,frame,0,0,0,0,0,0
+7,Left leg • flight suit,20,Right upper-arm strut,frame,0,0,0,0,0,0
+7,Left leg • flight suit,21,Right elbow and forearm,frame,0,0,0,0,0,0
+7,Left leg • flight suit,22,Right wrist cuff,frame,0,0,0,0,0,0
+7,Left leg • flight suit,23,Right hip ring,frame,0,0,0,0,0,0
+7,Left leg • flight suit,24,Right thigh cylinder,frame,0,0,0,0,0,0
+7,Left leg • flight suit,25,Right knee and shin,frame,0,0,0,0,0,0
+7,Left leg • flight suit,26,Right ankle stirrup,frame,0,0,0,0,0,0
+7,Left leg • flight suit,27,Left shoulder rocker,frame,0,0,0,0,0,0
+7,Left leg • flight suit,28,Left upper-arm strut,frame,0,0,0,0,0,0
+7,Left leg • flight suit,29,Left elbow and forearm,frame,0,0,0,0,0,0
+7,Left leg • flight suit,30,Left wrist cuff,frame,0,0,0,0,0,0
+7,Left leg • flight suit,31,Left hip ring,frame,53,0,0,53,33,33
+7,Left leg • flight suit,32,Left thigh cylinder,frame,375,0,0,375,375,375
+7,Left leg • flight suit,33,Left knee and shin,frame,198,0,0,198,0,0
+7,Left leg • flight suit,34,Left ankle stirrup,frame,0,0,10,0,0,0
+7,Left leg • flight suit,35,Right chest shell,shell,0,0,0,0,0,0
+7,Left leg • flight suit,36,Right collar arc,shell,0,0,0,0,0,0
+7,Left leg • flight suit,37,Right side ribs,shell,0,0,0,0,0,0
+7,Left leg • flight suit,38,Left chest shell,shell,0,0,0,0,0,0
+7,Left leg • flight suit,39,Left collar arc,shell,0,0,0,0,0,0
+7,Left leg • flight suit,40,Left side ribs,shell,0,0,0,0,0,0
+7,Left leg • flight suit,41,Chest bridge,shell,0,0,0,0,0,0
+7,Left leg • flight suit,42,Abdominal segment 1,shell,0,0,0,0,0,0
+7,Left leg • flight suit,43,Abdominal segment 2,shell,0,0,0,0,0,0
+7,Left leg • flight suit,44,Abdominal segment 3,shell,0,0,0,0,0,0
+7,Left leg • flight suit,45,Abdominal segment 4,shell,0,0,0,0,0,0
+7,Left leg • flight suit,46,Pelvic arch,shell,0,0,0,0,0,0
+7,Left leg • flight suit,47,Right hip guard,shell,0,0,0,0,0,0
+7,Left leg • flight suit,48,Left hip guard,shell,16,0,0,0,0,0
+7,Left leg • flight suit,49,Right shoulder dome,shell,0,0,0,0,0,0
+7,Left leg • flight suit,50,Right bicep shell,shell,0,0,0,0,0,0
+7,Left leg • flight suit,51,Right elbow bezel,shell,0,0,0,0,0,0
+7,Left leg • flight suit,52,Right forearm shell,shell,0,0,0,0,0,0
+7,Left leg • flight suit,53,Left shoulder dome,shell,0,0,0,0,0,0
+7,Left leg • flight suit,54,Left bicep shell,shell,0,0,0,0,0,0
+7,Left leg • flight suit,55,Left elbow bezel,shell,0,0,0,0,0,0
+7,Left leg • flight suit,56,Left forearm shell,shell,0,0,0,0,0,0
+7,Left leg • flight suit,57,Right thigh shell,shell,0,0,0,0,0,0
+7,Left leg • flight suit,58,Right outer thigh vane,shell,0,0,0,0,0,0
+7,Left leg • flight suit,59,Right knee shell,shell,0,0,0,0,0,0
+7,Left leg • flight suit,60,Right shin shell,shell,0,0,0,0,0,0
+7,Left leg • flight suit,61,Right ankle cuff,shell,0,0,0,0,0,0
+7,Left leg • flight suit,62,Right boot,shell,0,0,0,0,0,0
+7,Left leg • flight suit,63,Left thigh shell,shell,0,0,0,0,0,0
+7,Left leg • flight suit,64,Left outer thigh vane,shell,0,0,0,0,0,0
+7,Left leg • flight suit,65,Left knee shell,shell,0,0,0,0,0,0
+7,Left leg • flight suit,66,Left shin shell,shell,48,0,0,0,0,0
+7,Left leg • flight suit,67,Left ankle cuff,shell,0,0,0,0,0,0
+7,Left leg • flight suit,68,Left boot,shell,52,50,52,52,52,52
+7,Left leg • flight suit,69,Carbon hood,helmet,0,0,0,0,0,0
+7,Left leg • flight suit,70,Crown plates,helmet,0,0,0,0,0,0
+7,Left leg • flight suit,71,Mirrored faceplate,helmet,0,0,0,0,0,0
+7,Left leg • flight suit,72,Jaw and neck guard,helmet,0,0,0,0,0,0
+7,Left leg • flight suit,73,Side terminal R,helmet,0,0,0,0,0,0
+7,Left leg • flight suit,74,Side terminal L,helmet,0,0,0,0,0,0
+8,Left foot • soft boot,13,Dorsal spine,frame,0,0,0,0,0,0
+8,Left foot • soft boot,14,Chest harness,frame,0,0,0,0,0,0
+8,Left foot • soft boot,15,Pelvic girdle,frame,0,0,0,0,0,0
+8,Left foot • soft boot,16,Pack cradle,frame,0,0,0,0,0,0
+8,Left foot • soft boot,17,Return reservoir,frame,0,0,0,0,0,0
+8,Left foot • soft boot,18,Pump housing,frame,0,0,0,0,0,0
+8,Left foot • soft boot,19,Right shoulder rocker,frame,0,0,0,0,0,0
+8,Left foot • soft boot,20,Right upper-arm strut,frame,0,0,0,0,0,0
+8,Left foot • soft boot,21,Right elbow and forearm,frame,0,0,0,0,0,0
+8,Left foot • soft boot,22,Right wrist cuff,frame,0,0,0,0,0,0
+8,Left foot • soft boot,23,Right hip ring,frame,0,0,0,0,0,0
+8,Left foot • soft boot,24,Right thigh cylinder,frame,0,0,0,0,0,0
+8,Left foot • soft boot,25,Right knee and shin,frame,0,0,0,0,0,0
+8,Left foot • soft boot,26,Right ankle stirrup,frame,0,0,0,0,0,0
+8,Left foot • soft boot,27,Left shoulder rocker,frame,0,0,0,0,0,0
+8,Left foot • soft boot,28,Left upper-arm strut,frame,0,0,0,0,0,0
+8,Left foot • soft boot,29,Left elbow and forearm,frame,0,0,0,0,0,0
+8,Left foot • soft boot,30,Left wrist cuff,frame,0,0,0,0,0,0
+8,Left foot • soft boot,31,Left hip ring,frame,0,0,0,0,0,0
+8,Left foot • soft boot,32,Left thigh cylinder,frame,0,0,0,0,0,0
+8,Left foot • soft boot,33,Left knee and shin,frame,23,0,0,23,0,0
+8,Left foot • soft boot,34,Left ankle stirrup,frame,232,0,38,205,205,205
+8,Left foot • soft boot,35,Right chest shell,shell,0,0,0,0,0,0
+8,Left foot • soft boot,36,Right collar arc,shell,0,0,0,0,0,0
+8,Left foot • soft boot,37,Right side ribs,shell,0,0,0,0,0,0
+8,Left foot • soft boot,38,Left chest shell,shell,0,0,0,0,0,0
+8,Left foot • soft boot,39,Left collar arc,shell,0,0,0,0,0,0
+8,Left foot • soft boot,40,Left side ribs,shell,0,0,0,0,0,0
+8,Left foot • soft boot,41,Chest bridge,shell,0,0,0,0,0,0
+8,Left foot • soft boot,42,Abdominal segment 1,shell,0,0,0,0,0,0
+8,Left foot • soft boot,43,Abdominal segment 2,shell,0,0,0,0,0,0
+8,Left foot • soft boot,44,Abdominal segment 3,shell,0,0,0,0,0,0
+8,Left foot • soft boot,45,Abdominal segment 4,shell,0,0,0,0,0,0
+8,Left foot • soft boot,46,Pelvic arch,shell,0,0,0,0,0,0
+8,Left foot • soft boot,47,Right hip guard,shell,0,0,0,0,0,0
+8,Left foot • soft boot,48,Left hip guard,shell,0,0,0,0,0,0
+8,Left foot • soft boot,49,Right shoulder dome,shell,0,0,0,0,0,0
+8,Left foot • soft boot,50,Right bicep shell,shell,0,0,0,0,0,0
+8,Left foot • soft boot,51,Right elbow bezel,shell,0,0,0,0,0,0
+8,Left foot • soft boot,52,Right forearm shell,shell,0,0,0,0,0,0
+8,Left foot • soft boot,53,Left shoulder dome,shell,0,0,0,0,0,0
+8,Left foot • soft boot,54,Left bicep shell,shell,0,0,0,0,0,0
+8,Left foot • soft boot,55,Left elbow bezel,shell,0,0,0,0,0,0
+8,Left foot • soft boot,56,Left forearm shell,shell,0,0,0,0,0,0
+8,Left foot • soft boot,57,Right thigh shell,shell,0,0,0,0,0,0
+8,Left foot • soft boot,58,Right outer thigh vane,shell,0,0,0,0,0,0
+8,Left foot • soft boot,59,Right knee shell,shell,0,0,0,0,0,0
+8,Left foot • soft boot,60,Right shin shell,shell,0,0,0,0,0,0
+8,Left foot • soft boot,61,Right ankle cuff,shell,0,0,0,0,0,0
+8,Left foot • soft boot,62,Right boot,shell,0,0,0,0,0,0
+8,Left foot • soft boot,63,Left thigh shell,shell,0,0,0,0,0,0
+8,Left foot • soft boot,64,Left outer thigh vane,shell,0,0,0,0,0,0
+8,Left foot • soft boot,65,Left knee shell,shell,0,0,0,0,0,0
+8,Left foot • soft boot,66,Left shin shell,shell,0,0,0,0,0,0
+8,Left foot • soft boot,67,Left ankle cuff,shell,0,0,0,0,0,0
+8,Left foot • soft boot,68,Left boot,shell,264,117,91,264,264,264
+8,Left foot • soft boot,69,Carbon hood,helmet,0,0,0,0,0,0
+8,Left foot • soft boot,70,Crown plates,helmet,0,0,0,0,0,0
+8,Left foot • soft boot,71,Mirrored faceplate,helmet,0,0,0,0,0,0
+8,Left foot • soft boot,72,Jaw and neck guard,helmet,0,0,0,0,0,0
+8,Left foot • soft boot,73,Side terminal R,helmet,0,0,0,0,0,0
+8,Left foot • soft boot,74,Side terminal L,helmet,0,0,0,0,0,0
+9,Left arm • sleeve,13,Dorsal spine,frame,0,0,0,0,0,0
+9,Left arm • sleeve,14,Chest harness,frame,18,0,0,18,0,0
+9,Left arm • sleeve,15,Pelvic girdle,frame,0,0,0,0,0,0
+9,Left arm • sleeve,16,Pack cradle,frame,0,0,0,0,0,0
+9,Left arm • sleeve,17,Return reservoir,frame,0,0,0,0,0,0
+9,Left arm • sleeve,18,Pump housing,frame,0,0,0,0,0,0
+9,Left arm • sleeve,19,Right shoulder rocker,frame,0,0,0,0,0,0
+9,Left arm • sleeve,20,Right upper-arm strut,frame,0,0,0,0,0,0
+9,Left arm • sleeve,21,Right elbow and forearm,frame,0,0,0,0,0,0
+9,Left arm • sleeve,22,Right wrist cuff,frame,0,0,0,0,0,0
+9,Left arm • sleeve,23,Right hip ring,frame,0,0,0,0,0,0
+9,Left arm • sleeve,24,Right thigh cylinder,frame,0,0,0,0,0,0
+9,Left arm • sleeve,25,Right knee and shin,frame,0,0,0,0,0,0
+9,Left arm • sleeve,26,Right ankle stirrup,frame,0,0,0,0,0,0
+9,Left arm • sleeve,27,Left shoulder rocker,frame,96,0,0,96,96,0
+9,Left arm • sleeve,28,Left upper-arm strut,frame,702,78,130,702,702,702
+9,Left arm • sleeve,29,Left elbow and forearm,frame,271,0,0,271,0,0
+9,Left arm • sleeve,30,Left wrist cuff,frame,191,0,0,191,0,0
+9,Left arm • sleeve,31,Left hip ring,frame,0,0,0,0,0,0
+9,Left arm • sleeve,32,Left thigh cylinder,frame,0,0,0,0,0,0
+9,Left arm • sleeve,33,Left knee and shin,frame,0,0,0,0,0,0
+9,Left arm • sleeve,34,Left ankle stirrup,frame,0,0,0,0,0,0
+9,Left arm • sleeve,35,Right chest shell,shell,0,0,0,0,0,0
+9,Left arm • sleeve,36,Right collar arc,shell,0,0,0,0,0,0
+9,Left arm • sleeve,37,Right side ribs,shell,0,0,0,0,0,0
+9,Left arm • sleeve,38,Left chest shell,shell,0,0,0,0,0,0
+9,Left arm • sleeve,39,Left collar arc,shell,37,0,20,37,37,37
+9,Left arm • sleeve,40,Left side ribs,shell,0,0,0,0,0,0
+9,Left arm • sleeve,41,Chest bridge,shell,0,0,0,0,0,0
+9,Left arm • sleeve,42,Abdominal segment 1,shell,0,0,0,0,0,0
+9,Left arm • sleeve,43,Abdominal segment 2,shell,0,0,0,0,0,0
+9,Left arm • sleeve,44,Abdominal segment 3,shell,0,0,0,0,0,0
+9,Left arm • sleeve,45,Abdominal segment 4,shell,0,0,0,0,0,0
+9,Left arm • sleeve,46,Pelvic arch,shell,0,0,0,0,0,0
+9,Left arm • sleeve,47,Right hip guard,shell,0,0,0,0,0,0
+9,Left arm • sleeve,48,Left hip guard,shell,0,0,0,0,0,0
+9,Left arm • sleeve,49,Right shoulder dome,shell,0,0,0,0,0,0
+9,Left arm • sleeve,50,Right bicep shell,shell,0,0,0,0,0,0
+9,Left arm • sleeve,51,Right elbow bezel,shell,0,0,0,0,0,0
+9,Left arm • sleeve,52,Right forearm shell,shell,0,0,0,0,0,0
+9,Left arm • sleeve,53,Left shoulder dome,shell,0,0,0,0,0,0
+9,Left arm • sleeve,54,Left bicep shell,shell,0,0,0,0,0,0
+9,Left arm • sleeve,55,Left elbow bezel,shell,44,0,0,44,0,0
+9,Left arm • sleeve,56,Left forearm shell,shell,0,0,0,0,0,0
+9,Left arm • sleeve,57,Right thigh shell,shell,0,0,0,0,0,0
+9,Left arm • sleeve,58,Right outer thigh vane,shell,0,0,0,0,0,0
+9,Left arm • sleeve,59,Right knee shell,shell,0,0,0,0,0,0
+9,Left arm • sleeve,60,Right shin shell,shell,0,0,0,0,0,0
+9,Left arm • sleeve,61,Right ankle cuff,shell,0,0,0,0,0,0
+9,Left arm • sleeve,62,Right boot,shell,0,0,0,0,0,0
+9,Left arm • sleeve,63,Left thigh shell,shell,0,0,0,0,0,0
+9,Left arm • sleeve,64,Left outer thigh vane,shell,0,0,0,0,0,0
+9,Left arm • sleeve,65,Left knee shell,shell,0,0,0,0,0,0
+9,Left arm • sleeve,66,Left shin shell,shell,0,0,0,0,0,0
+9,Left arm • sleeve,67,Left ankle cuff,shell,0,0,0,0,0,0
+9,Left arm • sleeve,68,Left boot,shell,0,0,0,0,0,0
+9,Left arm • sleeve,69,Carbon hood,helmet,0,0,0,0,0,0
+9,Left arm • sleeve,70,Crown plates,helmet,0,0,0,0,0,0
+9,Left arm • sleeve,71,Mirrored faceplate,helmet,0,0,0,0,0,0
+9,Left arm • sleeve,72,Jaw and neck guard,helmet,0,0,0,0,0,0
+9,Left arm • sleeve,73,Side terminal R,helmet,0,0,0,0,0,0
+9,Left arm • sleeve,74,Side terminal L,helmet,0,0,0,0,0,0
+10,Left hand • glove,13,Dorsal spine,frame,0,0,0,0,0,0
+10,Left hand • glove,14,Chest harness,frame,0,0,0,0,0,0
+10,Left hand • glove,15,Pelvic girdle,frame,0,0,0,0,0,0
+10,Left hand • glove,16,Pack cradle,frame,0,0,0,0,0,0
+10,Left hand • glove,17,Return reservoir,frame,0,0,0,0,0,0
+10,Left hand • glove,18,Pump housing,frame,0,0,0,0,0,0
+10,Left hand • glove,19,Right shoulder rocker,frame,0,0,0,0,0,0
+10,Left hand • glove,20,Right upper-arm strut,frame,0,0,0,0,0,0
+10,Left hand • glove,21,Right elbow and forearm,frame,0,0,0,0,0,0
+10,Left hand • glove,22,Right wrist cuff,frame,0,0,0,0,0,0
+10,Left hand • glove,23,Right hip ring,frame,0,0,0,0,0,0
+10,Left hand • glove,24,Right thigh cylinder,frame,0,0,0,0,0,0
+10,Left hand • glove,25,Right knee and shin,frame,0,0,0,0,0,0
+10,Left hand • glove,26,Right ankle stirrup,frame,0,0,0,0,0,0
+10,Left hand • glove,27,Left shoulder rocker,frame,0,0,0,0,0,0
+10,Left hand • glove,28,Left upper-arm strut,frame,0,0,0,0,0,0
+10,Left hand • glove,29,Left elbow and forearm,frame,0,0,0,0,0,0
+10,Left hand • glove,30,Left wrist cuff,frame,39,0,0,39,0,0
+10,Left hand • glove,31,Left hip ring,frame,0,0,0,0,0,0
+10,Left hand • glove,32,Left thigh cylinder,frame,0,0,0,0,0,0
+10,Left hand • glove,33,Left knee and shin,frame,0,0,0,0,0,0
+10,Left hand • glove,34,Left ankle stirrup,frame,0,0,0,0,0,0
+10,Left hand • glove,35,Right chest shell,shell,0,0,0,0,0,0
+10,Left hand • glove,36,Right collar arc,shell,0,0,0,0,0,0
+10,Left hand • glove,37,Right side ribs,shell,0,0,0,0,0,0
+10,Left hand • glove,38,Left chest shell,shell,0,0,0,0,0,0
+10,Left hand • glove,39,Left collar arc,shell,0,0,0,0,0,0
+10,Left hand • glove,40,Left side ribs,shell,0,0,0,0,0,0
+10,Left hand • glove,41,Chest bridge,shell,0,0,0,0,0,0
+10,Left hand • glove,42,Abdominal segment 1,shell,0,0,0,0,0,0
+10,Left hand • glove,43,Abdominal segment 2,shell,0,0,0,0,0,0
+10,Left hand • glove,44,Abdominal segment 3,shell,0,0,0,0,0,0
+10,Left hand • glove,45,Abdominal segment 4,shell,0,0,0,0,0,0
+10,Left hand • glove,46,Pelvic arch,shell,0,0,0,0,0,0
+10,Left hand • glove,47,Right hip guard,shell,0,0,0,0,0,0
+10,Left hand • glove,48,Left hip guard,shell,0,0,0,0,0,0
+10,Left hand • glove,49,Right shoulder dome,shell,0,0,0,0,0,0
+10,Left hand • glove,50,Right bicep shell,shell,0,0,0,0,0,0
+10,Left hand • glove,51,Right elbow bezel,shell,0,0,0,0,0,0
+10,Left hand • glove,52,Right forearm shell,shell,0,0,0,0,0,0
+10,Left hand • glove,53,Left shoulder dome,shell,0,0,0,0,0,0
+10,Left hand • glove,54,Left bicep shell,shell,0,0,0,0,0,0
+10,Left hand • glove,55,Left elbow bezel,shell,0,0,0,0,0,0
+10,Left hand • glove,56,Left forearm shell,shell,0,0,0,0,0,0
+10,Left hand • glove,57,Right thigh shell,shell,0,0,0,0,0,0
+10,Left hand • glove,58,Right outer thigh vane,shell,0,0,0,0,0,0
+10,Left hand • glove,59,Right knee shell,shell,0,0,0,0,0,0
+10,Left hand • glove,60,Right shin shell,shell,0,0,0,0,0,0
+10,Left hand • glove,61,Right ankle cuff,shell,0,0,0,0,0,0
+10,Left hand • glove,62,Right boot,shell,0,0,0,0,0,0
+10,Left hand • glove,63,Left thigh shell,shell,0,0,0,0,0,0
+10,Left hand • glove,64,Left outer thigh vane,shell,0,0,0,0,0,0
+10,Left hand • glove,65,Left knee shell,shell,0,0,0,0,0,0
+10,Left hand • glove,66,Left shin shell,shell,0,0,0,0,0,0
+10,Left hand • glove,67,Left ankle cuff,shell,0,0,0,0,0,0
+10,Left hand • glove,68,Left boot,shell,0,0,0,0,0,0
+10,Left hand • glove,69,Carbon hood,helmet,0,0,0,0,0,0
+10,Left hand • glove,70,Crown plates,helmet,0,0,0,0,0,0
+10,Left hand • glove,71,Mirrored faceplate,helmet,0,0,0,0,0,0
+10,Left hand • glove,72,Jaw and neck guard,helmet,0,0,0,0,0,0
+10,Left hand • glove,73,Side terminal R,helmet,0,0,0,0,0,0
+10,Left hand • glove,74,Side terminal L,helmet,0,0,0,0,0,0
+11,Pilot • face,13,Dorsal spine,frame,0,0,0,0,0,0
+11,Pilot • face,14,Chest harness,frame,0,0,0,0,0,0
+11,Pilot • face,15,Pelvic girdle,frame,0,0,0,0,0,0
+11,Pilot • face,16,Pack cradle,frame,0,0,0,0,0,0
+11,Pilot • face,17,Return reservoir,frame,0,0,0,0,0,0
+11,Pilot • face,18,Pump housing,frame,0,0,0,0,0,0
+11,Pilot • face,19,Right shoulder rocker,frame,0,0,0,0,0,0
+11,Pilot • face,20,Right upper-arm strut,frame,0,0,0,0,0,0
+11,Pilot • face,21,Right elbow and forearm,frame,0,0,0,0,0,0
+11,Pilot • face,22,Right wrist cuff,frame,0,0,0,0,0,0
+11,Pilot • face,23,Right hip ring,frame,0,0,0,0,0,0
+11,Pilot • face,24,Right thigh cylinder,frame,0,0,0,0,0,0
+11,Pilot • face,25,Right knee and shin,frame,0,0,0,0,0,0
+11,Pilot • face,26,Right ankle stirrup,frame,0,0,0,0,0,0
+11,Pilot • face,27,Left shoulder rocker,frame,0,0,0,0,0,0
+11,Pilot • face,28,Left upper-arm strut,frame,0,0,0,0,0,0
+11,Pilot • face,29,Left elbow and forearm,frame,0,0,0,0,0,0
+11,Pilot • face,30,Left wrist cuff,frame,0,0,0,0,0,0
+11,Pilot • face,31,Left hip ring,frame,0,0,0,0,0,0
+11,Pilot • face,32,Left thigh cylinder,frame,0,0,0,0,0,0
+11,Pilot • face,33,Left knee and shin,frame,0,0,0,0,0,0
+11,Pilot • face,34,Left ankle stirrup,frame,0,0,0,0,0,0
+11,Pilot • face,35,Right chest shell,shell,0,0,0,0,0,0
+11,Pilot • face,36,Right collar arc,shell,0,0,0,0,0,0
+11,Pilot • face,37,Right side ribs,shell,0,0,0,0,0,0
+11,Pilot • face,38,Left chest shell,shell,0,0,0,0,0,0
+11,Pilot • face,39,Left collar arc,shell,0,0,0,0,0,0
+11,Pilot • face,40,Left side ribs,shell,0,0,0,0,0,0
+11,Pilot • face,41,Chest bridge,shell,0,0,0,0,0,0
+11,Pilot • face,42,Abdominal segment 1,shell,0,0,0,0,0,0
+11,Pilot • face,43,Abdominal segment 2,shell,0,0,0,0,0,0
+11,Pilot • face,44,Abdominal segment 3,shell,0,0,0,0,0,0
+11,Pilot • face,45,Abdominal segment 4,shell,0,0,0,0,0,0
+11,Pilot • face,46,Pelvic arch,shell,0,0,0,0,0,0
+11,Pilot • face,47,Right hip guard,shell,0,0,0,0,0,0
+11,Pilot • face,48,Left hip guard,shell,0,0,0,0,0,0
+11,Pilot • face,49,Right shoulder dome,shell,0,0,0,0,0,0
+11,Pilot • face,50,Right bicep shell,shell,0,0,0,0,0,0
+11,Pilot • face,51,Right elbow bezel,shell,0,0,0,0,0,0
+11,Pilot • face,52,Right forearm shell,shell,0,0,0,0,0,0
+11,Pilot • face,53,Left shoulder dome,shell,0,0,0,0,0,0
+11,Pilot • face,54,Left bicep shell,shell,0,0,0,0,0,0
+11,Pilot • face,55,Left elbow bezel,shell,0,0,0,0,0,0
+11,Pilot • face,56,Left forearm shell,shell,0,0,0,0,0,0
+11,Pilot • face,57,Right thigh shell,shell,0,0,0,0,0,0
+11,Pilot • face,58,Right outer thigh vane,shell,0,0,0,0,0,0
+11,Pilot • face,59,Right knee shell,shell,0,0,0,0,0,0
+11,Pilot • face,60,Right shin shell,shell,0,0,0,0,0,0
+11,Pilot • face,61,Right ankle cuff,shell,0,0,0,0,0,0
+11,Pilot • face,62,Right boot,shell,0,0,0,0,0,0
+11,Pilot • face,63,Left thigh shell,shell,0,0,0,0,0,0
+11,Pilot • face,64,Left outer thigh vane,shell,0,0,0,0,0,0
+11,Pilot • face,65,Left knee shell,shell,0,0,0,0,0,0
+11,Pilot • face,66,Left shin shell,shell,0,0,0,0,0,0
+11,Pilot • face,67,Left ankle cuff,shell,0,0,0,0,0,0
+11,Pilot • face,68,Left boot,shell,0,0,0,0,0,0
+11,Pilot • face,69,Carbon hood,helmet,0,0,0,0,0,0
+11,Pilot • face,70,Crown plates,helmet,0,0,0,0,0,0
+11,Pilot • face,71,Mirrored faceplate,helmet,0,0,0,0,0,0
+11,Pilot • face,72,Jaw and neck guard,helmet,0,0,0,0,0,0
+11,Pilot • face,73,Side terminal R,helmet,0,0,0,0,0,0
+11,Pilot • face,74,Side terminal L,helmet,0,0,0,0,0,0
+12,Pilot • hair,13,Dorsal spine,frame,0,0,0,0,0,0
+12,Pilot • hair,14,Chest harness,frame,0,0,0,0,0,0
+12,Pilot • hair,15,Pelvic girdle,frame,0,0,0,0,0,0
+12,Pilot • hair,16,Pack cradle,frame,0,0,0,0,0,0
+12,Pilot • hair,17,Return reservoir,frame,0,0,0,0,0,0
+12,Pilot • hair,18,Pump housing,frame,0,0,0,0,0,0
+12,Pilot • hair,19,Right shoulder rocker,frame,0,0,0,0,0,0
+12,Pilot • hair,20,Right upper-arm strut,frame,0,0,0,0,0,0
+12,Pilot • hair,21,Right elbow and forearm,frame,0,0,0,0,0,0
+12,Pilot • hair,22,Right wrist cuff,frame,0,0,0,0,0,0
+12,Pilot • hair,23,Right hip ring,frame,0,0,0,0,0,0
+12,Pilot • hair,24,Right thigh cylinder,frame,0,0,0,0,0,0
+12,Pilot • hair,25,Right knee and shin,frame,0,0,0,0,0,0
+12,Pilot • hair,26,Right ankle stirrup,frame,0,0,0,0,0,0
+12,Pilot • hair,27,Left shoulder rocker,frame,0,0,0,0,0,0
+12,Pilot • hair,28,Left upper-arm strut,frame,0,0,0,0,0,0
+12,Pilot • hair,29,Left elbow and forearm,frame,0,0,0,0,0,0
+12,Pilot • hair,30,Left wrist cuff,frame,0,0,0,0,0,0
+12,Pilot • hair,31,Left hip ring,frame,0,0,0,0,0,0
+12,Pilot • hair,32,Left thigh cylinder,frame,0,0,0,0,0,0
+12,Pilot • hair,33,Left knee and shin,frame,0,0,0,0,0,0
+12,Pilot • hair,34,Left ankle stirrup,frame,0,0,0,0,0,0
+12,Pilot • hair,35,Right chest shell,shell,0,0,0,0,0,0
+12,Pilot • hair,36,Right collar arc,shell,0,0,0,0,0,0
+12,Pilot • hair,37,Right side ribs,shell,0,0,0,0,0,0
+12,Pilot • hair,38,Left chest shell,shell,0,0,0,0,0,0
+12,Pilot • hair,39,Left collar arc,shell,0,0,0,0,0,0
+12,Pilot • hair,40,Left side ribs,shell,0,0,0,0,0,0
+12,Pilot • hair,41,Chest bridge,shell,0,0,0,0,0,0
+12,Pilot • hair,42,Abdominal segment 1,shell,0,0,0,0,0,0
+12,Pilot • hair,43,Abdominal segment 2,shell,0,0,0,0,0,0
+12,Pilot • hair,44,Abdominal segment 3,shell,0,0,0,0,0,0
+12,Pilot • hair,45,Abdominal segment 4,shell,0,0,0,0,0,0
+12,Pilot • hair,46,Pelvic arch,shell,0,0,0,0,0,0
+12,Pilot • hair,47,Right hip guard,shell,0,0,0,0,0,0
+12,Pilot • hair,48,Left hip guard,shell,0,0,0,0,0,0
+12,Pilot • hair,49,Right shoulder dome,shell,0,0,0,0,0,0
+12,Pilot • hair,50,Right bicep shell,shell,0,0,0,0,0,0
+12,Pilot • hair,51,Right elbow bezel,shell,0,0,0,0,0,0
+12,Pilot • hair,52,Right forearm shell,shell,0,0,0,0,0,0
+12,Pilot • hair,53,Left shoulder dome,shell,0,0,0,0,0,0
+12,Pilot • hair,54,Left bicep shell,shell,0,0,0,0,0,0
+12,Pilot • hair,55,Left elbow bezel,shell,0,0,0,0,0,0
+12,Pilot • hair,56,Left forearm shell,shell,0,0,0,0,0,0
+12,Pilot • hair,57,Right thigh shell,shell,0,0,0,0,0,0
+12,Pilot • hair,58,Right outer thigh vane,shell,0,0,0,0,0,0
+12,Pilot • hair,59,Right knee shell,shell,0,0,0,0,0,0
+12,Pilot • hair,60,Right shin shell,shell,0,0,0,0,0,0
+12,Pilot • hair,61,Right ankle cuff,shell,0,0,0,0,0,0
+12,Pilot • hair,62,Right boot,shell,0,0,0,0,0,0
+12,Pilot • hair,63,Left thigh shell,shell,0,0,0,0,0,0
+12,Pilot • hair,64,Left outer thigh vane,shell,0,0,0,0,0,0
+12,Pilot • hair,65,Left knee shell,shell,0,0,0,0,0,0
+12,Pilot • hair,66,Left shin shell,shell,0,0,0,0,0,0
+12,Pilot • hair,67,Left ankle cuff,shell,0,0,0,0,0,0
+12,Pilot • hair,68,Left boot,shell,0,0,0,0,0,0
+12,Pilot • hair,69,Carbon hood,helmet,0,0,0,0,0,0
+12,Pilot • hair,70,Crown plates,helmet,0,0,0,0,0,0
+12,Pilot • hair,71,Mirrored faceplate,helmet,0,0,0,0,0,0
+12,Pilot • hair,72,Jaw and neck guard,helmet,0,0,0,0,0,0
+12,Pilot • hair,73,Side terminal R,helmet,0,0,0,0,0,0
+12,Pilot • hair,74,Side terminal L,helmet,0,0,0,0,0,0

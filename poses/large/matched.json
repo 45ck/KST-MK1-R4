@@ -1,0 +1,153 @@
+{
+  "original_sha256": "a19cc2766a643f764a7a88a76303f02957e8ce6f16fc0cf1f334d496a451426a",
+  "candidate_sha256": "a4115195ee75bcbffd9d2da7f5316b120fa35444a1f18014aa71d1c0e5157341",
+  "wearer": {
+    "all": {
+      "samples": 112,
+      "original_median": 61.0,
+      "candidate_median": 29.0,
+      "median_delta": -34.0,
+      "original_max": 77,
+      "candidate_max": 65,
+      "min_delta": -36,
+      "max_delta": -8,
+      "introduced": 6,
+      "removed": 3546,
+      "samples_with_introductions": 4,
+      "samples_with_fewer": 112,
+      "samples_with_no_candidate_contact": 0
+    },
+    "motions": {
+      "samples": 81,
+      "original_median": 61,
+      "candidate_median": 27,
+      "median_delta": -34,
+      "original_max": 65,
+      "candidate_max": 33,
+      "min_delta": -36,
+      "max_delta": -28,
+      "introduced": 4,
+      "removed": 2752,
+      "samples_with_introductions": 2,
+      "samples_with_fewer": 81,
+      "samples_with_no_candidate_contact": 0
+    },
+    "registration": {
+      "samples": 30,
+      "original_median": 61.0,
+      "candidate_median": 31.5,
+      "median_delta": -30.0,
+      "original_max": 77,
+      "candidate_max": 65,
+      "min_delta": -36,
+      "max_delta": -8,
+      "introduced": 2,
+      "removed": 758,
+      "samples_with_introductions": 2,
+      "samples_with_fewer": 30,
+      "samples_with_no_candidate_contact": 0
+    },
+    "introduced_at": [
+      "P036",
+      "P081",
+      "P088",
+      "P089"
+    ]
+  },
+  "equipment": {
+    "all": {
+      "samples": 112,
+      "original_median": 128.0,
+      "candidate_median": 120.0,
+      "median_delta": -8.0,
+      "original_max": 134,
+      "candidate_max": 126,
+      "min_delta": -10,
+      "max_delta": -4,
+      "introduced": 36,
+      "removed": 842,
+      "samples_with_introductions": 15,
+      "samples_with_fewer": 112,
+      "samples_with_no_candidate_contact": 0
+    },
+    "motions": {
+      "samples": 81,
+      "original_median": 128,
+      "candidate_median": 120,
+      "median_delta": -6,
+      "original_max": 134,
+      "candidate_max": 126,
+      "min_delta": -10,
+      "max_delta": -4,
+      "introduced": 36,
+      "removed": 594,
+      "samples_with_introductions": 15,
+      "samples_with_fewer": 81,
+      "samples_with_no_candidate_contact": 0
+    },
+    "registration": {
+      "samples": 30,
+      "original_median": 128.0,
+      "candidate_median": 120.0,
+      "median_delta": -8.0,
+      "original_max": 128,
+      "candidate_max": 120,
+      "min_delta": -8,
+      "max_delta": -8,
+      "introduced": 0,
+      "removed": 240,
+      "samples_with_introductions": 0,
+      "samples_with_fewer": 30,
+      "samples_with_no_candidate_contact": 0
+    },
+    "introduced_at": [
+      "P006",
+      "P007",
+      "P008",
+      "P009",
+      "P029",
+      "P030",
+      "P041",
+      "P065",
+      "P066",
+      "P072",
+      "P073",
+      "P074",
+      "P075",
+      "P076",
+      "P080"
+    ]
+  },
+  "neutral_wearer_removed": 36,
+  "reappearing_in_motion": 8,
+  "reappearing_anywhere": 36,
+  "shoulder": {
+    "samples": 183,
+    "original_median": 63,
+    "candidate_median": 27,
+    "median_delta": -36,
+    "original_max": 63,
+    "candidate_max": 29,
+    "min_delta": -36,
+    "max_delta": -34,
+    "introduced": 0,
+    "removed": 6496,
+    "samples_with_introductions": 0,
+    "samples_with_fewer": 183,
+    "samples_with_no_candidate_contact": 0
+  },
+  "first_extra_vs_own_rest": {
+    "-20": [
+      5.25,
+      5.25
+    ],
+    "0": [
+      6.25,
+      6.25
+    ],
+    "20": [
+      9.25,
+      9.25
+    ]
+  }
+}

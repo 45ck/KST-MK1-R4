@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.csv -text whitespace=cr-at-eol
+*.glb binary
+*.woff binary
+*.png binary
+*.npz binary

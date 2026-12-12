@@ -1,0 +1,99 @@
+{
+  "mesh": "07dde9cf37f2acbadc1f3d3803bc0fd70aee660c1e724894067a9c77bbe67dcd",
+  "tested_group_pairs": 744,
+  "crossing_group_pairs": 11,
+  "flagged_equipment_groups": 7,
+  "known_crossing_rejected": true,
+  "translated_control_clear": true,
+  "pairs": [
+    {
+      "pilot": "Pilot \u2022 flight garment",
+      "pilot_id": 1,
+      "layer": "frame",
+      "equipment_id": 20,
+      "group": "Right upper-arm strut",
+      "crossing_triangle_pairs": 30
+    },
+    {
+      "pilot": "Pilot \u2022 flight garment",
+      "pilot_id": 1,
+      "layer": "frame",
+      "equipment_id": 28,
+      "group": "Left upper-arm strut",
+      "crossing_triangle_pairs": 28
+    },
+    {
+      "pilot": "Pilot \u2022 flight garment",
+      "pilot_id": 1,
+      "layer": "shell",
+      "equipment_id": 49,
+      "group": "Right shoulder dome",
+      "crossing_triangle_pairs": 38
+    },
+    {
+      "pilot": "Pilot \u2022 flight garment",
+      "pilot_id": 1,
+      "layer": "shell",
+      "equipment_id": 53,
+      "group": "Left shoulder dome",
+      "crossing_triangle_pairs": 42
+    },
+    {
+      "pilot": "Right leg \u2022 flight suit",
+      "pilot_id": 3,
+      "layer": "shell",
+      "equipment_id": 62,
+      "group": "Right boot",
+      "crossing_triangle_pairs": 50
+    },
+    {
+      "pilot": "Right foot \u2022 soft boot",
+      "pilot_id": 4,
+      "layer": "shell",
+      "equipment_id": 62,
+      "group": "Right boot",
+      "crossing_triangle_pairs": 115
+    },
+    {
+      "pilot": "Right arm \u2022 sleeve",
+      "pilot_id": 5,
+      "layer": "frame",
+      "equipment_id": 19,
+      "group": "Right shoulder rocker",
+      "crossing_triangle_pairs": 22
+    },
+    {
+      "pilot": "Right arm \u2022 sleeve",
+      "pilot_id": 5,
+      "layer": "frame",
+      "equipment_id": 20,
+      "group": "Right upper-arm strut",
+      "crossing_triangle_pairs": 101
+    },
+    {
+      "pilot": "Left leg \u2022 flight suit",
+      "pilot_id": 7,
+      "layer": "shell",
+      "equipment_id": 68,
+      "group": "Left boot",
+      "crossing_triangle_pairs": 50
+    },
+    {
+      "pilot": "Left foot \u2022 soft boot",
+      "pilot_id": 8,
+      "layer": "shell",
+      "equipment_id": 68,
+      "group": "Left boot",
+      "crossing_triangle_pairs": 117
+    },
+    {
+      "pilot": "Left arm \u2022 sleeve",
+      "pilot_id": 9,
+      "layer": "frame",
+      "equipment_id": 28,
+      "group": "Left upper-arm strut",
+      "crossing_triangle_pairs": 78
+    }
+  ],
+  "scope": "Single digital pose. Crossings between triangle surfaces show overlap in the display. The wearer includes clothes. Gaps, containment, tangency, coplanar faces, hidden fasteners, deformation and motion are outside this test. No safety or fit claim."
+}
