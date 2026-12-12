@@ -1,0 +1,189 @@
+{
+  "pivot": [
+    {
+      "step_s": 0.002,
+      "period_s": 0.9068872352354443,
+      "crossings": 13,
+      "period_error_s": 7.046762361961889e-06,
+      "max_crossing_error_s": 0.0010440482698372833,
+      "max_energy_drift_fraction": 0.006976771660910326,
+      "max_radius_error_m": 9.726197983117579e-08
+    },
+    {
+      "step_s": 0.001,
+      "period_s": 0.9068925199563874,
+      "crossings": 13,
+      "period_error_s": 1.7620414188845857e-06,
+      "max_crossing_error_s": 0.000511011967230246,
+      "max_energy_drift_fraction": 0.0034761916702496496,
+      "max_radius_error_m": 2.431462711727228e-08
+    },
+    {
+      "step_s": 0.0005,
+      "period_s": 0.9068938415297666,
+      "crossings": 13,
+      "period_error_s": 4.404680397085414e-07,
+      "max_crossing_error_s": 0.00025275297275317854,
+      "max_energy_drift_fraction": 0.0017350691447057252,
+      "max_radius_error_m": 6.078604064541082e-09
+    },
+    {
+      "step_s": 0.00025,
+      "period_s": 0.9068941718794132,
+      "crossings": 13,
+      "period_error_s": 1.1011839307073501e-07,
+      "max_crossing_error_s": 0.00012568823327363532,
+      "max_energy_drift_fraction": 0.0008667815696233263,
+      "max_radius_error_m": 1.5196463254429915e-09
+    }
+  ],
+  "sphere": [
+    {
+      "step_s": 0.002,
+      "restitution": 0.25,
+      "recovery_m_s": 0.0,
+      "contact_steps": 1,
+      "impact_error_s": 0.001191301877096651,
+      "velocity_ratio": 0.24999999992133592,
+      "max_sink_m": 0.00026318960000014206,
+      "apex_m": 0.006268039296056347,
+      "apex_error_m": 1.803929605634705e-05
+    },
+    {
+      "step_s": 0.002,
+      "restitution": 0.5,
+      "recovery_m_s": 0.0,
+      "contact_steps": 1,
+      "impact_error_s": 0.001191301877096651,
+      "velocity_ratio": 0.49999999990577837,
+      "max_sink_m": 0.00026318960000014206,
+      "apex_m": 0.025155647190553104,
+      "apex_error_m": 0.0001556471905531029
+    },
+    {
+      "step_s": 0.002,
+      "restitution": 0.75,
+      "recovery_m_s": 0.0,
+      "contact_steps": 1,
+      "impact_error_s": 0.001191301877096651,
+      "velocity_ratio": 0.7499999998902205,
+      "max_sink_m": 0.00026318960000014206,
+      "apex_m": 0.05639963408349007,
+      "apex_error_m": 0.00014963408349007168
+    },
+    {
+      "step_s": 0.001,
+      "restitution": 0.25,
+      "recovery_m_s": 0.0,
+      "contact_steps": 3,
+      "impact_error_s": 0.001191301877096651,
+      "velocity_ratio": 0.24999999992177688,
+      "max_sink_m": 0.0009692684000003182,
+      "apex_m": 0.005473700646050668,
+      "apex_error_m": 0.0007762993539493328
+    },
+    {
+      "step_s": 0.001,
+      "restitution": 0.5,
+      "recovery_m_s": 0.0,
+      "contact_steps": 2,
+      "impact_error_s": 0.001191301877096651,
+      "velocity_ratio": 0.49999999990621935,
+      "max_sink_m": 0.0009692684000003182,
+      "apex_m": 0.02444956839053087,
+      "apex_error_m": 0.0005504316094691319
+    },
+    {
+      "step_s": 0.001,
+      "restitution": 0.75,
+      "recovery_m_s": 0.0,
+      "contact_steps": 1,
+      "impact_error_s": 0.001191301877096651,
+      "velocity_ratio": 0.7499999998906618,
+      "max_sink_m": 0.0009692684000003182,
+      "apex_m": 0.05595833483344046,
+      "apex_error_m": 0.00029166516655954045
+    },
+    {
+      "step_s": 0.0005,
+      "restitution": 0.25,
+      "recovery_m_s": 0.0,
+      "contact_steps": 4,
+      "impact_error_s": 0.0006913018770966506,
+      "velocity_ratio": 0.24999999992199476,
+      "max_sink_m": 0.0006186806625003826,
+      "apex_m": 0.00573602853356168,
+      "apex_error_m": 0.0005139714664383205
+    },
+    {
+      "step_s": 0.0005,
+      "restitution": 0.5,
+      "recovery_m_s": 0.0,
+      "contact_steps": 2,
+      "impact_error_s": 0.0006913018770966506,
+      "velocity_ratio": 0.49999999990643723,
+      "max_sink_m": 0.0006186806625003826,
+      "apex_m": 0.024623636428118892,
+      "apex_error_m": 0.0003763635718811095
+    },
+    {
+      "step_s": 0.0005,
+      "restitution": 0.75,
+      "recovery_m_s": 0.0,
+      "contact_steps": 2,
+      "impact_error_s": 0.0006913018770966506,
+      "velocity_ratio": 0.7499999998908795,
+      "max_sink_m": 0.0006186806625003826,
+      "apex_m": 0.05604536885230083,
+      "apex_error_m": 0.00020463114769916912
+    },
+    {
+      "step_s": 0.00025,
+      "restitution": 0.25,
+      "recovery_m_s": 0.0,
+      "contact_steps": 2,
+      "impact_error_s": 0.00019130187709665014,
+      "velocity_ratio": 0.24999999992210317,
+      "max_sink_m": 9.279905625092684e-05,
+      "apex_m": 0.006195868481256977,
+      "apex_error_m": 5.413151874302316e-05
+    },
+    {
+      "step_s": 0.00025,
+      "restitution": 0.5,
+      "recovery_m_s": 0.0,
+      "contact_steps": 1,
+      "impact_error_s": 0.00019130187709665014,
+      "velocity_ratio": 0.4999999999065455,
+      "max_sink_m": 9.279905625092684e-05,
+      "apex_m": 0.02497422416564528,
+      "apex_error_m": 2.5775834354722915e-05
+    },
+    {
+      "step_s": 0.00025,
+      "restitution": 0.75,
+      "recovery_m_s": 0.0,
+      "contact_steps": 1,
+      "impact_error_s": 0.00019130187709665014,
+      "velocity_ratio": 0.7499999998909883,
+      "max_sink_m": 9.279905625092684e-05,
+      "apex_m": 0.056242267996914695,
+      "apex_error_m": 7.732003085306194e-06
+    }
+  ],
+  "negative_controls": {
+    "wrong_axis": "pivot period outside tolerance",
+    "recovery": "rebound apex outside tolerance",
+    "fault": {
+      "step_s": 0.001,
+      "restitution": 0.25,
+      "recovery_m_s": 0.6,
+      "contact_steps": 3,
+      "impact_error_s": 0.001191301877096651,
+      "velocity_ratio": 0.24999999992177688,
+      "max_sink_m": 0.0009692684000003182,
+      "apex_m": 0.018036944186389847,
+      "apex_error_m": 0.011786944186389847
+    }
+  }
+}

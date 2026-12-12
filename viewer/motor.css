@@ -1,0 +1,40 @@
+[hidden]{display:none!important}
+header nav{display:flex;gap:6px}
+header nav button{min-height:38px;font-size:13px}
+#motorPanel h2{margin:9px 0}
+.plotbox{border-radius:10px;border:1px solid var(--l);padding:18px 24px 10px;background:#101e2b;min-width:0}
+.plotbox .bar{justify-content:flex-start;gap:18px;margin:0 0 20px}
+.plotbox small{margin-left:auto}
+.legendSample{display:flex;align-items:center;gap:8px;font:13px I}
+.legendSample i{width:22px;border-top:3px solid var(--a)}
+#baseline i{border-top:2px dashed #bccdd6}
+#plotRows figure{margin:0 0 13px}
+#plotRows figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 4px;font-weight:bold;font-size:14px}
+#plotRows output{color:var(--a);font:18px M,monospace;white-space:nowrap}
+#plotRows svg{display:block;width:100%;height:clamp(77px,12vh,140px);overflow:visible}
+#plotRows path,#plotRows line{vector-effect:non-scaling-stroke;fill:none}
+#plotRows .series{stroke:var(--a);stroke-width:2.5px}
+#plotRows .reference{stroke:#a5bccd;stroke-width:1.5px;stroke-dasharray:6 4}
+#plotRows .guide{stroke:var(--l);stroke-width:1px}
+#plotRows .needle{stroke:var(--o);stroke-width:1.5px}
+#traceClock,.timeMarks{font:13px M,monospace;color:var(--s)}
+#traceClock{min-width:62px;text-align:right;color:var(--o)}
+#playTrace{min-width:80px}
+.timeMarks{display:flex;justify-content:space-between}
+#traceCommand{overflow-wrap:anywhere;color:var(--a)}
+@media(max-width:680px){
+  header{flex-wrap:wrap;gap:10px}
+  header nav{width:100%}header nav button{flex:1}
+  .plotbox{padding:14px}.plotbox small{display:none}
+  .plotbox .bar{gap:12px}
+  .legendSample{font-size:12px;gap:5px}.legendSample i{width:15px}
+  #plotRows output{font-size:15px}#plotRows figcaption{font-size:13px}
+  #motorPanel .spread .tools button{padding:0 6px;white-space:nowrap}
+}
+#motorPanel .spread .tools button{flex:1 1 0;white-space:nowrap}
+#plotRows .traceGraph{position:relative;padding-left:27px}
+#plotRows .tick{position:absolute;left:0;font:12px M,monospace;color:#b2c8d8;line-height:1}
+#plotRows .tick.top{top:0}#plotRows .tick.bottom{bottom:0}
+#plotRows .tick.zero{top:calc(59.6% - 6px)}
+.timeMarks{padding-left:27px}
+@media(max-width:680px){#motorPanel .spread .tools{display:grid;grid-template-columns:1fr 1fr 1fr}#motorPanel .spread .tools button{min-width:0;padding:0 3px;letter-spacing:0}}

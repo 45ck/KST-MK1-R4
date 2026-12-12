@@ -1,5 +1,7 @@
 # Run the Kestrel studies
 
+For the Rust core and cross-tool checks, see [Run the engineering studies](ENGINEERING.md).
+
 ## Explore the model
 
 Download the [source archive](https://github.com/45ck/KST-MK1-R4/archive/refs/heads/main.zip) and extract it. Open `Kestrel-Lab.html` in a desktop browser. It contains the renderer, five drawings, 112 shared positions and two extra examples. No server or account is required.
@@ -62,6 +64,8 @@ export CHROMIUM="$(command -v chromium)"
 export CHROME_BIN="$CHROMIUM"
 python viewer/test_view.py
 python control/ui.py
+python viewer/test_motor.py
+python viewer/test_webgl.py
 python docs/overview.py
 ```
 

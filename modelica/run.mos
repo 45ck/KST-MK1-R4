@@ -1,0 +1,6 @@
+loadFile("KestrelBench.mo");
+getErrorString();
+simulate(KestrelBench.Comparison, startTime=0, stopTime=20, numberOfIntervals=2000,
+         tolerance=1e-10, method="ida", outputFormat="csv",
+         fileNamePrefix="bench", simflags="-noEventEmit");
+getErrorString();

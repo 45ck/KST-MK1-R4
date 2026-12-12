@@ -1,0 +1,50 @@
+<div id="motorPanel" hidden>
+  <div class="spread">
+    <h1>Does slower mean cooler?</h1>
+    <div class="tools" role="group" aria-label="Motor scenario">
+      <button id="load" aria-pressed="true">More load</button>
+      <button id="brake" aria-pressed="false">Brake</button>
+      <button id="steady" aria-pressed="false">Steady</button>
+    </div>
+  </div>
+  <div class="grid">
+    <div class="plotbox">
+      <div class="bar">
+        <span class="legendSample"><i></i><span id="scenario">More load</span></span>
+        <span class="legendSample" id="baseline"><i></i>Steady reference</span>
+        <small>6 V &nbsp; / &nbsp; DC MOTOR</small>
+      </div>
+      <div id="plotRows"></div>
+      <div class="timeMarks"><span>0 s</span><span>10 s</span><span>20 s</span></div>
+      <div class="row">
+        <button id="playTrace">Replay</button>
+        <input id="traceTime" type="range" aria-label="Time in seconds" min="0" max="20" step="0.01" value="20">
+        <output id="traceClock" for="traceTime">20.00 s</output>
+      </div>
+    </div>
+    <aside>
+      <section>
+        <small>AT 10 SECONDS</small>
+        <h2 id="switchTitle"></h2>
+        <p id="switchNote"></p>
+        <div class="tools cases">
+          <button id="changeTime">Go to 10 s</button>
+          <button id="endTime">Go to 20 s</button>
+        </div>
+      </section>
+      <section aria-live="polite">
+        <small>AT 20 SECONDS</small>
+        <h2 id="conclusion"></h2>
+        <p id="explanation"></p>
+      </section>
+      <section>
+        <small>ABOUT THE MODEL</small>
+        <p>These are recorded Rust simulations of a hypothetical motor on a desk. The plots show temperature rise above ambient. The motor is separate from the suit.</p>
+        <p>OpenModelica checks the same equations independently. The two solvers share the same assumptions. Both need comparison with physical measurements.</p>
+      </section>
+    </aside>
+  </div>
+  <div class="foot"><details><summary>How to reproduce this plot</summary>
+    <p>In the source folder, run <code id="traceCommand"></code>. The CLI prints one sample every 0.01 seconds. The graph uses all 2,001 values per series, rounded to five decimal places.</p>
+  </details><footer>KESTREL MARK I &nbsp; / &nbsp; BENCH STUDY<br>Rust RK4 integration &nbsp; / &nbsp; OpenModelica IDA comparison<br>Simulation only. No physical measurements.</footer></div>
+</div>
