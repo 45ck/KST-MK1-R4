@@ -1,0 +1,58 @@
+<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kestrel HX · Linkage replay</title><style>
+*{box-sizing:border-box}body{background:#07121b;color:#eef6f8;font:1rem/1.5 system-ui;margin:0}main{width:min(92%,900px);margin:3vh auto}h1{font-size:clamp(1.9rem,4vw,2.9rem);letter-spacing:-.035em;line-height:1.05;margin:12px 0}strong,#actual{color:#79e1db}#possible,b{color:#ffb95f}p{max-width:80ch;color:#cbd8e3}section,.row,aside{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}.row{margin:.75rem 0}aside{margin-top:25px;padding-block:13px;border-block:1px solid #334753}aside output{display:block;font-size:1.55rem;font-weight:650;font-variant-numeric:tabular-nums}button,input{font:inherit;min-height:44px;border:1px solid #648191;background:#142631;color:#fff;accent-color:#8ce4df}button{cursor:pointer;padding:7px 14px;border-radius:6px}button:disabled{opacity:.56;cursor:auto}button:focus-visible,input:focus-visible{outline:3px solid #ffb95f;outline-offset:3px}button:first-child{background:#85e5e1;color:#05161f}input{width:100%;margin:0}svg{display:block;width:100%;margin:16px auto 0}#clock{font-variant-numeric:tabular-nums}#state{text-transform:uppercase;letter-spacing:.08em}#fault{color:#ffb95f;min-height:28px;margin:8px 0}small{font: .875rem ui-monospace,monospace;color:#79e1db}nav{display:flex;flex-wrap:wrap;gap:8px}@media(max-width:500px){aside>div{width:100%}aside output{display:inline-block;font-size:1.14rem;float:right}.row{gap:4px}button{padding:7px 10px}main{margin:15px auto}}
+</style></head>
+<body><main><small>PROJECT KESTREL &nbsp; / &nbsp; SOFTWARE REPLAY</small>
+<h1>How much work did the linkage do?</h1>
+<p>Six seconds into the animation, the input changes. The amber estimate treats the new value as if it applied from the start. The green trace remembers the first six seconds.</p>
+<aside><div>Work over time <output id="actual"></output></div><div>Constant setting <output id="possible"></output></div><div>Input <output id="setting"></output></div></aside>
+<svg viewBox="0 0 600 200" role="img" aria-label="The two work traces begin together. After the setting changes at six seconds, the amber estimate jumps and finishes above the green integrated trace.">
+<path d="M16 12H584M16 92H584M16 172H584" stroke="#284556" stroke-width="1"/>
+<path d="M300 12V172" stroke="#a3b7c2" stroke-dasharray="3 4"/>
+<g fill="#b5cbd5" font-size="18"><text x="16" y="197">0 s</text><text x="300" y="197" text-anchor="middle">6 s</text><text x="584" y="197" text-anchor="end">12 s</text></g>
+<g stroke-width="3.5" fill="none"><path id="fixed" stroke="#ffb95f" stroke-dasharray="9 4"/><path id="integrated" stroke="#79e1db"/></g>
+<path id="cursor" d="M0 11V173" stroke="white" stroke-width="1.5"/><circle id="a" r="6" fill="#ffb95f"/><circle id="i" r="6" fill="#79e1db"/></svg>
+<div class="row"><strong role="status" id="state"></strong><span id="bend"></span><label for="seek" id="clock"></label></div>
+<input type="range" min="0" max="1200" step="1" value="0" id="seek">
+<nav aria-label="Replay controls"><button id="play">Play</button><button id="change">At change</button><button id="end">At end</button><button id="reset">Reset</button><button id="stale">Test stale frame</button></nav>
+<p id="fault" role="status"></p><p><strong>At the end</strong> the integrated result is 14.55 mJ. The constant-setting estimate is 28.25 mJ, or 94.2% higher. The difference comes from the chosen history. The original display explicitly assumes one setting for the entire motion.</p>
+<p>These are calculated values for an idealised classroom diagram. The timeline imposes the bend angle. No physical motion, hardware signals or protective effects were measured.</p>
+</main><script>
+/*SCENE*/
+const trace=/*TRACE*/;
+const $=k=>document.getElementById(k),put=(k,v)=>$(k).textContent=v;
+const x=f=>16+568*f/1200,y=w=>172-w*160/30;
+for(const [key,id] of [[5,'integrated'],[6,'fixed']])$(id).setAttribute('d',trace.map((r,k)=>(k?'L':'M')+x(k)+' '+y(r[key])).join(''));
+let s=Scene.initial(),since=0,origin=0,timer;
+function paint(){
+ const f=s.frame,r=trace[f],mode=s.mode;
+ put('state',mode);put('play',mode==='playing'?'Pause':mode==='complete'?'Replay':'Play');
+ $('play').disabled=$('seek').disabled=mode==='fault';$('stale').disabled=mode==='complete'||mode==='fault';
+ $('change').disabled=$('end').disabled=mode==='fault';
+ put('clock',r[0].toFixed(2)+' s / 12 s');put('bend',r[1].toFixed(1)+'° bend');
+ put('actual',r[5].toFixed(2)+' mJ');put('possible',r[6].toFixed(2)+' mJ');put('setting',r[2]+' kPa');
+ $('seek').value=f;for(const [key,id] of [[5,'i'],[6,'a']]){
+  $(id).setAttribute('cx',x(f));$(id).setAttribute('cy',y(r[key]));
+ }
+ $('cursor').setAttribute('transform','translate('+x(f)+' 0)');
+ put('fault',mode==='fault'?'Simulated frame age of 101 ms exceeds the 100 ms replay limit. Reset to continue.':'');
+}
+function update(e){s=Scene.next(s,e)}
+function step(now){
+ if(s.mode!=='playing')return;
+ const target=Math.min(1200,origin+Math.floor((now-since)/10));
+ while(s.mode==='playing'&&s.frame<target)update(Scene.sample(s.frame+1));
+ paint();if(s.mode==='playing')timer=requestAnimationFrame(step);
+}
+function action(e){cancelAnimationFrame(timer);update(e);paint()}
+$('play').onclick=()=>{
+ if(s.mode==='playing')return action({type:'pause'});
+ if(s.mode==='complete')update({type:'reset'});
+ action({type:'play'});since=performance.now();origin=s.frame;timer=requestAnimationFrame(step)
+};
+$('seek').oninput=()=>action({type:'seek',frame:Number($('seek').value)});
+$('end').onclick=()=>action({type:'seek',frame:1200});
+$('change').onclick=()=>action({type:'seek',frame:600});
+$('reset').onclick=()=>action({type:'reset'});
+$('stale').onclick=()=>{update({type:'play'});action({...Scene.sample(s.frame+1),ageMs:101})};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)action({type:'pause'})});paint()
+</script></body></html>

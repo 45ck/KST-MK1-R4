@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071114">
+<title>Kestrel Mark I · Hydraulic motion</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f0f5f9;background:#091721;--hot:#ffbe7a;--line:#354c55;--low:#bacbd4;--cold:#93ecd7;line-height:1.5;font-family:system-ui,sans-serif;color-scheme:dark}
+.frame{width:92%;margin:auto}.mast,.between,.ends{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+h1,h2,p{margin:0}h1{line-height:1.1;font-size:clamp(1.85rem,4.2vw,3.2rem);margin-bottom:14px}h2{line-height:1.25}
+header{border-bottom:1px solid var(--line)}.brand{font-weight:700;letter-spacing:.08em;font-size:1rem}.mast a,a{color:var(--cold);text-underline-offset:4px}
+button{background:#254250;color:#fff;border:1px solid #588192;border-radius:.4rem;padding:.6rem 1rem;font:inherit;cursor:pointer;min-height:42px}
+input{accent-color:var(--hot);cursor:pointer;min-height:32px;width:100%;min-width:0}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}main{padding-bottom:30px}
+@media(max-width:480px){.values,.readings{grid-template-columns:1fr!important}.lines,.data{font-size:.88rem}.sl{font-size:.9rem}.panel,.pad{min-width:0}.study{grid-template-columns:minmax(0,1fr)!important}.sliders{grid-template-columns:minmax(0,1fr) auto!important}}
+</style>
+<style>
+.frame{max-width:1180px}.mast{padding:12px 0;gap:14px}.heading{margin:26px 0 10px}.intro{max-width:78ch;color:#cadcdf;line-height:1.55}
+.study{display:grid;grid-template-columns:1.06fr 1fr;gap:18px;margin:21px 0}
+.card{border-radius:9px;overflow:hidden;border:1px solid var(--line);background:#0d1d22}
+.fig{background:radial-gradient(ellipse at 50% 54%,#1e3c46,#0b1a20 82%);position:relative;border-bottom:1px solid var(--line)}
+#figure{width:100%;max-height:440px;display:block;margin:auto}
+svg text{fill:#c0d2d5;font:19px Inter,Arial,sans-serif}svg .pin{font:bold 18px Inter,sans-serif;text-anchor:middle;fill:#0d1b21}svg .hot{fill:var(--hot)}svg .blue{fill:var(--cold)}.ends{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.pad{padding:clamp(16px,2.1vw,26px)}.sliders{display:grid;grid-template-columns:1fr auto;gap:4px 10px;margin-bottom:10px}.sliders input{grid-column:1/-1;width:100%;margin:0;accent-color:var(--hot);cursor:pointer;height:35px}.sliders output{font:1rem DM,monospace;color:var(--hot)}.legend{font-size:.95rem;color:var(--low);margin-top:12px}
+#play{min-width:150px}#reset{background:transparent}.values{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-bottom:1px solid var(--line);padding-bottom:18px}
+.values div{color:#bdd0d2}.values output{font:700 clamp(1.75rem,3.3vw,2.65rem) Barlow,sans-serif;display:block;line-height:1.18;margin-bottom:2px;color:var(--cold)}
+.values .hot{color:var(--hot)}h2{margin-bottom:14px}#curve{display:block;width:100%;margin:12px 0}
+.data{display:grid;grid-template-columns:1fr auto;gap:7px 12px;margin-top:18px;padding-top:15px;border-top:1px solid var(--line)}.data output{font:1rem DM,monospace;color:#cce0e2}.result{color:var(--cold);min-height:52px}
+details{margin:15px 0;padding:16px 21px;border:1px solid var(--line);border-radius:8px}summary{cursor:pointer;color:var(--cold)}details p{margin:12px 0 0;max-width:86ch}.source{margin:16px 0 35px;color:var(--low)}.source a{white-space:nowrap}
+@media(max-width:790px){.study{grid-template-columns:1fr}.mast{justify-content:space-between}.frame{width:calc(100% - 26px)}.brand{font-size:1.4rem}.brand svg{width:33px}.mast>a:last-child{font-size:.92rem}.data output{font-size:.92rem}.values{gap:11px}.values div{font-size:.9rem}}
+@media(max-width:350px){.mast{justify-content:center}.data{font-size:.92rem}.data output{font-size:.83rem}#play{min-width:0}.ends{gap:8px}}
+</style>
+<script src="linkage.js" defer></script>
+</head>
+<body>
+<header><nav class="frame mast"><span class="brand">KESTREL MARK I</span><a href="../../power/original/reality.html">Power calculator</a></nav></header>
+<main class="frame">
+<div class="heading"><h1>Why the elbow loses leverage</h1></div>
+<p class="intro">Watch the cylinder extend. Its push stays constant, but the turning force falls as the arm straightens. At full extension the push passes through the pivot and the torque reaches zero.</p>
+<p class="legend">Ideal tabletop mechanism · Separate from the suit geometry · Side view</p>
+<noscript>Enable JavaScript to move the joint and calculate the energy balance.</noscript>
+<div class="study">
+<section class="card" aria-label="Tabletop mechanism">
+<div class="fig">
+<svg id="figure" viewBox="0 0 462 490" role="img" aria-label="A fixed upper link and moving lower link joined by a piston.">
+<defs><pattern patternUnits="userSpaceOnUse" width="22" height="22" id="grid"><path d="M0 22V0H22" stroke="#79b8c8" stroke-width=".9" opacity=".13" fill="none"/></pattern></defs>
+<rect width="462" height="490" fill="url(#grid)"/>
+<path d="M174 437A171 171 0 0 0 322.091 180.5" fill="none" stroke="#719097" stroke-width="2" stroke-dasharray="3 7"/>
+<g id="fixed-labels"><text x="15" y="31">A   Fixed end</text><text x="15" y="59">B   Moving end</text>
+<text x="24" y="273">Pivot</text><path d="M83 266H134" stroke="#bbd0d3" stroke-width="1.6"/>
+<text x="24" y="390" class="hot">Cylinder</text>
+<path d="M24 406H109" stroke="#ffac54" stroke-width="6"/>
+<text x="24" y="441" class="blue">Lever arm</text>
+<path d="M24 457H109" stroke="#84e2da" stroke-width="4" stroke-dasharray="6 4"/></g>
+<path d="M174 85V266" stroke="#395360" stroke-width="46" stroke-linecap="round"/>
+<path d="M174 85V266" stroke="#819aa1" stroke-width="31" stroke-linecap="round"/>
+<g id="lever"><path d="M174 266V437" stroke="#314e59" stroke-width="41" stroke-linecap="round"/><path d="M174 266V437" stroke="#adc2c8" stroke-width="26" stroke-linecap="round"/><path d="M174 289V427" stroke="#638390" stroke-width="8" stroke-linecap="round"/><circle cx="174" cy="437" r="11" fill="#132934"/></g>
+<circle cx="174" cy="266" r="25" fill="#101e29" stroke="#aac4ce" stroke-width="6"/>
+<g id="cylinder"><path id="rod" stroke="#e1e8df" stroke-width="14"/><rect x="0" y="-15" width="133" height="30" rx="9" fill="#9d632c"/><rect x="3" y="-11" width="126" height="22" rx="4" fill="#ffac54"/><rect x="117" y="-17" width="14" height="34" rx="3" fill="#36515c" stroke="#d1dddd" stroke-width="2"/><path id="push" d="M24 0H98m-11-6 11 6-11 6" stroke="#281e17" stroke-width="3" fill="none"/></g>
+<path id="arm" stroke="#84e2da" stroke-width="4" stroke-dasharray="6 3" fill="none"/>
+<circle cx="174" cy="266" r="6" fill="#84e2da" stroke="#0c2227" stroke-width="2"/>
+<circle cx="174" cy="104" r="17" fill="#ffbf7a" stroke="#291d16" stroke-width="2"/><text class="pin" x="174" y="110">A</text>
+<g id="target"><circle r="17" fill="#ffbf7a" stroke="#291d16" stroke-width="2"/><text class="pin" x="0" y="6">B</text></g>
+</svg>
+</div>
+<div class="pad">
+<div class="sliders">
+<label for="bend">Elbow bend</label><output id="bendVal" for="bend"></output><input id="bend" type="range" min="0" max="120" value="90">
+<label for="pressure">Pressure difference</label><output id="pVal" for="pressure"></output><input id="pressure" type="range" min="0" max="8" step=".5" value="4">
+</div>
+<div class="ends"><button id="play" class="action">Play extension</button><button id="reset">Reset</button></div>
+<p class="legend">Set the pressure, then press play. The animation sets the angle over time. No speed or acceleration is predicted.</p>
+</div>
+</section>
+<section class="card pad" aria-labelledby="readings">
+<h2 id="readings">What changes as the arm moves?</h2>
+<div class="values">
+<div><output class="hot" id="force"></output>Piston force</div>
+<div><output id="torque"></output>Joint torque</div>
+</div>
+<svg id="curve" viewBox="0 0 460 232" role="img" aria-label="Torque over the range of bend angles">
+<text x="6" y="24">Torque in mN·m</text>
+<path stroke="#415b64" d="M49 48H436M49 108H436M49 168H436" fill="none"/>
+<g font-size="16"><text x="8" y="54">40</text><text x="8" y="114">20</text><text x="18" y="174">0</text><text x="40" y="193">0°</text><text x="222" y="193">60°</text><text x="405" y="193">120°</text><text x="238" y="223" text-anchor="middle">Elbow bend</text></g>
+<path id="line" stroke="#84e2da" stroke-width="4" fill="none"/><circle id="point" fill="#ffac54" stroke="#0a1720" stroke-width="2" r="8"/>
+</svg>
+<p id="note" class="result"></p>
+<div class="data"><span>Lever arm</span><output id="leverVal"></output><span>Distance A to B</span><output id="length"></output><span>Piston travel</span><output id="travel"></output><span>Fluid displaced</span><output id="volume"></output><span>Ideal work</span><output id="work"></output></div>
+<p class="legend">Travel, fluid and work start at 120° of bend. The readout assumes the selected pressure stays constant for the full movement. One mN·m is one thousandth of a newton metre.</p>
+</section>
+</div>
+<details open><summary>How the calculation works</summary>
+<p>The two reference lengths from the pivot to A and B are 60 and 40 mm. The effective area is 100 mm². These are fixed teaching values for this diagram. The bars represent ideal links with no mass.</p>
+<p>For bend angle θ, the cylinder length is L = √(60² + 40² + 2 × 60 × 40 × cos θ) mm. The cyan line is the perpendicular distance from the pivot to the line of force. Its length is r = 60 × 40 × sin θ / L mm.</p>
+<p>Pressure difference × area gives force. Force × lever arm gives torque. Travel is the increase in length since 120°. Area × travel gives the change in fluid volume. For a constant pressure difference, ideal work equals pressure difference × displaced volume.</p>
+<p>At zero bend the piston can exert force while producing zero torque. A change in pressure alone cannot restore leverage at that point.</p>
+</details>
+<p class="source">The diagram assumes an incompressible fluid. It omits friction, valve losses, leakage, gravity, body contact and external loads. It cannot establish joint alignment, suit performance or safe use.</p>
+<p class="source"><a href="../timeline.html">Compare constant and changing inputs</a></p>
+</main>
+</body></html>

@@ -1,0 +1,20 @@
+{
+  "test": "testEfficiencyPenalty",
+  "mutantRejected": true,
+  "independentCases": 972,
+  "invalidInputsRejected": 7,
+  "uiWithMockControls": "changed efficiency, shortfall, reset passed",
+  "baseline": {
+    "capacity": 1440,
+    "held": 288,
+    "available": 1152,
+    "input": 1000,
+    "waste": 200,
+    "minutes": 69.12,
+    "draw": 1000,
+    "required": 1000,
+    "work": 800,
+    "heat": 200,
+    "margin": 152
+  }
+}

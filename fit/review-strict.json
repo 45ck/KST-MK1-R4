@@ -1,0 +1,299 @@
+{
+  "mesh": "8379248b01c3dae2d95fa873c95bd1c32fc1cdd081e940b4a10db31d1b567f07",
+  "tested_group_pairs": 744,
+  "crossing_group_pairs": 36,
+  "flagged_equipment_groups": 24,
+  "known_crossing_rejected": true,
+  "translated_control_clear": true,
+  "pairs": [
+    {
+      "pilot": "Pilot \u2022 flight garment",
+      "pilot_id": 1,
+      "layer": "frame",
+      "equipment_id": 14,
+      "group": "Chest harness",
+      "crossing_triangle_pairs": 1414
+    },
+    {
+      "pilot": "Pilot \u2022 flight garment",
+      "pilot_id": 1,
+      "layer": "frame",
+      "equipment_id": 15,
+      "group": "Pelvic girdle",
+      "crossing_triangle_pairs": 658
+    },
+    {
+      "pilot": "Pilot \u2022 flight garment",
+      "pilot_id": 1,
+      "layer": "frame",
+      "equipment_id": 20,
+      "group": "Right upper-arm strut",
+      "crossing_triangle_pairs": 22
+    },
+    {
+      "pilot": "Pilot \u2022 flight garment",
+      "pilot_id": 1,
+      "layer": "frame",
+      "equipment_id": 28,
+      "group": "Left upper-arm strut",
+      "crossing_triangle_pairs": 24
+    },
+    {
+      "pilot": "Pilot \u2022 flight garment",
+      "pilot_id": 1,
+      "layer": "shell",
+      "equipment_id": 36,
+      "group": "Right collar arc",
+      "crossing_triangle_pairs": 85
+    },
+    {
+      "pilot": "Pilot \u2022 flight garment",
+      "pilot_id": 1,
+      "layer": "shell",
+      "equipment_id": 37,
+      "group": "Right side ribs",
+      "crossing_triangle_pairs": 124
+    },
+    {
+      "pilot": "Pilot \u2022 flight garment",
+      "pilot_id": 1,
+      "layer": "shell",
+      "equipment_id": 39,
+      "group": "Left collar arc",
+      "crossing_triangle_pairs": 83
+    },
+    {
+      "pilot": "Pilot \u2022 flight garment",
+      "pilot_id": 1,
+      "layer": "shell",
+      "equipment_id": 40,
+      "group": "Left side ribs",
+      "crossing_triangle_pairs": 124
+    },
+    {
+      "pilot": "Pilot \u2022 flight garment",
+      "pilot_id": 1,
+      "layer": "shell",
+      "equipment_id": 49,
+      "group": "Right shoulder dome",
+      "crossing_triangle_pairs": 194
+    },
+    {
+      "pilot": "Pilot \u2022 flight garment",
+      "pilot_id": 1,
+      "layer": "shell",
+      "equipment_id": 50,
+      "group": "Right bicep shell",
+      "crossing_triangle_pairs": 18
+    },
+    {
+      "pilot": "Pilot \u2022 flight garment",
+      "pilot_id": 1,
+      "layer": "shell",
+      "equipment_id": 53,
+      "group": "Left shoulder dome",
+      "crossing_triangle_pairs": 196
+    },
+    {
+      "pilot": "Pilot \u2022 flight garment",
+      "pilot_id": 1,
+      "layer": "shell",
+      "equipment_id": 54,
+      "group": "Left bicep shell",
+      "crossing_triangle_pairs": 22
+    },
+    {
+      "pilot": "Pilot \u2022 neck and collar",
+      "pilot_id": 2,
+      "layer": "shell",
+      "equipment_id": 36,
+      "group": "Right collar arc",
+      "crossing_triangle_pairs": 7
+    },
+    {
+      "pilot": "Pilot \u2022 neck and collar",
+      "pilot_id": 2,
+      "layer": "shell",
+      "equipment_id": 39,
+      "group": "Left collar arc",
+      "crossing_triangle_pairs": 7
+    },
+    {
+      "pilot": "Right leg \u2022 flight suit",
+      "pilot_id": 3,
+      "layer": "frame",
+      "equipment_id": 23,
+      "group": "Right hip ring",
+      "crossing_triangle_pairs": 29
+    },
+    {
+      "pilot": "Right leg \u2022 flight suit",
+      "pilot_id": 3,
+      "layer": "frame",
+      "equipment_id": 24,
+      "group": "Right thigh cylinder",
+      "crossing_triangle_pairs": 373
+    },
+    {
+      "pilot": "Right leg \u2022 flight suit",
+      "pilot_id": 3,
+      "layer": "frame",
+      "equipment_id": 25,
+      "group": "Right knee and shin",
+      "crossing_triangle_pairs": 199
+    },
+    {
+      "pilot": "Right leg \u2022 flight suit",
+      "pilot_id": 3,
+      "layer": "shell",
+      "equipment_id": 62,
+      "group": "Right boot",
+      "crossing_triangle_pairs": 52
+    },
+    {
+      "pilot": "Right foot \u2022 soft boot",
+      "pilot_id": 4,
+      "layer": "frame",
+      "equipment_id": 25,
+      "group": "Right knee and shin",
+      "crossing_triangle_pairs": 20
+    },
+    {
+      "pilot": "Right foot \u2022 soft boot",
+      "pilot_id": 4,
+      "layer": "frame",
+      "equipment_id": 26,
+      "group": "Right ankle stirrup",
+      "crossing_triangle_pairs": 225
+    },
+    {
+      "pilot": "Right foot \u2022 soft boot",
+      "pilot_id": 4,
+      "layer": "shell",
+      "equipment_id": 62,
+      "group": "Right boot",
+      "crossing_triangle_pairs": 266
+    },
+    {
+      "pilot": "Right arm \u2022 sleeve",
+      "pilot_id": 5,
+      "layer": "frame",
+      "equipment_id": 14,
+      "group": "Chest harness",
+      "crossing_triangle_pairs": 19
+    },
+    {
+      "pilot": "Right arm \u2022 sleeve",
+      "pilot_id": 5,
+      "layer": "frame",
+      "equipment_id": 20,
+      "group": "Right upper-arm strut",
+      "crossing_triangle_pairs": 706
+    },
+    {
+      "pilot": "Right arm \u2022 sleeve",
+      "pilot_id": 5,
+      "layer": "frame",
+      "equipment_id": 21,
+      "group": "Right elbow and forearm",
+      "crossing_triangle_pairs": 271
+    },
+    {
+      "pilot": "Right arm \u2022 sleeve",
+      "pilot_id": 5,
+      "layer": "shell",
+      "equipment_id": 36,
+      "group": "Right collar arc",
+      "crossing_triangle_pairs": 37
+    },
+    {
+      "pilot": "Left leg \u2022 flight suit",
+      "pilot_id": 7,
+      "layer": "frame",
+      "equipment_id": 31,
+      "group": "Left hip ring",
+      "crossing_triangle_pairs": 33
+    },
+    {
+      "pilot": "Left leg \u2022 flight suit",
+      "pilot_id": 7,
+      "layer": "frame",
+      "equipment_id": 32,
+      "group": "Left thigh cylinder",
+      "crossing_triangle_pairs": 375
+    },
+    {
+      "pilot": "Left leg \u2022 flight suit",
+      "pilot_id": 7,
+      "layer": "frame",
+      "equipment_id": 33,
+      "group": "Left knee and shin",
+      "crossing_triangle_pairs": 198
+    },
+    {
+      "pilot": "Left leg \u2022 flight suit",
+      "pilot_id": 7,
+      "layer": "shell",
+      "equipment_id": 68,
+      "group": "Left boot",
+      "crossing_triangle_pairs": 52
+    },
+    {
+      "pilot": "Left foot \u2022 soft boot",
+      "pilot_id": 8,
+      "layer": "frame",
+      "equipment_id": 33,
+      "group": "Left knee and shin",
+      "crossing_triangle_pairs": 23
+    },
+    {
+      "pilot": "Left foot \u2022 soft boot",
+      "pilot_id": 8,
+      "layer": "frame",
+      "equipment_id": 34,
+      "group": "Left ankle stirrup",
+      "crossing_triangle_pairs": 232
+    },
+    {
+      "pilot": "Left foot \u2022 soft boot",
+      "pilot_id": 8,
+      "layer": "shell",
+      "equipment_id": 68,
+      "group": "Left boot",
+      "crossing_triangle_pairs": 264
+    },
+    {
+      "pilot": "Left arm \u2022 sleeve",
+      "pilot_id": 9,
+      "layer": "frame",
+      "equipment_id": 14,
+      "group": "Chest harness",
+      "crossing_triangle_pairs": 18
+    },
+    {
+      "pilot": "Left arm \u2022 sleeve",
+      "pilot_id": 9,
+      "layer": "frame",
+      "equipment_id": 28,
+      "group": "Left upper-arm strut",
+      "crossing_triangle_pairs": 702
+    },
+    {
+      "pilot": "Left arm \u2022 sleeve",
+      "pilot_id": 9,
+      "layer": "frame",
+      "equipment_id": 29,
+      "group": "Left elbow and forearm",
+      "crossing_triangle_pairs": 271
+    },
+    {
+      "pilot": "Left arm \u2022 sleeve",
+      "pilot_id": 9,
+      "layer": "shell",
+      "equipment_id": 39,
+      "group": "Left collar arc",
+      "crossing_triangle_pairs": 37
+    }
+  ],
+  "scope": "Single digital pose. Crossings between triangle surfaces show overlap in the display. The wearer includes clothes. Gaps, containment, tangency, coplanar faces, hidden fasteners, deformation and motion are outside this test. No safety or fit claim."
+}

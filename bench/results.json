@@ -1,0 +1,109 @@
+{
+  "scope": "Off-body desk pivot. Deterministic stress cases only. No measured inputs or physical validation.",
+  "source_sha256": {
+    "design.json": "3d9b425fae2d84bdd8cc67128def4ca08b395962b50f8553a5ac1a625b222bd6",
+    "reference.json": "6fdb9cf3a64c2351f7c7e1f87f7ae9d3e28970586579de1e4bfe429c490958f6"
+  },
+  "nominal_inertia_kgm2": 0.0014070376118018788,
+  "nominal_gravity_coefficient_Nm": 0.06760294504824811,
+  "nominal_period_s": 0.906894281997835,
+  "nominal_seven_crossings_threshold_mNm": 0.4212106455176936,
+  "nominal_no_start_mNm": 5.891984887609184,
+  "reference_cases": {
+    "0.0": {
+      "crossings": 13,
+      "cycles": 6,
+      "period_3_s": 0.9068942819978351
+    },
+    "0.1": {
+      "crossings": 13,
+      "cycles": 6,
+      "period_3_s": 0.9070160565942326
+    },
+    "0.3": {
+      "crossings": 9,
+      "cycles": 4,
+      "period_3_s": 0.9113294657806518
+    },
+    "0.5": {
+      "crossings": 5,
+      "cycles": 2,
+      "period_3_s": null
+    },
+    "1.0": {
+      "crossings": 2,
+      "cycles": 0,
+      "period_3_s": null
+    },
+    "2.0": {
+      "crossings": 1,
+      "cycles": 0,
+      "period_3_s": null
+    },
+    "6.0": {
+      "crossings": 0,
+      "cycles": 0,
+      "period_3_s": null
+    }
+  },
+  "largest_reference_crossing_difference_s": 1.7141843500212417e-13,
+  "largest_24_vs_48_node_difference_s": 7.966960424710123e-13,
+  "grid_size": 810,
+  "ideal_period_span_s": [
+    0.9037463941052735,
+    0.9099942688457259
+  ],
+  "seven_crossing_threshold_span_mNm": [
+    0.297478472933573,
+    0.5646502980185069
+  ],
+  "seven_crossings_by_torque_mNm": {
+    "0": 81,
+    "0.1": 81,
+    "0.2": 81,
+    "0.3": 80,
+    "0.35": 61,
+    "0.4": 48,
+    "0.42": 41,
+    "0.45": 29,
+    "0.5": 14,
+    "0.6": 0
+  },
+  "scenario_count_per_torque": 81,
+  "timing_only": {
+    "cycles1_fps30": {
+      "inside": 0,
+      "short": 0,
+      "outside": 810
+    },
+    "cycles1_fps60": {
+      "inside": 727,
+      "short": 0,
+      "outside": 83
+    },
+    "cycles1_fps120": {
+      "inside": 794,
+      "short": 0,
+      "outside": 16
+    },
+    "cycles3_fps30": {
+      "inside": 472,
+      "short": 294,
+      "outside": 44
+    },
+    "cycles3_fps60": {
+      "inside": 495,
+      "short": 294,
+      "outside": 21
+    },
+    "cycles3_fps120": {
+      "inside": 506,
+      "short": 294,
+      "outside": 10
+    }
+  },
+  "regression_rejected": "five crossings cannot give three cycles",
+  "corrected_result": "inconclusive",
+  "python": "3.12.16",
+  "numpy": "2.3.5"
+}

@@ -1,0 +1,9 @@
+mesh_island,group,name,option,triangles,max_shift_mm,uniform_scale,dx_mm,dy_mm,dz_mm
+198,26,Right ankle stirrup,uniform,332,5.915,0.975,-4.954981,0.277008,1.056906
+285,34,Left ankle stirrup,uniform,332,5.7381,0.975,4.732331,0.11359,1.196187
+354,43,Abdominal segment 2,uniform,72,14.6197,0.994638,0.133063,-14.311425,-1.676801
+359,44,Abdominal segment 3,uniform,72,8.4264,1.006755,-0.522004,-7.916279,-2.111125
+376,47,Right hip guard,uniform,42,9.2792,0.975,-5.27027,-6.057212,1.475312
+379,48,Left hip guard,uniform,42,9.1315,0.975,5.121288,-6.014598,1.371285
+499,60,Right shin shell,translate,124,15.0,1.0,0.0,15.0,0.0
+547,66,Left shin shell,translate,124,15.0,1.0,0.0,15.0,0.0

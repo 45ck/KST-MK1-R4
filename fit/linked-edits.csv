@@ -1,0 +1,5 @@
+mesh_island,group,name,option,triangles,max_shift_mm,uniform_scale,dx_mm,dy_mm,dz_mm
+24,14,Chest harness,uniform,28,22.7528,0.975,-6.443149,21.213113,-0.813899
+54,14,Chest harness,uniform,28,22.7528,0.975,6.436809,21.213113,-0.762437
+164,23,Right hip ring,tight,28,25.2532,0.975,-23.726028,0.0,5.931491
+249,31,Left hip ring,tight,28,25.2532,0.975,23.800091,0.0,5.950025

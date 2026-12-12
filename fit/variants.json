@@ -1,0 +1,77 @@
+{
+  "mesh": {
+    "strict_pairs": 59,
+    "equipment_groups": 39,
+    "strict_triangles": 9249,
+    "new_pairs": [],
+    "normal_turn_over_90": 0,
+    "min_area_ratio": 1.0,
+    "max_area_ratio": 1.0,
+    "max_vertex_shift_mm": 0.0,
+    "triangles_changed": 0
+  },
+  "revision": {
+    "strict_pairs": 11,
+    "equipment_groups": 7,
+    "strict_triangles": 671,
+    "new_pairs": [],
+    "normal_turn_over_90": 40,
+    "min_area_ratio": 0.0284679471576885,
+    "max_area_ratio": 12.234834952222236,
+    "max_vertex_shift_mm": 74.63359750123233,
+    "triangles_changed": 17662
+  },
+  "uniform": {
+    "strict_pairs": 14,
+    "equipment_groups": 8,
+    "strict_triangles": 750,
+    "new_pairs": [
+      [
+        3,
+        26
+      ],
+      [
+        7,
+        34
+      ]
+    ],
+    "normal_turn_over_90": 0,
+    "min_area_ratio": 0.9505634956647273,
+    "max_area_ratio": 1.638403733836372,
+    "max_vertex_shift_mm": 84.5081237339783,
+    "triangles_changed": 20068
+  },
+  "small": {
+    "strict_pairs": 51,
+    "equipment_groups": 33,
+    "strict_triangles": 8838,
+    "new_pairs": [],
+    "normal_turn_over_90": 0,
+    "min_area_ratio": 0.9506171793206215,
+    "max_area_ratio": 1.01356698568364,
+    "max_vertex_shift_mm": 15.000003814697266,
+    "triangles_changed": 1140
+  },
+  "balanced": {
+    "strict_pairs": 31,
+    "equipment_groups": 21,
+    "strict_triangles": 6616,
+    "new_pairs": [],
+    "normal_turn_over_90": 0,
+    "min_area_ratio": 0.9506089774203008,
+    "max_area_ratio": 1.8225041649462528,
+    "max_vertex_shift_mm": 33.041677174268685,
+    "triangles_changed": 4812
+  },
+  "large": {
+    "strict_pairs": 25,
+    "equipment_groups": 17,
+    "strict_triangles": 4858,
+    "new_pairs": [],
+    "normal_turn_over_90": 0,
+    "min_area_ratio": 0.950584260466184,
+    "max_area_ratio": 1.8225041649462528,
+    "max_vertex_shift_mm": 50.00000762939453,
+    "triangles_changed": 7184
+  }
+}

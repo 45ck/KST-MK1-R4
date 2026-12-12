@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071114">
+<title>Kestrel Mark I · The power budget</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f0f5f9;background:#091721;--hot:#ffbe7a;--line:#354c55;--low:#bacbd4;--cold:#93ecd7;line-height:1.5;font-family:system-ui,sans-serif;color-scheme:dark}
+.frame{width:92%;margin:auto}.mast,.between,.ends{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+h1,h2,p{margin:0}h1{line-height:1.1;font-size:clamp(1.85rem,4.2vw,3.2rem);margin-bottom:14px}h2{line-height:1.25}
+header{border-bottom:1px solid var(--line)}.brand{font-weight:700;letter-spacing:.08em;font-size:1rem}.mast a,a{color:var(--cold);text-underline-offset:4px}
+button{background:#254250;color:#fff;border:1px solid #588192;border-radius:.4rem;padding:.6rem 1rem;font:inherit;cursor:pointer;min-height:42px}
+input{accent-color:var(--hot);cursor:pointer;min-height:32px;width:100%;min-width:0}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}main{padding-bottom:30px}
+@media(max-width:480px){.values,.readings{grid-template-columns:1fr!important}.lines,.data{font-size:.88rem}.sl{font-size:.9rem}.panel,.pad{min-width:0}.study{grid-template-columns:minmax(0,1fr)!important}.sliders{grid-template-columns:minmax(0,1fr) auto!important}}
+</style>
+<script src="energy.js" defer></script>
+<style>
+.frame{max-width:1120px}.mast{padding:12px 0;gap:18px}.heading{margin-top:32px}.intro{max-width:77ch;color:#c4d7d9;margin:5px 0 22px}.lab{display:grid;grid-template-columns:1fr 1.13fr;gap:16px}.panel{border-radius:9px;padding:clamp(17px,2.5vw,30px);border:1px solid var(--line);background:#0d1f24}.panel h2{font-size:1.28rem}#reset{color:var(--cold)}.sl{display:grid;grid-template-columns:1fr auto;gap:3px 10px;align-items:center;margin-top:10px}.sl output{font:1rem DM,monospace;color:var(--hot)}input{grid-column:1/-1;width:100%;margin:0;min-height:30px;accent-color:var(--hot);cursor:pointer}.readings{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:15px}.readings output{font:700 clamp(2rem,3.8vw,3.1rem) Barlow,sans-serif;display:block;line-height:1.05;color:var(--cold);margin-bottom:6px}#heat{color:var(--hot)}.readings div,.dim,.ref{color:var(--low)}.energy{margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}.bar{display:flex;height:21px;margin:15px 0 13px;background:#183239;border-radius:3px;overflow:hidden}.bar span{display:block}.cyan,#workBar{background:var(--cold)}.orange,#lossBar{background:var(--hot)}.pale,#idleBar{background:#adc1d1}.grey,#heldBar{background:repeating-linear-gradient(135deg,#355965 0px,#355965 4px,#628492 4px,#628492 6px)}.lines{display:grid;grid-template-columns:12px 1fr auto;align-items:center;gap:7px 10px}.lines i{width:12px;height:12px}.lines output,#total{font:1rem DM,monospace}.small{font-size:.93rem}.result{min-height:96px;margin-top:24px}#result{font-weight:700;line-height:1.35;font-size:1.08rem;margin-bottom:7px}details{margin:16px 0;border:1px solid var(--line);border-radius:8px;padding:17px 20px}summary{cursor:pointer;color:var(--cold)}details p{margin:12px 0 0}.topic{margin:36px 0 14px;font:700 2rem Barlow,sans-serif}.comparison{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:0 0 24px}.comparison article{border-top:2px solid #34545c;padding-top:17px}.comparison p{margin:11px 0;color:#cedddf}.comparison h3{margin:0 0 7px;font-size:1.05rem}.comparison .mono{font-size:.86rem;color:var(--hot);padding-bottom:5px}.ref{font-size:.95rem;margin:18px 0 50px;border-top:1px solid var(--line);padding-top:18px}.back{font-size:1rem}
+@media(max-width:810px){.lab,.comparison{grid-template-columns:1fr}.comparison{gap:12px}.mast{justify-content:space-between}.sl{margin-top:7px}.frame{width:calc(100% - 26px)}.result{min-height:auto}.panel h2{font-size:1.14rem}.back{font-size:.92rem}}@media(max-width:385px){.brand{font-size:1.36rem}.brand svg{width:31px}.mast{gap:6px}.lines{font-size:.94rem}.lines output,.sl output{font-size:.9rem}}
+</style>
+</head>
+<body>
+<header><nav class="frame mast"><span class="brand">KESTREL MARK I</span><a href="../../control/source/linkage.html">Linkage diagram</a></nav></header>
+<main class="frame">
+<div class="heading"><h1>How long would one pack last?</h1></div>
+<p class="intro">Run an imaginary motor on a bench at constant output and see where the energy goes. This calculation is independent of the full-scale visual concept.</p>
+<noscript>Enable JavaScript to change the inputs.</noscript>
+<section class="lab" aria-label="Bench energy calculation">
+<div class="panel">
+<div class="between"><h2>Assumed inputs</h2><button id="reset">Reset</button></div>
+<div class="sl"><label for="mass">Pack mass</label><output id="massValue" for="mass"></output><input type="range" id="mass" min="1" max="20" step=".5" value="8"></div>
+<div class="sl"><label for="density">Energy per kg of pack</label><output id="densityValue" for="density"></output><input type="range" id="density" min="60" max="280" step="5" value="180"></div>
+<div class="sl"><label for="demand">Useful output power</label><output id="demandValue" for="demand"></output><input type="range" id="demand" min="100" max="2500" step="25" value="800"></div>
+<div class="sl"><label for="eff">Drive efficiency</label><output id="effValue" for="eff"></output><input type="range" id="eff" min="40" max="100" step="1" value="80"></div>
+<div class="sl"><label for="reserve">Energy held in reserve</label><output id="reserveValue" for="reserve"></output><input type="range" id="reserve" min="0" max="50" value="20"></div>
+<div class="sl"><label for="time">Requested run time</label><output id="timeValue" for="time"></output><input type="range" id="time" min="5" max="240" step="5" value="60"></div>
+</div>
+<div class="panel">
+<div class="readings">
+<div><output id="run"></output>Until reserve</div>
+<div><output id="heat"></output>Drive heat loss</div>
+</div>
+<p class="dim">The pack supplies <strong id="in"></strong> while the drive runs.</p>
+<div class="energy">
+<div class="between"><h2>Energy balance</h2><span id="total"></span></div>
+<div class="small dim" id="span"></div>
+<div class="bar" aria-hidden="true"><span id="workBar"></span><span id="lossBar"></span><span id="idleBar"></span><span id="heldBar"></span></div>
+<div class="lines">
+<i class="cyan"></i><span>Useful work</span><output id="work"></output>
+<i class="orange"></i><span>Heat released</span><output id="loss"></output>
+<i class="pale"></i><span>Unused above reserve</span><output id="idle"></output>
+<i class="grey"></i><span>Reserve</span><output id="held"></output>
+</div>
+</div>
+<div class="result" aria-live="polite" aria-atomic="true"><p id="result"></p><p class="dim" id="needed"></p></div>
+</div>
+</section>
+<details open><summary>What changes the result?</summary>
+<p>At 800 W useful output, an 80% efficient drive draws 1,000 W and releases 200 W as heat. Move efficiency to 60%. The same output now costs about 1,333 W. The heat load more than doubles.</p>
+<p>Capacity in Wh equals pack mass × specific energy. Multiply by the fraction outside the reserve to get usable energy. Divide output by efficiency as a fraction to get input power. Divide usable Wh by input W to get hours. Heat loss equals input minus output. The bars stop at the earlier of the selected time and the reserve limit.</p>
+<p>This model assumes one constant load and constant efficiency. It omits peak demand, pack heating, cooling power, ageing and acceleration. It predicts no distance, working temperature, safe use or survival. Numerical inputs are examples. Some combinations could be physically impossible.</p>
+</details>
+</main></body></html>

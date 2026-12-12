@@ -1,0 +1,45 @@
+{
+  "case": "J114",
+  "original_to_R4_added": [
+    [
+      22,
+      70
+    ],
+    [
+      22,
+      72
+    ]
+  ],
+  "original_to_patch_added": [],
+  "R4_to_patch_added_at_same_position": [],
+  "R4_to_patch_removed_at_same_position": [
+    [
+      22,
+      70
+    ],
+    [
+      22,
+      72
+    ]
+  ],
+  "R4_to_patch_added_at_rest": [
+    [
+      5,
+      22
+    ],
+    [
+      6,
+      22
+    ],
+    [
+      9,
+      30
+    ],
+    [
+      10,
+      30
+    ]
+  ],
+  "R4_to_patch_removed_at_rest": [],
+  "scope": "In-memory cuff rollback on one counterexample and rest. Excluded from the released R4 display. No general clearance claim."
+}

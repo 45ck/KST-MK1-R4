@@ -1,0 +1,1122 @@
+pose,action,kind,group_a,group_b,name_a,name_b
+P000,rest,wearer,1,13,Pilot • flight garment,Dorsal spine
+P000,rest,wearer,1,14,Pilot • flight garment,Chest harness
+P000,rest,wearer,1,15,Pilot • flight garment,Pelvic girdle
+P000,rest,wearer,1,19,Pilot • flight garment,Right shoulder rocker
+P000,rest,wearer,1,20,Pilot • flight garment,Right upper-arm strut
+P000,rest,wearer,1,27,Pilot • flight garment,Left shoulder rocker
+P000,rest,wearer,1,28,Pilot • flight garment,Left upper-arm strut
+P000,rest,wearer,1,36,Pilot • flight garment,Right collar arc
+P000,rest,wearer,1,37,Pilot • flight garment,Right side ribs
+P000,rest,wearer,1,39,Pilot • flight garment,Left collar arc
+P000,rest,wearer,1,40,Pilot • flight garment,Left side ribs
+P000,rest,wearer,1,42,Pilot • flight garment,Abdominal segment 1
+P000,rest,wearer,1,43,Pilot • flight garment,Abdominal segment 2
+P000,rest,wearer,1,44,Pilot • flight garment,Abdominal segment 3
+P000,rest,wearer,1,46,Pilot • flight garment,Pelvic arch
+P000,rest,wearer,1,47,Pilot • flight garment,Right hip guard
+P000,rest,wearer,1,48,Pilot • flight garment,Left hip guard
+P000,rest,wearer,1,49,Pilot • flight garment,Right shoulder dome
+P000,rest,wearer,1,50,Pilot • flight garment,Right bicep shell
+P000,rest,wearer,1,53,Pilot • flight garment,Left shoulder dome
+P000,rest,wearer,1,54,Pilot • flight garment,Left bicep shell
+P000,rest,wearer,2,36,Pilot • neck and collar,Right collar arc
+P000,rest,wearer,2,39,Pilot • neck and collar,Left collar arc
+P000,rest,wearer,3,23,Right leg • flight suit,Right hip ring
+P000,rest,wearer,3,24,Right leg • flight suit,Right thigh cylinder
+P000,rest,wearer,3,25,Right leg • flight suit,Right knee and shin
+P000,rest,wearer,3,26,Right leg • flight suit,Right ankle stirrup
+P000,rest,wearer,3,47,Right leg • flight suit,Right hip guard
+P000,rest,wearer,3,60,Right leg • flight suit,Right shin shell
+P000,rest,wearer,3,62,Right leg • flight suit,Right boot
+P000,rest,wearer,4,25,Right foot • soft boot,Right knee and shin
+P000,rest,wearer,4,26,Right foot • soft boot,Right ankle stirrup
+P000,rest,wearer,4,62,Right foot • soft boot,Right boot
+P000,rest,wearer,5,19,Right arm • sleeve,Right shoulder rocker
+P000,rest,wearer,5,20,Right arm • sleeve,Right upper-arm strut
+P000,rest,wearer,5,21,Right arm • sleeve,Right elbow and forearm
+P000,rest,wearer,5,22,Right arm • sleeve,Right wrist cuff
+P000,rest,wearer,5,36,Right arm • sleeve,Right collar arc
+P000,rest,wearer,5,51,Right arm • sleeve,Right elbow bezel
+P000,rest,wearer,6,22,Right hand • glove,Right wrist cuff
+P000,rest,wearer,7,31,Left leg • flight suit,Left hip ring
+P000,rest,wearer,7,32,Left leg • flight suit,Left thigh cylinder
+P000,rest,wearer,7,33,Left leg • flight suit,Left knee and shin
+P000,rest,wearer,7,34,Left leg • flight suit,Left ankle stirrup
+P000,rest,wearer,7,48,Left leg • flight suit,Left hip guard
+P000,rest,wearer,7,66,Left leg • flight suit,Left shin shell
+P000,rest,wearer,7,68,Left leg • flight suit,Left boot
+P000,rest,wearer,8,33,Left foot • soft boot,Left knee and shin
+P000,rest,wearer,8,34,Left foot • soft boot,Left ankle stirrup
+P000,rest,wearer,8,68,Left foot • soft boot,Left boot
+P000,rest,wearer,9,27,Left arm • sleeve,Left shoulder rocker
+P000,rest,wearer,9,28,Left arm • sleeve,Left upper-arm strut
+P000,rest,wearer,9,29,Left arm • sleeve,Left elbow and forearm
+P000,rest,wearer,9,30,Left arm • sleeve,Left wrist cuff
+P000,rest,wearer,9,39,Left arm • sleeve,Left collar arc
+P000,rest,wearer,9,55,Left arm • sleeve,Left elbow bezel
+P000,rest,wearer,10,30,Left hand • glove,Left wrist cuff
+P000,rest,equipment,13,14,Dorsal spine,Chest harness
+P000,rest,equipment,13,15,Dorsal spine,Pelvic girdle
+P000,rest,equipment,13,16,Dorsal spine,Pack cradle
+P000,rest,equipment,14,15,Chest harness,Pelvic girdle
+P000,rest,equipment,14,19,Chest harness,Right shoulder rocker
+P000,rest,equipment,14,27,Chest harness,Left shoulder rocker
+P000,rest,equipment,14,35,Chest harness,Right chest shell
+P000,rest,equipment,14,36,Chest harness,Right collar arc
+P000,rest,equipment,14,37,Chest harness,Right side ribs
+P000,rest,equipment,14,38,Chest harness,Left chest shell
+P000,rest,equipment,14,39,Chest harness,Left collar arc
+P000,rest,equipment,14,40,Chest harness,Left side ribs
+P000,rest,equipment,14,41,Chest harness,Chest bridge
+P000,rest,equipment,14,42,Chest harness,Abdominal segment 1
+P000,rest,equipment,14,43,Chest harness,Abdominal segment 2
+P000,rest,equipment,14,44,Chest harness,Abdominal segment 3
+P000,rest,equipment,14,45,Chest harness,Abdominal segment 4
+P000,rest,equipment,14,49,Chest harness,Right shoulder dome
+P000,rest,equipment,14,50,Chest harness,Right bicep shell
+P000,rest,equipment,14,53,Chest harness,Left shoulder dome
+P000,rest,equipment,14,54,Chest harness,Left bicep shell
+P000,rest,equipment,15,23,Pelvic girdle,Right hip ring
+P000,rest,equipment,15,31,Pelvic girdle,Left hip ring
+P000,rest,equipment,15,37,Pelvic girdle,Right side ribs
+P000,rest,equipment,15,40,Pelvic girdle,Left side ribs
+P000,rest,equipment,15,45,Pelvic girdle,Abdominal segment 4
+P000,rest,equipment,15,46,Pelvic girdle,Pelvic arch
+P000,rest,equipment,15,47,Pelvic girdle,Right hip guard
+P000,rest,equipment,15,48,Pelvic girdle,Left hip guard
+P000,rest,equipment,16,17,Pack cradle,Return reservoir
+P000,rest,equipment,16,18,Pack cradle,Pump housing
+P000,rest,equipment,16,19,Pack cradle,Right shoulder rocker
+P000,rest,equipment,16,23,Pack cradle,Right hip ring
+P000,rest,equipment,16,27,Pack cradle,Left shoulder rocker
+P000,rest,equipment,16,31,Pack cradle,Left hip ring
+P000,rest,equipment,17,18,Return reservoir,Pump housing
+P000,rest,equipment,18,23,Pump housing,Right hip ring
+P000,rest,equipment,18,31,Pump housing,Left hip ring
+P000,rest,equipment,19,20,Right shoulder rocker,Right upper-arm strut
+P000,rest,equipment,19,49,Right shoulder rocker,Right shoulder dome
+P000,rest,equipment,20,21,Right upper-arm strut,Right elbow and forearm
+P000,rest,equipment,20,49,Right upper-arm strut,Right shoulder dome
+P000,rest,equipment,20,50,Right upper-arm strut,Right bicep shell
+P000,rest,equipment,20,51,Right upper-arm strut,Right elbow bezel
+P000,rest,equipment,21,22,Right elbow and forearm,Right wrist cuff
+P000,rest,equipment,21,51,Right elbow and forearm,Right elbow bezel
+P000,rest,equipment,21,52,Right elbow and forearm,Right forearm shell
+P000,rest,equipment,22,52,Right wrist cuff,Right forearm shell
+P000,rest,equipment,23,24,Right hip ring,Right thigh cylinder
+P000,rest,equipment,23,47,Right hip ring,Right hip guard
+P000,rest,equipment,24,25,Right thigh cylinder,Right knee and shin
+P000,rest,equipment,24,57,Right thigh cylinder,Right thigh shell
+P000,rest,equipment,24,58,Right thigh cylinder,Right outer thigh vane
+P000,rest,equipment,25,26,Right knee and shin,Right ankle stirrup
+P000,rest,equipment,25,59,Right knee and shin,Right knee shell
+P000,rest,equipment,25,60,Right knee and shin,Right shin shell
+P000,rest,equipment,25,61,Right knee and shin,Right ankle cuff
+P000,rest,equipment,25,62,Right knee and shin,Right boot
+P000,rest,equipment,26,61,Right ankle stirrup,Right ankle cuff
+P000,rest,equipment,26,62,Right ankle stirrup,Right boot
+P000,rest,equipment,27,28,Left shoulder rocker,Left upper-arm strut
+P000,rest,equipment,27,53,Left shoulder rocker,Left shoulder dome
+P000,rest,equipment,28,29,Left upper-arm strut,Left elbow and forearm
+P000,rest,equipment,28,53,Left upper-arm strut,Left shoulder dome
+P000,rest,equipment,28,54,Left upper-arm strut,Left bicep shell
+P000,rest,equipment,28,55,Left upper-arm strut,Left elbow bezel
+P000,rest,equipment,29,30,Left elbow and forearm,Left wrist cuff
+P000,rest,equipment,29,55,Left elbow and forearm,Left elbow bezel
+P000,rest,equipment,29,56,Left elbow and forearm,Left forearm shell
+P000,rest,equipment,30,56,Left wrist cuff,Left forearm shell
+P000,rest,equipment,31,32,Left hip ring,Left thigh cylinder
+P000,rest,equipment,31,48,Left hip ring,Left hip guard
+P000,rest,equipment,32,33,Left thigh cylinder,Left knee and shin
+P000,rest,equipment,32,63,Left thigh cylinder,Left thigh shell
+P000,rest,equipment,32,64,Left thigh cylinder,Left outer thigh vane
+P000,rest,equipment,33,34,Left knee and shin,Left ankle stirrup
+P000,rest,equipment,33,65,Left knee and shin,Left knee shell
+P000,rest,equipment,33,66,Left knee and shin,Left shin shell
+P000,rest,equipment,33,67,Left knee and shin,Left ankle cuff
+P000,rest,equipment,33,68,Left knee and shin,Left boot
+P000,rest,equipment,34,67,Left ankle stirrup,Left ankle cuff
+P000,rest,equipment,34,68,Left ankle stirrup,Left boot
+P000,rest,equipment,35,36,Right chest shell,Right collar arc
+P000,rest,equipment,35,41,Right chest shell,Chest bridge
+P000,rest,equipment,35,42,Right chest shell,Abdominal segment 1
+P000,rest,equipment,35,49,Right chest shell,Right shoulder dome
+P000,rest,equipment,36,49,Right collar arc,Right shoulder dome
+P000,rest,equipment,37,50,Right side ribs,Right bicep shell
+P000,rest,equipment,38,39,Left chest shell,Left collar arc
+P000,rest,equipment,38,41,Left chest shell,Chest bridge
+P000,rest,equipment,38,42,Left chest shell,Abdominal segment 1
+P000,rest,equipment,38,53,Left chest shell,Left shoulder dome
+P000,rest,equipment,39,53,Left collar arc,Left shoulder dome
+P000,rest,equipment,40,54,Left side ribs,Left bicep shell
+P000,rest,equipment,42,43,Abdominal segment 1,Abdominal segment 2
+P000,rest,equipment,43,44,Abdominal segment 2,Abdominal segment 3
+P000,rest,equipment,44,45,Abdominal segment 3,Abdominal segment 4
+P000,rest,equipment,46,47,Pelvic arch,Right hip guard
+P000,rest,equipment,46,48,Pelvic arch,Left hip guard
+P000,rest,equipment,46,57,Pelvic arch,Right thigh shell
+P000,rest,equipment,46,63,Pelvic arch,Left thigh shell
+P000,rest,equipment,47,57,Right hip guard,Right thigh shell
+P000,rest,equipment,48,63,Left hip guard,Left thigh shell
+P000,rest,equipment,51,52,Right elbow bezel,Right forearm shell
+P000,rest,equipment,55,56,Left elbow bezel,Left forearm shell
+P000,rest,equipment,57,58,Right thigh shell,Right outer thigh vane
+P000,rest,equipment,59,60,Right knee shell,Right shin shell
+P000,rest,equipment,60,61,Right shin shell,Right ankle cuff
+P000,rest,equipment,60,62,Right shin shell,Right boot
+P000,rest,equipment,61,62,Right ankle cuff,Right boot
+P000,rest,equipment,63,64,Left thigh shell,Left outer thigh vane
+P000,rest,equipment,65,66,Left knee shell,Left shin shell
+P000,rest,equipment,66,67,Left shin shell,Left ankle cuff
+P000,rest,equipment,66,68,Left shin shell,Left boot
+P000,rest,equipment,67,68,Left ankle cuff,Left boot
+P000,rest,equipment,69,70,Carbon hood,Crown plates
+P000,rest,equipment,69,71,Carbon hood,Mirrored faceplate
+P000,rest,equipment,69,72,Carbon hood,Jaw and neck guard
+P000,rest,equipment,69,73,Carbon hood,Side terminal R
+P000,rest,equipment,69,74,Carbon hood,Side terminal L
+P000,rest,equipment,70,71,Crown plates,Mirrored faceplate
+P000,rest,equipment,70,73,Crown plates,Side terminal R
+P000,rest,equipment,70,74,Crown plates,Side terminal L
+P000,rest,equipment,71,72,Mirrored faceplate,Jaw and neck guard
+P000,rest,equipment,71,73,Mirrored faceplate,Side terminal R
+P000,rest,equipment,71,74,Mirrored faceplate,Side terminal L
+P000,rest,equipment,72,73,Jaw and neck guard,Side terminal R
+P000,rest,equipment,72,74,Jaw and neck guard,Side terminal L
+P001,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P001,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P001,added,equipment,35,50,Right chest shell,Right bicep shell
+P001,added,equipment,38,54,Left chest shell,Left bicep shell
+P002,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P002,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P002,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P002,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P002,added,equipment,35,50,Right chest shell,Right bicep shell
+P002,added,equipment,38,54,Left chest shell,Left bicep shell
+P002,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P002,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P003,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P003,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P003,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P003,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P003,added,equipment,35,50,Right chest shell,Right bicep shell
+P003,added,equipment,38,54,Left chest shell,Left bicep shell
+P003,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P003,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P004,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P004,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P004,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P004,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P004,added,equipment,35,50,Right chest shell,Right bicep shell
+P004,added,equipment,38,54,Left chest shell,Left bicep shell
+P004,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P004,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P005,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P005,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P005,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P005,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P005,added,equipment,35,50,Right chest shell,Right bicep shell
+P005,added,equipment,38,54,Left chest shell,Left bicep shell
+P005,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P005,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P006,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P006,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P006,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P006,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P006,added,equipment,35,50,Right chest shell,Right bicep shell
+P006,added,equipment,38,54,Left chest shell,Left bicep shell
+P006,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P006,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P006,cleared,equipment,14,50,Chest harness,Right bicep shell
+P006,cleared,equipment,14,54,Chest harness,Left bicep shell
+P006,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P006,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P007,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P007,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P007,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P007,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P007,added,equipment,35,50,Right chest shell,Right bicep shell
+P007,added,equipment,38,54,Left chest shell,Left bicep shell
+P007,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P007,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P007,cleared,equipment,14,19,Chest harness,Right shoulder rocker
+P007,cleared,equipment,14,27,Chest harness,Left shoulder rocker
+P007,cleared,equipment,14,50,Chest harness,Right bicep shell
+P007,cleared,equipment,14,54,Chest harness,Left bicep shell
+P007,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P007,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P008,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P008,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P008,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P008,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P008,added,equipment,35,50,Right chest shell,Right bicep shell
+P008,added,equipment,38,54,Left chest shell,Left bicep shell
+P008,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P008,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P008,cleared,equipment,14,19,Chest harness,Right shoulder rocker
+P008,cleared,equipment,14,27,Chest harness,Left shoulder rocker
+P008,cleared,equipment,14,50,Chest harness,Right bicep shell
+P008,cleared,equipment,14,54,Chest harness,Left bicep shell
+P008,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P008,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P008,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P008,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P009,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P009,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P009,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P009,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P009,added,equipment,35,50,Right chest shell,Right bicep shell
+P009,added,equipment,38,54,Left chest shell,Left bicep shell
+P009,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P009,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P009,cleared,equipment,14,19,Chest harness,Right shoulder rocker
+P009,cleared,equipment,14,27,Chest harness,Left shoulder rocker
+P009,cleared,equipment,14,50,Chest harness,Right bicep shell
+P009,cleared,equipment,14,54,Chest harness,Left bicep shell
+P009,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P009,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P009,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P009,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P010,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P010,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P010,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P010,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P010,added,equipment,35,50,Right chest shell,Right bicep shell
+P010,added,equipment,38,54,Left chest shell,Left bicep shell
+P010,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P010,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P010,cleared,equipment,14,50,Chest harness,Right bicep shell
+P010,cleared,equipment,14,54,Chest harness,Left bicep shell
+P010,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P010,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P010,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P010,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P011,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P011,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P011,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P011,added,equipment,20,36,Right upper-arm strut,Right collar arc
+P011,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P011,added,equipment,28,39,Left upper-arm strut,Left collar arc
+P011,added,equipment,35,50,Right chest shell,Right bicep shell
+P011,added,equipment,38,54,Left chest shell,Left bicep shell
+P011,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P011,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P011,cleared,equipment,14,50,Chest harness,Right bicep shell
+P011,cleared,equipment,14,54,Chest harness,Left bicep shell
+P011,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P011,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P011,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P011,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P012,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P012,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P012,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P012,added,equipment,20,36,Right upper-arm strut,Right collar arc
+P012,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P012,added,equipment,28,39,Left upper-arm strut,Left collar arc
+P012,added,equipment,35,50,Right chest shell,Right bicep shell
+P012,added,equipment,38,54,Left chest shell,Left bicep shell
+P012,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P012,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P012,cleared,equipment,14,19,Chest harness,Right shoulder rocker
+P012,cleared,equipment,14,27,Chest harness,Left shoulder rocker
+P012,cleared,equipment,14,50,Chest harness,Right bicep shell
+P012,cleared,equipment,14,54,Chest harness,Left bicep shell
+P012,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P012,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P012,cleared,equipment,35,49,Right chest shell,Right shoulder dome
+P012,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P012,cleared,equipment,38,53,Left chest shell,Left shoulder dome
+P012,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P013,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P013,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P013,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P013,added,equipment,20,36,Right upper-arm strut,Right collar arc
+P013,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P013,added,equipment,28,39,Left upper-arm strut,Left collar arc
+P013,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P013,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P013,cleared,equipment,14,19,Chest harness,Right shoulder rocker
+P013,cleared,equipment,14,27,Chest harness,Left shoulder rocker
+P013,cleared,equipment,14,50,Chest harness,Right bicep shell
+P013,cleared,equipment,14,54,Chest harness,Left bicep shell
+P013,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P013,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P013,cleared,equipment,35,49,Right chest shell,Right shoulder dome
+P013,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P013,cleared,equipment,38,53,Left chest shell,Left shoulder dome
+P013,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P014,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P014,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P014,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P014,added,equipment,20,36,Right upper-arm strut,Right collar arc
+P014,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P014,added,equipment,28,39,Left upper-arm strut,Left collar arc
+P014,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P014,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P014,cleared,equipment,14,19,Chest harness,Right shoulder rocker
+P014,cleared,equipment,14,27,Chest harness,Left shoulder rocker
+P014,cleared,equipment,14,50,Chest harness,Right bicep shell
+P014,cleared,equipment,14,54,Chest harness,Left bicep shell
+P014,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P014,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P014,cleared,equipment,35,49,Right chest shell,Right shoulder dome
+P014,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P014,cleared,equipment,38,53,Left chest shell,Left shoulder dome
+P014,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P015,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P015,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P015,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P015,added,equipment,20,36,Right upper-arm strut,Right collar arc
+P015,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P015,added,equipment,28,39,Left upper-arm strut,Left collar arc
+P015,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P015,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P015,cleared,equipment,14,19,Chest harness,Right shoulder rocker
+P015,cleared,equipment,14,27,Chest harness,Left shoulder rocker
+P015,cleared,equipment,14,50,Chest harness,Right bicep shell
+P015,cleared,equipment,14,54,Chest harness,Left bicep shell
+P015,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P015,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P015,cleared,equipment,35,49,Right chest shell,Right shoulder dome
+P015,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P015,cleared,equipment,38,53,Left chest shell,Left shoulder dome
+P015,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P016,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P016,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P016,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P016,added,equipment,20,36,Right upper-arm strut,Right collar arc
+P016,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P016,added,equipment,28,39,Left upper-arm strut,Left collar arc
+P016,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P016,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P016,cleared,equipment,14,19,Chest harness,Right shoulder rocker
+P016,cleared,equipment,14,27,Chest harness,Left shoulder rocker
+P016,cleared,equipment,14,50,Chest harness,Right bicep shell
+P016,cleared,equipment,14,54,Chest harness,Left bicep shell
+P016,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P016,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P016,cleared,equipment,35,49,Right chest shell,Right shoulder dome
+P016,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P016,cleared,equipment,38,53,Left chest shell,Left shoulder dome
+P016,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P017,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P017,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P017,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P017,added,equipment,20,36,Right upper-arm strut,Right collar arc
+P017,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P017,added,equipment,28,39,Left upper-arm strut,Left collar arc
+P017,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P017,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P017,cleared,equipment,14,19,Chest harness,Right shoulder rocker
+P017,cleared,equipment,14,27,Chest harness,Left shoulder rocker
+P017,cleared,equipment,14,50,Chest harness,Right bicep shell
+P017,cleared,equipment,14,54,Chest harness,Left bicep shell
+P017,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P017,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P017,cleared,equipment,35,49,Right chest shell,Right shoulder dome
+P017,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P017,cleared,equipment,38,53,Left chest shell,Left shoulder dome
+P017,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P018,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P018,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P018,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P018,added,equipment,20,36,Right upper-arm strut,Right collar arc
+P018,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P018,added,equipment,28,39,Left upper-arm strut,Left collar arc
+P018,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P018,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P018,cleared,equipment,14,19,Chest harness,Right shoulder rocker
+P018,cleared,equipment,14,27,Chest harness,Left shoulder rocker
+P018,cleared,equipment,14,50,Chest harness,Right bicep shell
+P018,cleared,equipment,14,54,Chest harness,Left bicep shell
+P018,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P018,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P018,cleared,equipment,35,49,Right chest shell,Right shoulder dome
+P018,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P018,cleared,equipment,38,53,Left chest shell,Left shoulder dome
+P018,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P031,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P031,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P031,added,equipment,50,52,Right bicep shell,Right forearm shell
+P031,added,equipment,54,56,Left bicep shell,Left forearm shell
+P032,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P032,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P032,added,equipment,50,52,Right bicep shell,Right forearm shell
+P032,added,equipment,54,56,Left bicep shell,Left forearm shell
+P033,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P033,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P033,added,equipment,20,52,Right upper-arm strut,Right forearm shell
+P033,added,equipment,28,56,Left upper-arm strut,Left forearm shell
+P033,added,equipment,50,52,Right bicep shell,Right forearm shell
+P033,added,equipment,54,56,Left bicep shell,Left forearm shell
+P034,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P034,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P034,added,equipment,20,52,Right upper-arm strut,Right forearm shell
+P034,added,equipment,28,56,Left upper-arm strut,Left forearm shell
+P034,added,equipment,50,52,Right bicep shell,Right forearm shell
+P034,added,equipment,54,56,Left bicep shell,Left forearm shell
+P035,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P035,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P035,added,equipment,20,52,Right upper-arm strut,Right forearm shell
+P035,added,equipment,21,50,Right elbow and forearm,Right bicep shell
+P035,added,equipment,28,56,Left upper-arm strut,Left forearm shell
+P035,added,equipment,29,54,Left elbow and forearm,Left bicep shell
+P035,added,equipment,50,52,Right bicep shell,Right forearm shell
+P035,added,equipment,54,56,Left bicep shell,Left forearm shell
+P036,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P036,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P036,added,equipment,20,52,Right upper-arm strut,Right forearm shell
+P036,added,equipment,21,50,Right elbow and forearm,Right bicep shell
+P036,added,equipment,28,56,Left upper-arm strut,Left forearm shell
+P036,added,equipment,29,54,Left elbow and forearm,Left bicep shell
+P036,added,equipment,50,52,Right bicep shell,Right forearm shell
+P036,added,equipment,54,56,Left bicep shell,Left forearm shell
+P037,added,wearer,5,50,Right arm • sleeve,Right bicep shell
+P037,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P037,added,wearer,9,54,Left arm • sleeve,Left bicep shell
+P037,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P037,added,equipment,20,52,Right upper-arm strut,Right forearm shell
+P037,added,equipment,21,50,Right elbow and forearm,Right bicep shell
+P037,added,equipment,28,56,Left upper-arm strut,Left forearm shell
+P037,added,equipment,29,54,Left elbow and forearm,Left bicep shell
+P037,added,equipment,50,52,Right bicep shell,Right forearm shell
+P037,added,equipment,54,56,Left bicep shell,Left forearm shell
+P038,added,wearer,5,50,Right arm • sleeve,Right bicep shell
+P038,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P038,added,wearer,9,54,Left arm • sleeve,Left bicep shell
+P038,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P038,added,equipment,20,52,Right upper-arm strut,Right forearm shell
+P038,added,equipment,21,50,Right elbow and forearm,Right bicep shell
+P038,added,equipment,28,56,Left upper-arm strut,Left forearm shell
+P038,added,equipment,29,54,Left elbow and forearm,Left bicep shell
+P038,added,equipment,50,52,Right bicep shell,Right forearm shell
+P038,added,equipment,54,56,Left bicep shell,Left forearm shell
+P039,added,wearer,5,50,Right arm • sleeve,Right bicep shell
+P039,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P039,added,wearer,9,54,Left arm • sleeve,Left bicep shell
+P039,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P039,added,equipment,20,52,Right upper-arm strut,Right forearm shell
+P039,added,equipment,21,50,Right elbow and forearm,Right bicep shell
+P039,added,equipment,28,56,Left upper-arm strut,Left forearm shell
+P039,added,equipment,29,54,Left elbow and forearm,Left bicep shell
+P039,added,equipment,50,52,Right bicep shell,Right forearm shell
+P039,added,equipment,54,56,Left bicep shell,Left forearm shell
+P040,added,wearer,5,50,Right arm • sleeve,Right bicep shell
+P040,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P040,added,wearer,9,54,Left arm • sleeve,Left bicep shell
+P040,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P040,added,equipment,20,52,Right upper-arm strut,Right forearm shell
+P040,added,equipment,21,50,Right elbow and forearm,Right bicep shell
+P040,added,equipment,28,56,Left upper-arm strut,Left forearm shell
+P040,added,equipment,29,54,Left elbow and forearm,Left bicep shell
+P040,added,equipment,50,52,Right bicep shell,Right forearm shell
+P040,added,equipment,54,56,Left bicep shell,Left forearm shell
+P041,cleared,equipment,14,50,Chest harness,Right bicep shell
+P041,cleared,equipment,14,54,Chest harness,Left bicep shell
+P041,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P041,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P042,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P042,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P042,cleared,equipment,14,50,Chest harness,Right bicep shell
+P042,cleared,equipment,14,54,Chest harness,Left bicep shell
+P042,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P042,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P043,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P043,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P043,cleared,equipment,14,50,Chest harness,Right bicep shell
+P043,cleared,equipment,14,54,Chest harness,Left bicep shell
+P043,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P043,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P044,cleared,wearer,1,20,Pilot • flight garment,Right upper-arm strut
+P044,cleared,wearer,1,28,Pilot • flight garment,Left upper-arm strut
+P044,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P044,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P044,cleared,equipment,14,50,Chest harness,Right bicep shell
+P044,cleared,equipment,14,54,Chest harness,Left bicep shell
+P044,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P044,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P045,cleared,wearer,1,20,Pilot • flight garment,Right upper-arm strut
+P045,cleared,wearer,1,28,Pilot • flight garment,Left upper-arm strut
+P045,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P045,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P045,cleared,equipment,14,50,Chest harness,Right bicep shell
+P045,cleared,equipment,14,54,Chest harness,Left bicep shell
+P045,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P045,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P046,cleared,wearer,1,20,Pilot • flight garment,Right upper-arm strut
+P046,cleared,wearer,1,28,Pilot • flight garment,Left upper-arm strut
+P046,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P046,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P046,cleared,equipment,14,50,Chest harness,Right bicep shell
+P046,cleared,equipment,14,54,Chest harness,Left bicep shell
+P046,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P046,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P047,cleared,wearer,1,20,Pilot • flight garment,Right upper-arm strut
+P047,cleared,wearer,1,28,Pilot • flight garment,Left upper-arm strut
+P047,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P047,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P047,cleared,equipment,14,50,Chest harness,Right bicep shell
+P047,cleared,equipment,14,54,Chest harness,Left bicep shell
+P047,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P047,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P048,cleared,wearer,1,20,Pilot • flight garment,Right upper-arm strut
+P048,cleared,wearer,1,28,Pilot • flight garment,Left upper-arm strut
+P048,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P048,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P048,cleared,equipment,14,50,Chest harness,Right bicep shell
+P048,cleared,equipment,14,54,Chest harness,Left bicep shell
+P048,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P048,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P048,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P048,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P049,cleared,wearer,1,20,Pilot • flight garment,Right upper-arm strut
+P049,cleared,wearer,1,28,Pilot • flight garment,Left upper-arm strut
+P049,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P049,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P049,cleared,equipment,14,50,Chest harness,Right bicep shell
+P049,cleared,equipment,14,54,Chest harness,Left bicep shell
+P049,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P049,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P049,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P049,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P050,cleared,wearer,1,20,Pilot • flight garment,Right upper-arm strut
+P050,cleared,wearer,1,28,Pilot • flight garment,Left upper-arm strut
+P050,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P050,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P050,cleared,equipment,14,50,Chest harness,Right bicep shell
+P050,cleared,equipment,14,54,Chest harness,Left bicep shell
+P050,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P050,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P050,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P050,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P051,cleared,wearer,1,20,Pilot • flight garment,Right upper-arm strut
+P051,cleared,wearer,1,28,Pilot • flight garment,Left upper-arm strut
+P051,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P051,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P051,cleared,equipment,14,50,Chest harness,Right bicep shell
+P051,cleared,equipment,14,54,Chest harness,Left bicep shell
+P051,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P051,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P051,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P051,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P052,cleared,wearer,1,20,Pilot • flight garment,Right upper-arm strut
+P052,cleared,wearer,1,28,Pilot • flight garment,Left upper-arm strut
+P052,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P052,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P052,cleared,equipment,14,50,Chest harness,Right bicep shell
+P052,cleared,equipment,14,54,Chest harness,Left bicep shell
+P052,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P052,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P052,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P052,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P053,cleared,wearer,1,20,Pilot • flight garment,Right upper-arm strut
+P053,cleared,wearer,1,28,Pilot • flight garment,Left upper-arm strut
+P053,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P053,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P053,cleared,equipment,14,50,Chest harness,Right bicep shell
+P053,cleared,equipment,14,54,Chest harness,Left bicep shell
+P053,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P053,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P053,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P053,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P054,cleared,wearer,1,20,Pilot • flight garment,Right upper-arm strut
+P054,cleared,wearer,1,28,Pilot • flight garment,Left upper-arm strut
+P054,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P054,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P054,cleared,equipment,14,50,Chest harness,Right bicep shell
+P054,cleared,equipment,14,54,Chest harness,Left bicep shell
+P054,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P054,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P054,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P054,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P055,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P055,added,equipment,38,54,Left chest shell,Left bicep shell
+P056,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P056,added,equipment,35,50,Right chest shell,Right bicep shell
+P057,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P057,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P057,added,equipment,38,54,Left chest shell,Left bicep shell
+P057,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P058,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P058,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P058,added,equipment,35,50,Right chest shell,Right bicep shell
+P058,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P059,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P059,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P059,added,equipment,38,54,Left chest shell,Left bicep shell
+P059,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P059,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P060,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P060,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P060,added,equipment,35,50,Right chest shell,Right bicep shell
+P060,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P060,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P061,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P061,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P061,added,equipment,38,54,Left chest shell,Left bicep shell
+P061,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P061,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P062,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P062,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P062,added,equipment,35,50,Right chest shell,Right bicep shell
+P062,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P062,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P063,added,wearer,5,14,Right arm • sleeve,Chest harness
+P063,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P063,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P063,added,equipment,38,54,Left chest shell,Left bicep shell
+P063,cleared,equipment,14,19,Chest harness,Right shoulder rocker
+P063,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P063,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P064,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P064,added,wearer,9,14,Left arm • sleeve,Chest harness
+P064,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P064,added,equipment,35,50,Right chest shell,Right bicep shell
+P064,cleared,equipment,14,27,Chest harness,Left shoulder rocker
+P064,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P064,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P065,added,wearer,5,14,Right arm • sleeve,Chest harness
+P065,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P065,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P065,added,equipment,38,54,Left chest shell,Left bicep shell
+P065,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P065,cleared,equipment,14,19,Chest harness,Right shoulder rocker
+P065,cleared,equipment,14,54,Chest harness,Left bicep shell
+P065,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P065,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P065,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P066,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P066,added,wearer,9,14,Left arm • sleeve,Chest harness
+P066,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P066,added,equipment,35,50,Right chest shell,Right bicep shell
+P066,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P066,cleared,equipment,14,27,Chest harness,Left shoulder rocker
+P066,cleared,equipment,14,50,Chest harness,Right bicep shell
+P066,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P066,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P066,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P067,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P067,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P067,added,equipment,35,50,Right chest shell,Right bicep shell
+P067,added,equipment,38,54,Left chest shell,Left bicep shell
+P068,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P068,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P068,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P068,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P068,added,equipment,35,50,Right chest shell,Right bicep shell
+P068,added,equipment,38,54,Left chest shell,Left bicep shell
+P068,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P068,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P069,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P069,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P069,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P069,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P069,added,equipment,35,50,Right chest shell,Right bicep shell
+P069,added,equipment,38,54,Left chest shell,Left bicep shell
+P069,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P069,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P070,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P070,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P070,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P070,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P070,added,equipment,35,50,Right chest shell,Right bicep shell
+P070,added,equipment,38,54,Left chest shell,Left bicep shell
+P070,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P070,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P071,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P071,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P071,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P071,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P071,added,equipment,35,50,Right chest shell,Right bicep shell
+P071,added,equipment,38,54,Left chest shell,Left bicep shell
+P071,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P071,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P072,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P072,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P072,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P072,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P072,added,equipment,35,50,Right chest shell,Right bicep shell
+P072,added,equipment,38,54,Left chest shell,Left bicep shell
+P072,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P072,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P072,cleared,equipment,14,50,Chest harness,Right bicep shell
+P072,cleared,equipment,14,54,Chest harness,Left bicep shell
+P072,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P072,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P073,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P073,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P073,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P073,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P073,added,equipment,35,50,Right chest shell,Right bicep shell
+P073,added,equipment,38,54,Left chest shell,Left bicep shell
+P073,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P073,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P073,cleared,equipment,14,19,Chest harness,Right shoulder rocker
+P073,cleared,equipment,14,27,Chest harness,Left shoulder rocker
+P073,cleared,equipment,14,50,Chest harness,Right bicep shell
+P073,cleared,equipment,14,54,Chest harness,Left bicep shell
+P073,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P073,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P074,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P074,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P074,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P074,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P074,added,equipment,35,50,Right chest shell,Right bicep shell
+P074,added,equipment,38,54,Left chest shell,Left bicep shell
+P074,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P074,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P074,cleared,equipment,14,19,Chest harness,Right shoulder rocker
+P074,cleared,equipment,14,27,Chest harness,Left shoulder rocker
+P074,cleared,equipment,14,50,Chest harness,Right bicep shell
+P074,cleared,equipment,14,54,Chest harness,Left bicep shell
+P074,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P074,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P074,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P074,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P075,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P075,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P075,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P075,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P075,added,equipment,35,50,Right chest shell,Right bicep shell
+P075,added,equipment,38,54,Left chest shell,Left bicep shell
+P075,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P075,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P075,cleared,equipment,14,19,Chest harness,Right shoulder rocker
+P075,cleared,equipment,14,27,Chest harness,Left shoulder rocker
+P075,cleared,equipment,14,50,Chest harness,Right bicep shell
+P075,cleared,equipment,14,54,Chest harness,Left bicep shell
+P075,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P075,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P075,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P075,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P076,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P076,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P076,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P076,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P076,added,equipment,35,50,Right chest shell,Right bicep shell
+P076,added,equipment,38,54,Left chest shell,Left bicep shell
+P076,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P076,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P076,cleared,equipment,14,50,Chest harness,Right bicep shell
+P076,cleared,equipment,14,54,Chest harness,Left bicep shell
+P076,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P076,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P076,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P076,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P077,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P077,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P077,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P077,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P077,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P077,added,equipment,20,36,Right upper-arm strut,Right collar arc
+P077,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P077,added,equipment,28,39,Left upper-arm strut,Left collar arc
+P077,added,equipment,35,50,Right chest shell,Right bicep shell
+P077,added,equipment,38,54,Left chest shell,Left bicep shell
+P077,added,equipment,50,52,Right bicep shell,Right forearm shell
+P077,added,equipment,54,56,Left bicep shell,Left forearm shell
+P077,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P077,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P077,cleared,equipment,14,50,Chest harness,Right bicep shell
+P077,cleared,equipment,14,54,Chest harness,Left bicep shell
+P077,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P077,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P077,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P077,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P078,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P078,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P078,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P078,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P078,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P078,added,equipment,20,36,Right upper-arm strut,Right collar arc
+P078,added,equipment,20,52,Right upper-arm strut,Right forearm shell
+P078,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P078,added,equipment,28,39,Left upper-arm strut,Left collar arc
+P078,added,equipment,28,56,Left upper-arm strut,Left forearm shell
+P078,added,equipment,35,50,Right chest shell,Right bicep shell
+P078,added,equipment,38,54,Left chest shell,Left bicep shell
+P078,added,equipment,50,52,Right bicep shell,Right forearm shell
+P078,added,equipment,54,56,Left bicep shell,Left forearm shell
+P078,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P078,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P078,cleared,equipment,14,19,Chest harness,Right shoulder rocker
+P078,cleared,equipment,14,27,Chest harness,Left shoulder rocker
+P078,cleared,equipment,14,50,Chest harness,Right bicep shell
+P078,cleared,equipment,14,54,Chest harness,Left bicep shell
+P078,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P078,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P078,cleared,equipment,35,49,Right chest shell,Right shoulder dome
+P078,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P078,cleared,equipment,38,53,Left chest shell,Left shoulder dome
+P078,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P079,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P079,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P079,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P079,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P079,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P079,added,equipment,20,36,Right upper-arm strut,Right collar arc
+P079,added,equipment,20,52,Right upper-arm strut,Right forearm shell
+P079,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P079,added,equipment,28,39,Left upper-arm strut,Left collar arc
+P079,added,equipment,28,56,Left upper-arm strut,Left forearm shell
+P079,added,equipment,50,52,Right bicep shell,Right forearm shell
+P079,added,equipment,54,56,Left bicep shell,Left forearm shell
+P079,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P079,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P079,cleared,equipment,14,19,Chest harness,Right shoulder rocker
+P079,cleared,equipment,14,27,Chest harness,Left shoulder rocker
+P079,cleared,equipment,14,50,Chest harness,Right bicep shell
+P079,cleared,equipment,14,54,Chest harness,Left bicep shell
+P079,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P079,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P079,cleared,equipment,35,49,Right chest shell,Right shoulder dome
+P079,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P079,cleared,equipment,38,53,Left chest shell,Left shoulder dome
+P079,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P080,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P080,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P080,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P080,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P080,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P080,added,equipment,20,36,Right upper-arm strut,Right collar arc
+P080,added,equipment,20,52,Right upper-arm strut,Right forearm shell
+P080,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P080,added,equipment,28,39,Left upper-arm strut,Left collar arc
+P080,added,equipment,28,56,Left upper-arm strut,Left forearm shell
+P080,added,equipment,50,52,Right bicep shell,Right forearm shell
+P080,added,equipment,54,56,Left bicep shell,Left forearm shell
+P080,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P080,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P080,cleared,equipment,14,19,Chest harness,Right shoulder rocker
+P080,cleared,equipment,14,27,Chest harness,Left shoulder rocker
+P080,cleared,equipment,14,50,Chest harness,Right bicep shell
+P080,cleared,equipment,14,54,Chest harness,Left bicep shell
+P080,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P080,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P080,cleared,equipment,35,49,Right chest shell,Right shoulder dome
+P080,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P080,cleared,equipment,38,53,Left chest shell,Left shoulder dome
+P080,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P081,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P081,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P081,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P081,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P081,added,equipment,20,35,Right upper-arm strut,Right chest shell
+P081,added,equipment,20,36,Right upper-arm strut,Right collar arc
+P081,added,equipment,20,52,Right upper-arm strut,Right forearm shell
+P081,added,equipment,21,50,Right elbow and forearm,Right bicep shell
+P081,added,equipment,28,38,Left upper-arm strut,Left chest shell
+P081,added,equipment,28,39,Left upper-arm strut,Left collar arc
+P081,added,equipment,28,56,Left upper-arm strut,Left forearm shell
+P081,added,equipment,29,54,Left elbow and forearm,Left bicep shell
+P081,added,equipment,50,52,Right bicep shell,Right forearm shell
+P081,added,equipment,54,56,Left bicep shell,Left forearm shell
+P081,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P081,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P081,cleared,equipment,14,19,Chest harness,Right shoulder rocker
+P081,cleared,equipment,14,27,Chest harness,Left shoulder rocker
+P081,cleared,equipment,14,50,Chest harness,Right bicep shell
+P081,cleared,equipment,14,54,Chest harness,Left bicep shell
+P081,cleared,equipment,16,19,Pack cradle,Right shoulder rocker
+P081,cleared,equipment,16,27,Pack cradle,Left shoulder rocker
+P081,cleared,equipment,35,49,Right chest shell,Right shoulder dome
+P081,cleared,equipment,37,50,Right side ribs,Right bicep shell
+P081,cleared,equipment,38,53,Left chest shell,Left shoulder dome
+P081,cleared,equipment,40,54,Left side ribs,Left bicep shell
+P082,added,wearer,1,31,Pilot • flight garment,Left hip ring
+P082,cleared,wearer,3,26,Right leg • flight suit,Right ankle stirrup
+P083,added,wearer,1,23,Pilot • flight garment,Right hip ring
+P083,cleared,wearer,7,34,Left leg • flight suit,Left ankle stirrup
+P084,added,wearer,1,31,Pilot • flight garment,Left hip ring
+P084,cleared,wearer,3,26,Right leg • flight suit,Right ankle stirrup
+P085,added,wearer,1,23,Pilot • flight garment,Right hip ring
+P085,cleared,wearer,7,34,Left leg • flight suit,Left ankle stirrup
+P086,added,wearer,1,31,Pilot • flight garment,Left hip ring
+P086,added,wearer,1,45,Pilot • flight garment,Abdominal segment 4
+P086,added,wearer,2,69,Pilot • neck and collar,Carbon hood
+P087,added,wearer,1,23,Pilot • flight garment,Right hip ring
+P087,added,wearer,2,69,Pilot • neck and collar,Carbon hood
+P088,added,wearer,1,31,Pilot • flight garment,Left hip ring
+P088,added,wearer,1,38,Pilot • flight garment,Left chest shell
+P088,added,wearer,1,45,Pilot • flight garment,Abdominal segment 4
+P088,added,wearer,2,69,Pilot • neck and collar,Carbon hood
+P088,added,wearer,3,57,Right leg • flight suit,Right thigh shell
+P088,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P088,added,wearer,7,63,Left leg • flight suit,Left thigh shell
+P088,added,wearer,8,66,Left foot • soft boot,Left shin shell
+P088,added,wearer,9,53,Left arm • sleeve,Left shoulder dome
+P088,added,wearer,9,54,Left arm • sleeve,Left bicep shell
+P088,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P088,cleared,wearer,1,47,Pilot • flight garment,Right hip guard
+P088,cleared,wearer,3,47,Right leg • flight suit,Right hip guard
+P088,cleared,wearer,4,25,Right foot • soft boot,Right knee and shin
+P089,added,wearer,1,23,Pilot • flight garment,Right hip ring
+P089,added,wearer,1,35,Pilot • flight garment,Right chest shell
+P089,added,wearer,1,45,Pilot • flight garment,Abdominal segment 4
+P089,added,wearer,2,69,Pilot • neck and collar,Carbon hood
+P089,added,wearer,3,57,Right leg • flight suit,Right thigh shell
+P089,added,wearer,4,60,Right foot • soft boot,Right shin shell
+P089,added,wearer,5,49,Right arm • sleeve,Right shoulder dome
+P089,added,wearer,5,50,Right arm • sleeve,Right bicep shell
+P089,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P089,added,wearer,7,63,Left leg • flight suit,Left thigh shell
+P089,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P089,cleared,wearer,1,48,Pilot • flight garment,Left hip guard
+P089,cleared,wearer,7,48,Left leg • flight suit,Left hip guard
+P089,cleared,wearer,8,33,Left foot • soft boot,Left knee and shin
+P090,added,wearer,1,31,Pilot • flight garment,Left hip ring
+P090,added,wearer,1,38,Pilot • flight garment,Left chest shell
+P090,added,wearer,1,45,Pilot • flight garment,Abdominal segment 4
+P090,added,wearer,2,69,Pilot • neck and collar,Carbon hood
+P090,added,wearer,3,57,Right leg • flight suit,Right thigh shell
+P090,added,wearer,4,60,Right foot • soft boot,Right shin shell
+P090,added,wearer,5,14,Right arm • sleeve,Chest harness
+P090,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P090,added,wearer,5,49,Right arm • sleeve,Right shoulder dome
+P090,added,wearer,5,50,Right arm • sleeve,Right bicep shell
+P090,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P090,added,wearer,6,52,Right hand • glove,Right forearm shell
+P090,added,wearer,7,63,Left leg • flight suit,Left thigh shell
+P090,added,wearer,8,66,Left foot • soft boot,Left shin shell
+P090,added,wearer,8,67,Left foot • soft boot,Left ankle cuff
+P090,added,wearer,9,53,Left arm • sleeve,Left shoulder dome
+P090,added,wearer,9,54,Left arm • sleeve,Left bicep shell
+P090,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P090,added,wearer,10,29,Left hand • glove,Left elbow and forearm
+P090,added,wearer,11,72,Pilot • face,Jaw and neck guard
+P090,cleared,wearer,1,47,Pilot • flight garment,Right hip guard
+P090,cleared,wearer,1,50,Pilot • flight garment,Right bicep shell
+P090,cleared,wearer,2,36,Pilot • neck and collar,Right collar arc
+P090,cleared,wearer,3,23,Right leg • flight suit,Right hip ring
+P090,cleared,wearer,3,47,Right leg • flight suit,Right hip guard
+P090,cleared,wearer,4,25,Right foot • soft boot,Right knee and shin
+P090,cleared,wearer,5,51,Right arm • sleeve,Right elbow bezel
+P091,added,wearer,1,23,Pilot • flight garment,Right hip ring
+P091,added,wearer,1,35,Pilot • flight garment,Right chest shell
+P091,added,wearer,1,45,Pilot • flight garment,Abdominal segment 4
+P091,added,wearer,2,69,Pilot • neck and collar,Carbon hood
+P091,added,wearer,3,57,Right leg • flight suit,Right thigh shell
+P091,added,wearer,4,60,Right foot • soft boot,Right shin shell
+P091,added,wearer,4,61,Right foot • soft boot,Right ankle cuff
+P091,added,wearer,5,49,Right arm • sleeve,Right shoulder dome
+P091,added,wearer,5,50,Right arm • sleeve,Right bicep shell
+P091,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P091,added,wearer,6,21,Right hand • glove,Right elbow and forearm
+P091,added,wearer,7,63,Left leg • flight suit,Left thigh shell
+P091,added,wearer,8,66,Left foot • soft boot,Left shin shell
+P091,added,wearer,9,14,Left arm • sleeve,Chest harness
+P091,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P091,added,wearer,9,53,Left arm • sleeve,Left shoulder dome
+P091,added,wearer,9,54,Left arm • sleeve,Left bicep shell
+P091,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P091,added,wearer,10,56,Left hand • glove,Left forearm shell
+P091,added,wearer,11,72,Pilot • face,Jaw and neck guard
+P091,cleared,wearer,1,48,Pilot • flight garment,Left hip guard
+P091,cleared,wearer,1,54,Pilot • flight garment,Left bicep shell
+P091,cleared,wearer,2,39,Pilot • neck and collar,Left collar arc
+P091,cleared,wearer,7,31,Left leg • flight suit,Left hip ring
+P091,cleared,wearer,7,48,Left leg • flight suit,Left hip guard
+P091,cleared,wearer,8,33,Left foot • soft boot,Left knee and shin
+P091,cleared,wearer,9,55,Left arm • sleeve,Left elbow bezel
+P095,added,wearer,1,35,Pilot • flight garment,Right chest shell
+P095,added,wearer,1,38,Pilot • flight garment,Left chest shell
+P095,added,wearer,1,45,Pilot • flight garment,Abdominal segment 4
+P096,added,wearer,1,23,Pilot • flight garment,Right hip ring
+P096,added,wearer,1,31,Pilot • flight garment,Left hip ring
+P096,added,wearer,3,57,Right leg • flight suit,Right thigh shell
+P096,added,wearer,7,63,Left leg • flight suit,Left thigh shell
+P096,cleared,wearer,1,44,Pilot • flight garment,Abdominal segment 3
+P096,cleared,wearer,1,47,Pilot • flight garment,Right hip guard
+P096,cleared,wearer,1,48,Pilot • flight garment,Left hip guard
+P097,added,wearer,1,35,Pilot • flight garment,Right chest shell
+P097,added,wearer,1,38,Pilot • flight garment,Left chest shell
+P097,added,wearer,1,45,Pilot • flight garment,Abdominal segment 4
+P097,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P097,added,wearer,5,49,Right arm • sleeve,Right shoulder dome
+P097,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P097,added,wearer,9,53,Left arm • sleeve,Left shoulder dome
+P098,added,wearer,1,23,Pilot • flight garment,Right hip ring
+P098,added,wearer,1,31,Pilot • flight garment,Left hip ring
+P098,added,wearer,3,57,Right leg • flight suit,Right thigh shell
+P098,added,wearer,5,14,Right arm • sleeve,Chest harness
+P098,added,wearer,5,50,Right arm • sleeve,Right bicep shell
+P098,added,wearer,7,63,Left leg • flight suit,Left thigh shell
+P098,added,wearer,9,14,Left arm • sleeve,Chest harness
+P098,added,wearer,9,54,Left arm • sleeve,Left bicep shell
+P098,cleared,wearer,1,44,Pilot • flight garment,Abdominal segment 3
+P098,cleared,wearer,1,47,Pilot • flight garment,Right hip guard
+P098,cleared,wearer,1,48,Pilot • flight garment,Left hip guard
+P098,cleared,wearer,3,47,Right leg • flight suit,Right hip guard
+P098,cleared,wearer,7,48,Left leg • flight suit,Left hip guard
+P099,added,wearer,1,35,Pilot • flight garment,Right chest shell
+P099,added,wearer,1,38,Pilot • flight garment,Left chest shell
+P099,added,wearer,1,45,Pilot • flight garment,Abdominal segment 4
+P099,added,wearer,4,60,Right foot • soft boot,Right shin shell
+P099,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P099,added,wearer,5,49,Right arm • sleeve,Right shoulder dome
+P099,added,wearer,5,50,Right arm • sleeve,Right bicep shell
+P099,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P099,added,wearer,8,66,Left foot • soft boot,Left shin shell
+P099,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P099,added,wearer,9,53,Left arm • sleeve,Left shoulder dome
+P099,added,wearer,9,54,Left arm • sleeve,Left bicep shell
+P099,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P100,added,wearer,1,23,Pilot • flight garment,Right hip ring
+P100,added,wearer,1,31,Pilot • flight garment,Left hip ring
+P100,added,wearer,2,69,Pilot • neck and collar,Carbon hood
+P100,added,wearer,3,57,Right leg • flight suit,Right thigh shell
+P100,added,wearer,5,14,Right arm • sleeve,Chest harness
+P100,added,wearer,5,50,Right arm • sleeve,Right bicep shell
+P100,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P100,added,wearer,7,63,Left leg • flight suit,Left thigh shell
+P100,added,wearer,9,14,Left arm • sleeve,Chest harness
+P100,added,wearer,9,54,Left arm • sleeve,Left bicep shell
+P100,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P100,cleared,wearer,1,42,Pilot • flight garment,Abdominal segment 1
+P100,cleared,wearer,1,43,Pilot • flight garment,Abdominal segment 2
+P100,cleared,wearer,1,44,Pilot • flight garment,Abdominal segment 3
+P100,cleared,wearer,1,47,Pilot • flight garment,Right hip guard
+P100,cleared,wearer,1,48,Pilot • flight garment,Left hip guard
+P100,cleared,wearer,2,36,Pilot • neck and collar,Right collar arc
+P100,cleared,wearer,2,39,Pilot • neck and collar,Left collar arc
+P100,cleared,wearer,3,47,Right leg • flight suit,Right hip guard
+P100,cleared,wearer,7,48,Left leg • flight suit,Left hip guard
+P101,added,wearer,1,35,Pilot • flight garment,Right chest shell
+P101,added,wearer,1,38,Pilot • flight garment,Left chest shell
+P101,added,wearer,1,41,Pilot • flight garment,Chest bridge
+P101,added,wearer,1,45,Pilot • flight garment,Abdominal segment 4
+P101,added,wearer,2,69,Pilot • neck and collar,Carbon hood
+P101,added,wearer,3,57,Right leg • flight suit,Right thigh shell
+P101,added,wearer,3,59,Right leg • flight suit,Right knee shell
+P101,added,wearer,4,60,Right foot • soft boot,Right shin shell
+P101,added,wearer,5,35,Right arm • sleeve,Right chest shell
+P101,added,wearer,5,49,Right arm • sleeve,Right shoulder dome
+P101,added,wearer,5,50,Right arm • sleeve,Right bicep shell
+P101,added,wearer,5,52,Right arm • sleeve,Right forearm shell
+P101,added,wearer,7,63,Left leg • flight suit,Left thigh shell
+P101,added,wearer,7,65,Left leg • flight suit,Left knee shell
+P101,added,wearer,8,66,Left foot • soft boot,Left shin shell
+P101,added,wearer,9,38,Left arm • sleeve,Left chest shell
+P101,added,wearer,9,53,Left arm • sleeve,Left shoulder dome
+P101,added,wearer,9,54,Left arm • sleeve,Left bicep shell
+P101,added,wearer,9,56,Left arm • sleeve,Left forearm shell
+P101,cleared,wearer,1,13,Pilot • flight garment,Dorsal spine
+P104,added,wearer,1,23,Pilot • flight garment,Right hip ring
+P104,added,wearer,1,31,Pilot • flight garment,Left hip ring
+P104,added,wearer,2,69,Pilot • neck and collar,Carbon hood
+P106,added,wearer,1,23,Pilot • flight garment,Right hip ring
+P106,added,wearer,1,31,Pilot • flight garment,Left hip ring
+P106,added,wearer,2,69,Pilot • neck and collar,Carbon hood
+P108,added,wearer,1,23,Pilot • flight garment,Right hip ring
+P108,added,wearer,1,31,Pilot • flight garment,Left hip ring
+P108,added,wearer,12,70,Pilot • hair,Crown plates
+P110,added,wearer,1,23,Pilot • flight garment,Right hip ring
+P110,added,wearer,1,31,Pilot • flight garment,Left hip ring
+P110,added,wearer,2,69,Pilot • neck and collar,Carbon hood
+P110,added,wearer,11,70,Pilot • face,Crown plates
+P110,added,wearer,12,70,Pilot • hair,Crown plates
+P110,cleared,wearer,1,44,Pilot • flight garment,Abdominal segment 3
+P111,added,wearer,1,45,Pilot • flight garment,Abdominal segment 4
+P111,cleared,wearer,3,47,Right leg • flight suit,Right hip guard
+P111,cleared,wearer,7,48,Left leg • flight suit,Left hip guard

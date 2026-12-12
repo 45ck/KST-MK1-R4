@@ -1,0 +1,1112 @@
+[
+  {
+    "id": 0,
+    "key": "suit",
+    "name": "Pilot • flight garment",
+    "region": "body",
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "purpose": "Fitted textile layer on a 1.95 m adult reference.",
+    "fit": "Human reference only. Keep this layer in place.",
+    "local": 0,
+    "layer": "wearer"
+  },
+  {
+    "id": 1,
+    "key": "collar",
+    "name": "Pilot • neck and collar",
+    "region": "body",
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "purpose": "The cloth collar and visible neck establish the head position.",
+    "fit": "Human reference only. Keep this layer in place.",
+    "local": 1,
+    "layer": "wearer"
+  },
+  {
+    "id": 2,
+    "key": "legR",
+    "name": "Right leg • flight suit",
+    "region": "body",
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "purpose": "This leg keeps the reference hip, knee and ankle aligned.",
+    "fit": "Human reference only. Keep this layer in place.",
+    "local": 2,
+    "layer": "wearer"
+  },
+  {
+    "id": 3,
+    "key": "footR",
+    "name": "Right foot • soft boot",
+    "region": "body",
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "purpose": "Low heel and toe indicate the floor contact plane.",
+    "fit": "Human reference only. Keep this layer in place.",
+    "local": 3,
+    "layer": "wearer"
+  },
+  {
+    "id": 4,
+    "key": "armR",
+    "name": "Right arm • sleeve",
+    "region": "body",
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "purpose": "Soft seam lines show the arm pose beneath the outer shells.",
+    "fit": "Human reference only. Keep this layer in place.",
+    "local": 4,
+    "layer": "wearer"
+  },
+  {
+    "id": 5,
+    "key": "handR",
+    "name": "Right hand • glove",
+    "region": "body",
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "purpose": "Four fingers and a thumb show the relaxed grip.",
+    "fit": "Human reference only. Keep this layer in place.",
+    "local": 5,
+    "layer": "wearer"
+  },
+  {
+    "id": 6,
+    "key": "legL",
+    "name": "Left leg • flight suit",
+    "region": "body",
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "purpose": "This leg keeps the reference hip, knee and ankle aligned.",
+    "fit": "Human reference only. Keep this layer in place.",
+    "local": 6,
+    "layer": "wearer"
+  },
+  {
+    "id": 7,
+    "key": "footL",
+    "name": "Left foot • soft boot",
+    "region": "body",
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "purpose": "Low heel and toe indicate the floor contact plane.",
+    "fit": "Human reference only. Keep this layer in place.",
+    "local": 7,
+    "layer": "wearer"
+  },
+  {
+    "id": 8,
+    "key": "armL",
+    "name": "Left arm • sleeve",
+    "region": "body",
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "purpose": "Soft seam lines show the arm pose beneath the outer shells.",
+    "fit": "Human reference only. Keep this layer in place.",
+    "local": 8,
+    "layer": "wearer"
+  },
+  {
+    "id": 9,
+    "key": "handL",
+    "name": "Left hand • glove",
+    "region": "body",
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "purpose": "Four fingers and a thumb show the relaxed grip.",
+    "fit": "Human reference only. Keep this layer in place.",
+    "local": 9,
+    "layer": "wearer"
+  },
+  {
+    "id": 10,
+    "key": "pilot",
+    "name": "Pilot • face",
+    "region": "body",
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "purpose": "Original fictional adult. The face remains visible as the helmet lifts.",
+    "fit": "Human reference only. Keep this layer in place.",
+    "local": 10,
+    "layer": "wearer"
+  },
+  {
+    "id": 11,
+    "key": "hair",
+    "name": "Pilot • hair",
+    "region": "body",
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "purpose": "Short swept hair on the human reference model.",
+    "fit": "Human reference only. Keep this layer in place.",
+    "local": 11,
+    "layer": "wearer"
+  },
+  {
+    "id": 12,
+    "key": "spine",
+    "name": "Dorsal spine",
+    "region": "torso",
+    "shift": [
+      0,
+      285,
+      165
+    ],
+    "purpose": "Overlapping ribs trace the back from pelvis to shoulders.",
+    "fit": "Rigid display geometry. Spinal motion is absent.",
+    "local": 0,
+    "layer": "frame"
+  },
+  {
+    "id": 13,
+    "key": "harness",
+    "name": "Chest harness",
+    "region": "torso",
+    "shift": [
+      0,
+      -280,
+      140
+    ],
+    "purpose": "Paired straps encircle the shoulders and meet the chest yoke.",
+    "fit": "The centre leaves a visual recess for the sensor module.",
+    "local": 1,
+    "layer": "frame"
+  },
+  {
+    "id": 14,
+    "key": "girdle",
+    "name": "Pelvic girdle",
+    "region": "hips",
+    "shift": [
+      0,
+      -212,
+      -96
+    ],
+    "purpose": "Two elliptical bands bridge the lower harness and hip rings.",
+    "fit": "The belt is a solid surface study with no fitted closure.",
+    "local": 2,
+    "layer": "frame"
+  },
+  {
+    "id": 15,
+    "key": "cradle",
+    "name": "Pack cradle",
+    "region": "pack",
+    "shift": [
+      0,
+      420,
+      45
+    ],
+    "purpose": "A spine-mounted carrier groups the rear equipment.",
+    "fit": "Channels and locks are surface forms only.",
+    "local": 3,
+    "layer": "frame"
+  },
+  {
+    "id": 16,
+    "key": "vessel",
+    "name": "Return reservoir",
+    "region": "pack",
+    "shift": [
+      -180,
+      495,
+      132
+    ],
+    "purpose": "Twin canisters and a curved return line identify the reservoir.",
+    "fit": "Opaque, unpressurised visual forms with no fluid volume.",
+    "local": 4,
+    "layer": "frame"
+  },
+  {
+    "id": 17,
+    "key": "pump",
+    "name": "Pump housing",
+    "region": "pack",
+    "shift": [
+      187,
+      505,
+      -32
+    ],
+    "purpose": "A ribbed housing and paired loops depict fluid circulation.",
+    "fit": "Decorative plumbing only. No working circuit or pressure source.",
+    "local": 5,
+    "layer": "frame"
+  },
+  {
+    "id": 18,
+    "key": "R_shoulder",
+    "name": "Right shoulder rocker",
+    "region": "arms",
+    "shift": [
+      -255,
+      75,
+      230
+    ],
+    "purpose": "An outer disc and a short yoke follow the shoulder line.",
+    "fit": "Its centre is illustrative. The human shoulder moves in several planes.",
+    "local": 6,
+    "layer": "frame"
+  },
+  {
+    "id": 19,
+    "key": "R_bicep",
+    "name": "Right upper-arm strut",
+    "region": "arms",
+    "shift": [
+      -362,
+      40,
+      120
+    ],
+    "purpose": "A long sleeve and a chrome rod span the upper arm.",
+    "fit": "The two armbands represent body interfaces. No loads have been assessed.",
+    "local": 7,
+    "layer": "frame"
+  },
+  {
+    "id": 20,
+    "key": "R_elbow",
+    "name": "Right elbow and forearm",
+    "region": "arms",
+    "shift": [
+      -404,
+      -13,
+      -8
+    ],
+    "purpose": "A concentric hinge leads to a smaller strut and forearm band.",
+    "fit": "Displayed in one pose. The shaft has no verified stroke.",
+    "local": 8,
+    "layer": "frame"
+  },
+  {
+    "id": 21,
+    "key": "R_wrist",
+    "name": "Right wrist cuff",
+    "region": "arms",
+    "shift": [
+      -402,
+      -85,
+      -121
+    ],
+    "purpose": "The wrist ring ends the sleeve before the hand.",
+    "fit": "This ring does not transmit force to the fingers.",
+    "local": 9,
+    "layer": "frame"
+  },
+  {
+    "id": 22,
+    "key": "R_hip",
+    "name": "Right hip ring",
+    "region": "hips",
+    "shift": [
+      -193,
+      45,
+      60
+    ],
+    "purpose": "The outside hinge connects the belt to the thigh in the display.",
+    "fit": "This fixed bearing does not reproduce the motion of a hip.",
+    "local": 10,
+    "layer": "frame"
+  },
+  {
+    "id": 23,
+    "key": "R_thigh",
+    "name": "Right thigh cylinder",
+    "region": "legs",
+    "shift": [
+      -295,
+      29,
+      -46
+    ],
+    "purpose": "The long external cylinder sits beside paired thigh cuffs.",
+    "fit": "Cuffs follow a nominal silhouette. These meshes cannot predict comfort.",
+    "local": 11,
+    "layer": "frame"
+  },
+  {
+    "id": 24,
+    "key": "R_knee",
+    "name": "Right knee and shin",
+    "region": "legs",
+    "shift": [
+      -340,
+      -40,
+      -162
+    ],
+    "purpose": "An exposed knee ring sits above the lower leg sleeve.",
+    "fit": "A fixed display pose cannot establish a walking path.",
+    "local": 12,
+    "layer": "frame"
+  },
+  {
+    "id": 25,
+    "key": "R_ankle",
+    "name": "Right ankle stirrup",
+    "region": "legs",
+    "shift": [
+      -264,
+      -94,
+      -265
+    ],
+    "purpose": "An ankle cap and lateral stirrup wrap the back of the boot.",
+    "fit": "The open rail is decorative. Ground support is untested.",
+    "local": 13,
+    "layer": "frame"
+  },
+  {
+    "id": 26,
+    "key": "L_shoulder",
+    "name": "Left shoulder rocker",
+    "region": "arms",
+    "shift": [
+      255,
+      75,
+      230
+    ],
+    "purpose": "An outer disc and a short yoke follow the shoulder line.",
+    "fit": "Its centre is illustrative. The human shoulder moves in several planes.",
+    "local": 14,
+    "layer": "frame"
+  },
+  {
+    "id": 27,
+    "key": "L_bicep",
+    "name": "Left upper-arm strut",
+    "region": "arms",
+    "shift": [
+      362,
+      40,
+      120
+    ],
+    "purpose": "A long sleeve and a chrome rod span the upper arm.",
+    "fit": "The two armbands represent body interfaces. No loads have been assessed.",
+    "local": 15,
+    "layer": "frame"
+  },
+  {
+    "id": 28,
+    "key": "L_elbow",
+    "name": "Left elbow and forearm",
+    "region": "arms",
+    "shift": [
+      404,
+      -13,
+      -8
+    ],
+    "purpose": "A concentric hinge leads to a smaller strut and forearm band.",
+    "fit": "Displayed in one pose. The shaft has no verified stroke.",
+    "local": 16,
+    "layer": "frame"
+  },
+  {
+    "id": 29,
+    "key": "L_wrist",
+    "name": "Left wrist cuff",
+    "region": "arms",
+    "shift": [
+      402,
+      -85,
+      -121
+    ],
+    "purpose": "The wrist ring ends the sleeve before the hand.",
+    "fit": "This ring does not transmit force to the fingers.",
+    "local": 17,
+    "layer": "frame"
+  },
+  {
+    "id": 30,
+    "key": "L_hip",
+    "name": "Left hip ring",
+    "region": "hips",
+    "shift": [
+      193,
+      45,
+      60
+    ],
+    "purpose": "The outside hinge connects the belt to the thigh in the display.",
+    "fit": "This fixed bearing does not reproduce the motion of a hip.",
+    "local": 18,
+    "layer": "frame"
+  },
+  {
+    "id": 31,
+    "key": "L_thigh",
+    "name": "Left thigh cylinder",
+    "region": "legs",
+    "shift": [
+      295,
+      29,
+      -46
+    ],
+    "purpose": "The long external cylinder sits beside paired thigh cuffs.",
+    "fit": "Cuffs follow a nominal silhouette. These meshes cannot predict comfort.",
+    "local": 19,
+    "layer": "frame"
+  },
+  {
+    "id": 32,
+    "key": "L_knee",
+    "name": "Left knee and shin",
+    "region": "legs",
+    "shift": [
+      340,
+      -40,
+      -162
+    ],
+    "purpose": "An exposed knee ring sits above the lower leg sleeve.",
+    "fit": "A fixed display pose cannot establish a walking path.",
+    "local": 20,
+    "layer": "frame"
+  },
+  {
+    "id": 33,
+    "key": "L_ankle",
+    "name": "Left ankle stirrup",
+    "region": "legs",
+    "shift": [
+      264,
+      -94,
+      -265
+    ],
+    "purpose": "An ankle cap and lateral stirrup wrap the back of the boot.",
+    "fit": "The open rail is decorative. Ground support is untested.",
+    "local": 21,
+    "layer": "frame"
+  },
+  {
+    "id": 34,
+    "key": "breastR",
+    "name": "Right chest shell",
+    "region": "torso",
+    "shift": [
+      -165,
+      -220,
+      50
+    ],
+    "purpose": "A curved outer shell frames the sternum.",
+    "fit": "Align the collar edge above the curved lower rim.",
+    "local": 0,
+    "layer": "shell"
+  },
+  {
+    "id": 35,
+    "key": "clavicleR",
+    "name": "Right collar arc",
+    "region": "torso",
+    "shift": [
+      -157,
+      -58,
+      194
+    ],
+    "purpose": "The raised collar follows the shoulder slope.",
+    "fit": "Keep the neck opening clear in the posed display.",
+    "local": 1,
+    "layer": "shell"
+  },
+  {
+    "id": 36,
+    "key": "flankR",
+    "name": "Right side ribs",
+    "region": "torso",
+    "shift": [
+      -239,
+      16,
+      0
+    ],
+    "purpose": "Three stepped panels follow the waist.",
+    "fit": "Position the broadest rib below the chest.",
+    "local": 2,
+    "layer": "shell"
+  },
+  {
+    "id": 37,
+    "key": "breastL",
+    "name": "Left chest shell",
+    "region": "torso",
+    "shift": [
+      165,
+      -220,
+      50
+    ],
+    "purpose": "A curved outer shell frames the sternum.",
+    "fit": "Align the collar edge above the curved lower rim.",
+    "local": 3,
+    "layer": "shell"
+  },
+  {
+    "id": 38,
+    "key": "clavicleL",
+    "name": "Left collar arc",
+    "region": "torso",
+    "shift": [
+      157,
+      -58,
+      194
+    ],
+    "purpose": "The raised collar follows the shoulder slope.",
+    "fit": "Keep the neck opening clear in the posed display.",
+    "local": 4,
+    "layer": "shell"
+  },
+  {
+    "id": 39,
+    "key": "flankL",
+    "name": "Left side ribs",
+    "region": "torso",
+    "shift": [
+      239,
+      16,
+      0
+    ],
+    "purpose": "Three stepped panels follow the waist.",
+    "fit": "Position the broadest rib below the chest.",
+    "local": 5,
+    "layer": "shell"
+  },
+  {
+    "id": 40,
+    "key": "breastbone",
+    "name": "Chest bridge",
+    "region": "core",
+    "shift": [
+      0,
+      -342,
+      90
+    ],
+    "purpose": "A removable display crest marks the centre of the chest.",
+    "fit": "Place between the two chest shells.",
+    "local": 6,
+    "layer": "shell"
+  },
+  {
+    "id": 41,
+    "key": "arc1",
+    "name": "Abdominal segment 1",
+    "region": "torso",
+    "shift": [
+      0,
+      -186,
+      0
+    ],
+    "purpose": "A tapered lamella follows the front of the abdomen.",
+    "fit": "Overlap visually with the segment above.",
+    "local": 7,
+    "layer": "shell"
+  },
+  {
+    "id": 42,
+    "key": "arc2",
+    "name": "Abdominal segment 2",
+    "region": "torso",
+    "shift": [
+      0,
+      -198,
+      -12
+    ],
+    "purpose": "A tapered lamella follows the front of the abdomen.",
+    "fit": "Overlap visually with the segment above.",
+    "local": 8,
+    "layer": "shell"
+  },
+  {
+    "id": 43,
+    "key": "arc3",
+    "name": "Abdominal segment 3",
+    "region": "torso",
+    "shift": [
+      0,
+      -210,
+      -24
+    ],
+    "purpose": "A tapered lamella follows the front of the abdomen.",
+    "fit": "Overlap visually with the segment above.",
+    "local": 9,
+    "layer": "shell"
+  },
+  {
+    "id": 44,
+    "key": "arc4",
+    "name": "Abdominal segment 4",
+    "region": "torso",
+    "shift": [
+      0,
+      -222,
+      -36
+    ],
+    "purpose": "A tapered lamella follows the front of the abdomen.",
+    "fit": "Overlap visually with the segment above.",
+    "local": 10,
+    "layer": "shell"
+  },
+  {
+    "id": 45,
+    "key": "girdle",
+    "name": "Pelvic arch",
+    "region": "hips",
+    "shift": [
+      0,
+      -197,
+      -107
+    ],
+    "purpose": "The front arch sits between the thigh shells.",
+    "fit": "Match the belt centre to the lower abdomen.",
+    "local": 11,
+    "layer": "shell"
+  },
+  {
+    "id": 46,
+    "key": "hipR",
+    "name": "Right hip guard",
+    "region": "hips",
+    "shift": [
+      -220,
+      -84,
+      -46
+    ],
+    "purpose": "The side guard gives the belt its flared profile.",
+    "fit": "Set over the outside of the thigh.",
+    "local": 12,
+    "layer": "shell"
+  },
+  {
+    "id": 47,
+    "key": "hipL",
+    "name": "Left hip guard",
+    "region": "hips",
+    "shift": [
+      220,
+      -84,
+      -46
+    ],
+    "purpose": "The side guard gives the belt its flared profile.",
+    "fit": "Set over the outside of the thigh.",
+    "local": 13,
+    "layer": "shell"
+  },
+  {
+    "id": 48,
+    "key": "deltoidR",
+    "name": "Right shoulder dome",
+    "region": "arms",
+    "shift": [
+      -335,
+      -23,
+      127
+    ],
+    "purpose": "An angular dome wraps the upper arm.",
+    "fit": "Follow the deltoid silhouette and leave the sleeve visible.",
+    "local": 14,
+    "layer": "shell"
+  },
+  {
+    "id": 49,
+    "key": "bicepR",
+    "name": "Right bicep shell",
+    "region": "arms",
+    "shift": [
+      -253,
+      -102,
+      0
+    ],
+    "purpose": "A shorter curved plate leaves the elbow exposed.",
+    "fit": "Align the upper band below the shoulder shell.",
+    "local": 15,
+    "layer": "shell"
+  },
+  {
+    "id": 50,
+    "key": "armjointR",
+    "name": "Right elbow bezel",
+    "region": "arms",
+    "shift": [
+      -264,
+      -26,
+      -64
+    ],
+    "purpose": "A split bezel exposes the elbow centre.",
+    "fit": "Keep the centre on the elbow landmark.",
+    "local": 16,
+    "layer": "shell"
+  },
+  {
+    "id": 51,
+    "key": "armR",
+    "name": "Right forearm shell",
+    "region": "arms",
+    "shift": [
+      -248,
+      -144,
+      -119
+    ],
+    "purpose": "The tapered gauntlet stops at the wrist.",
+    "fit": "Align the wide rim below the elbow.",
+    "local": 17,
+    "layer": "shell"
+  },
+  {
+    "id": 52,
+    "key": "deltoidL",
+    "name": "Left shoulder dome",
+    "region": "arms",
+    "shift": [
+      335,
+      -23,
+      127
+    ],
+    "purpose": "An angular dome wraps the upper arm.",
+    "fit": "Follow the deltoid silhouette and leave the sleeve visible.",
+    "local": 18,
+    "layer": "shell"
+  },
+  {
+    "id": 53,
+    "key": "bicepL",
+    "name": "Left bicep shell",
+    "region": "arms",
+    "shift": [
+      253,
+      -102,
+      0
+    ],
+    "purpose": "A shorter curved plate leaves the elbow exposed.",
+    "fit": "Align the upper band below the shoulder shell.",
+    "local": 19,
+    "layer": "shell"
+  },
+  {
+    "id": 54,
+    "key": "armjointL",
+    "name": "Left elbow bezel",
+    "region": "arms",
+    "shift": [
+      264,
+      -26,
+      -64
+    ],
+    "purpose": "A split bezel exposes the elbow centre.",
+    "fit": "Keep the centre on the elbow landmark.",
+    "local": 20,
+    "layer": "shell"
+  },
+  {
+    "id": 55,
+    "key": "armL",
+    "name": "Left forearm shell",
+    "region": "arms",
+    "shift": [
+      248,
+      -144,
+      -119
+    ],
+    "purpose": "The tapered gauntlet stops at the wrist.",
+    "fit": "Align the wide rim below the elbow.",
+    "local": 21,
+    "layer": "shell"
+  },
+  {
+    "id": 56,
+    "key": "thighR",
+    "name": "Right thigh shell",
+    "region": "legs",
+    "shift": [
+      -160,
+      -170,
+      0
+    ],
+    "purpose": "Long split panels follow the outer thigh.",
+    "fit": "Keep the inner seam clear of the opposite leg.",
+    "local": 22,
+    "layer": "shell"
+  },
+  {
+    "id": 57,
+    "key": "thighfinR",
+    "name": "Right outer thigh vane",
+    "region": "legs",
+    "shift": [
+      -267,
+      59,
+      17
+    ],
+    "purpose": "A long inset separates the front panel from the outer rail.",
+    "fit": "Align against the outside of the thigh.",
+    "local": 23,
+    "layer": "shell"
+  },
+  {
+    "id": 58,
+    "key": "kneeR",
+    "name": "Right knee shell",
+    "region": "legs",
+    "shift": [
+      -167,
+      -259,
+      -72
+    ],
+    "purpose": "A separate floating shell exposes the knee underneath.",
+    "fit": "Centre the shell over the front of the knee.",
+    "local": 24,
+    "layer": "shell"
+  },
+  {
+    "id": 59,
+    "key": "shinR",
+    "name": "Right shin shell",
+    "region": "legs",
+    "shift": [
+      -191,
+      -184,
+      -153
+    ],
+    "purpose": "A long central ridge follows the tibia.",
+    "fit": "Line up the ridge from the ankle to below the knee.",
+    "local": 25,
+    "layer": "shell"
+  },
+  {
+    "id": 60,
+    "key": "ankleR",
+    "name": "Right ankle cuff",
+    "region": "boots",
+    "shift": [
+      -177,
+      31,
+      -218
+    ],
+    "purpose": "A low cuff overlaps the boot throat.",
+    "fit": "Centre on the ankle above the heel.",
+    "local": 26,
+    "layer": "shell"
+  },
+  {
+    "id": 61,
+    "key": "footR",
+    "name": "Right boot",
+    "region": "boots",
+    "shift": [
+      -122,
+      -85,
+      -300
+    ],
+    "purpose": "The sole and faceted toe define the display stance.",
+    "fit": "Place the sole on the ground plane.",
+    "local": 27,
+    "layer": "shell"
+  },
+  {
+    "id": 62,
+    "key": "thighL",
+    "name": "Left thigh shell",
+    "region": "legs",
+    "shift": [
+      160,
+      -170,
+      0
+    ],
+    "purpose": "Long split panels follow the outer thigh.",
+    "fit": "Keep the inner seam clear of the opposite leg.",
+    "local": 28,
+    "layer": "shell"
+  },
+  {
+    "id": 63,
+    "key": "thighfinL",
+    "name": "Left outer thigh vane",
+    "region": "legs",
+    "shift": [
+      267,
+      59,
+      17
+    ],
+    "purpose": "A long inset separates the front panel from the outer rail.",
+    "fit": "Align against the outside of the thigh.",
+    "local": 29,
+    "layer": "shell"
+  },
+  {
+    "id": 64,
+    "key": "kneeL",
+    "name": "Left knee shell",
+    "region": "legs",
+    "shift": [
+      167,
+      -259,
+      -72
+    ],
+    "purpose": "A separate floating shell exposes the knee underneath.",
+    "fit": "Centre the shell over the front of the knee.",
+    "local": 30,
+    "layer": "shell"
+  },
+  {
+    "id": 65,
+    "key": "shinL",
+    "name": "Left shin shell",
+    "region": "legs",
+    "shift": [
+      191,
+      -184,
+      -153
+    ],
+    "purpose": "A long central ridge follows the tibia.",
+    "fit": "Line up the ridge from the ankle to below the knee.",
+    "local": 31,
+    "layer": "shell"
+  },
+  {
+    "id": 66,
+    "key": "ankleL",
+    "name": "Left ankle cuff",
+    "region": "boots",
+    "shift": [
+      177,
+      31,
+      -218
+    ],
+    "purpose": "A low cuff overlaps the boot throat.",
+    "fit": "Centre on the ankle above the heel.",
+    "local": 32,
+    "layer": "shell"
+  },
+  {
+    "id": 67,
+    "key": "footL",
+    "name": "Left boot",
+    "region": "boots",
+    "shift": [
+      122,
+      -85,
+      -300
+    ],
+    "purpose": "The sole and faceted toe define the display stance.",
+    "fit": "Place the sole on the ground plane.",
+    "local": 33,
+    "layer": "shell"
+  },
+  {
+    "id": 68,
+    "key": "helmet-base",
+    "name": "Carbon hood",
+    "shift": [
+      0,
+      25,
+      445
+    ],
+    "purpose": "The hood defines a separate head volume above the neck.",
+    "region": "helmet",
+    "fit": "Visual overlay aligned to the pilot head. No seal, contact or retention test.",
+    "local": 0,
+    "layer": "helmet"
+  },
+  {
+    "id": 69,
+    "key": "cranial",
+    "name": "Crown plates",
+    "shift": [
+      0,
+      21,
+      649
+    ],
+    "purpose": "Overlapping crown panels form the upper profile.",
+    "region": "helmet",
+    "fit": "Visual overlay aligned to the pilot head. No seal, contact or retention test.",
+    "local": 1,
+    "layer": "helmet"
+  },
+  {
+    "id": 70,
+    "key": "face-shield",
+    "name": "Mirrored faceplate",
+    "shift": [
+      0,
+      -305,
+      394
+    ],
+    "purpose": "The continuous amber surface represents the field of view. Vision remains untested.",
+    "region": "helmet",
+    "fit": "Visual overlay aligned to the pilot head. No seal, contact or retention test.",
+    "local": 2,
+    "layer": "helmet"
+  },
+  {
+    "id": 71,
+    "key": "jaw",
+    "name": "Jaw and neck guard",
+    "shift": [
+      0,
+      -195,
+      245
+    ],
+    "purpose": "A separate lower panel frames the mouth and chin.",
+    "region": "helmet",
+    "fit": "Visual overlay aligned to the pilot head. No seal, contact or retention test.",
+    "local": 3,
+    "layer": "helmet"
+  },
+  {
+    "id": 72,
+    "key": "comm-1",
+    "name": "Side terminal R",
+    "shift": [
+      -142,
+      0,
+      375
+    ],
+    "purpose": "An external terminal marks the communications interface.",
+    "region": "helmet",
+    "fit": "Visual overlay aligned to the pilot head. No seal, contact or retention test.",
+    "local": 4,
+    "layer": "helmet"
+  },
+  {
+    "id": 73,
+    "key": "comm1",
+    "name": "Side terminal L",
+    "shift": [
+      142,
+      0,
+      375
+    ],
+    "purpose": "An external terminal marks the communications interface.",
+    "region": "helmet",
+    "fit": "Visual overlay aligned to the pilot head. No seal, contact or retention test.",
+    "local": 5,
+    "layer": "helmet"
+  }
+]

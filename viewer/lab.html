@@ -1,0 +1,116 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kestrel Mark I · Genesis | Motion lab</title>
+<style>
+@font-face{font-family:I;src:url(data:font/woff;base64,__inter__)}@font-face{font-family:I;src:url(data:font/woff;base64,__inter-bold__);font-weight:bold}@font-face{font-family:C;src:url(data:font/woff;base64,__condensed__);font-weight:bold}@font-face{font-family:M;src:url(data:font/woff;base64,__mono__)}
+*{box-sizing:border-box}body{margin:0;background:#0b141d;color:#f1f4f6;font:15px/1.5 I,sans-serif;--a:#93ecd7;--s:#aabbc8;--l:#344655;--o:#ffb470;color-scheme:dark}main,header{width:min(1390px,95%);margin:auto}header,.spread,.tools,.twin,.bar,.row{display:flex;align-items:center}header,.spread,.bar{justify-content:space-between;gap:12px}header{border-bottom:1px solid var(--l);padding:15px 0}.tag,small,.badge,.twin span,footer{font:12px M,monospace;letter-spacing:1px;color:var(--s)}header b, h1,h2,strong{font-family:C,sans-serif;font-weight:bold;margin:0;line-height:1}header b{display:flex;align-items:center;gap:10px;font-size:25px;letter-spacing:1px}header b svg{width:32px}h1{font-size:clamp(33px,3.6vw,59px)}h2{font-size:27px}.spread{padding:20px 0}.a,small{color:var(--a)}.tools,.bar{gap:7px;flex-wrap:wrap}button,select{font:600 14px I,sans-serif;background:#152432;border:1px solid var(--l);color:#eef5fc;padding:0 12px;border-radius:5px;cursor:pointer;min-height:41px;max-width:100%}select{width:100%;font-size:14px}button:hover,select:hover{border-color:var(--a)}button[aria-pressed=true]{background:var(--a);color:#092128;border-color:var(--a)}button:focus-visible,select:focus-visible,input:focus-visible,canvas:focus-visible{outline:3px solid #ffd394;outline-offset:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) clamp(330px,31%,402px);gap:20px}.twin{background:radial-gradient(ellipse at 50% 46%,#294151,#101c28 82%);position:relative;border:1px solid var(--l);border-radius:10px;overflow:hidden}.twin:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#95c4ec0b 1px,transparent 1px),linear-gradient(#95c4ec0b 1px,transparent 1px);background-size:37px 37px}.pane{position:relative;width:50%;text-align:center;min-width:0}.pane+.pane{border-left:1px solid var(--l)}.label{padding-top:14px;color:var(--s);font:13px M,monospace}.label b{color:#fff}.twin canvas{display:block;width:100%;height:clamp(360px,55vh,680px);touch-action:none;cursor:grab}.twin canvas:active{cursor:grabbing}.score{display:flex;gap:12px;align-items:center;justify-content:center;padding:2px 0 16px}.score span{max-width:125px;text-align:left;font-size:12px;letter-spacing:0}.score strong{font-size:47px}.pane+.pane strong{color:var(--a)}.pane+.pane .label b{color:var(--a)}aside{min-width:0}aside section{padding:16px 0;border-top:1px solid var(--l)}aside section:first-child{padding-top:0;border:0}.row{gap:7px;margin:10px 0 0}.row button{flex:0 0 auto}.row input{min-width:0;flex:1;accent-color:var(--a);height:34px}p{color:#c4d2db;font-size:14px;line-height:1.52;margin:8px 0 0}#desc{color:#ebf2f7}#data{display:grid;grid-template-columns:1fr auto;gap:5px;margin:11px 0 0;font-size:14px;color:#bfd2e0}#data b{color:white;text-align:right;font:15px M}.orange{color:var(--o)}.leg{display:flex;gap:8px;align-items:center;margin:12px 0 0;font-size:13px;color:var(--s)}.leg i{width:10px;height:10px;background:var(--o);flex-shrink:0;border-radius:2px}#focus{margin:12px 0 2px}#detail{min-height:44px;font-size:13px}.bar{margin-top:12px}.bar .tools button{font-size:13px;min-height:38px}.foot{border-top:1px solid var(--l);padding:14px 0 30px;margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:20px}footer{font-size:11px;letter-spacing:0;line-height:1.6}details summary{cursor:pointer;color:var(--a);font-weight:bold;font-size:14px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}.spread{align-items:flex-start;flex-direction:column;padding:14px 0}.grid{gap:14px}.twin canvas{height:clamp(280px,50vh,530px)}.foot{grid-template-columns:1fr}.score strong{font-size:35px}.score span{font-size:11px;max-width:82px}.score{gap:7px;padding-bottom:10px}.label{font-size:11px}.tag{font-size:10px;letter-spacing:0}header b{font-size:21px}button{padding:0 10px}main,header{width:93%}.bar .tools button{padding:0 8px}.leg{margin-top:6px}.spread .tools{width:100%}.spread .tools button{flex:1;font-size:13px}.twin{border-radius:6px}header{padding:10px 0}.row{margin-top:7px}}
+@media(max-width:490px){.twin canvas{height:clamp(254px,84vw,389px)}.bar .tools{gap:4px}.bar .tools button{font-size:12px;min-height:41px}.tag{max-width:93px;text-align:right}header b{font-size:19px}.bar{gap:5px}.label b{display:block}.spread .tools button{padding:0 4px}.bar button{padding:0 8px}.score span{font-size:10px}.tools{gap:5px}.bar .tools:first-child{width:100%}.bar .tools:first-child button{flex:1}.bar .tools:last-child{width:100%}.bar .tools:last-child button{flex:1}}
+@media(max-width:440px){.spread .tools button{min-height:42px;font-size:12px;line-height:1.2}.spread .tools{display:grid;grid-template-columns:1fr 1fr}} @media(min-width:861px) and (max-width:1070px){.spread .tools button{font-size:12px;padding:0 7px}}.cases{margin-top:12px}.cases button{flex:1;font-size:13px;padding:6px}button:disabled{opacity:.53;cursor:default}@media(max-width:860px){.cases button{font-size:12px}}</style>
+<header><b><svg viewBox="0 0 46 33" aria-hidden="true"><path d="M0 0L18 2 23 9 37 2 46 2 25 18 30 33 13 15 20 15Z" fill="#93ecd7"/><path d="M9 18L23 32 13 29Z" fill="#e9f5f9"/></svg>KESTREL MARK I</b><div class="tag">GENESIS &nbsp; / &nbsp; MOTION LAB</div></header>
+<main><div class="spread"><h1>Where does the suit overlap?</h1><div class="tools"><button id="r1" aria-pressed="true">R1 · Fit</button><button id="r2" aria-pressed="false">R2 · Links</button><button id="r3" aria-pressed="false">R3 · Motion</button><button id="r4" aria-pressed="false">R4 · Retest</button></div></div>
+<div class="grid"><div><div class="twin">
+<div class="pane"><div class="label"><b>HX</b> &nbsp; Original</div><canvas id="a" tabindex="0" aria-label="Original costume. Use the arrow keys to rotate."></canvas><div class="score"><strong id="s1"></strong><span id="t1"></span></div></div>
+<div class="pane"><div class="label" id="title"></div><canvas id="b" tabindex="0" aria-label="Revised costume. Use the arrow keys to rotate."></canvas><div class="score"><strong id="s2"></strong><span id="t2"></span></div></div></div>
+<div class="bar"><div class="tools"><button id="natural" aria-pressed="true">Full suit</button><button id="color" aria-pressed="false">Highlight pairs</button><button id="frame" aria-pressed="false">Frame</button><button id="pilot" aria-pressed="false">Wearer</button></div><div class="tools"><button id="rotL" aria-label="Rotate left">↶ 30°</button><button id="rotR" aria-label="Rotate right">↷ 30°</button><button id="reset">Reset view</button></div></div>
+<div class="leg" id="legend">Drag either model to rotate both. Select a pair to see the two groups alone.</div></div>
+<aside><section><div class="bar" style="margin:0"><h2>Motion test</h2><small id="pos"></small></div>
+<div class="row"><select aria-label="Test position" id="poses"></select></div><div class="row"><button id="back" aria-label="Previous position">−</button><input type="range" min="0" max="113" value="0" id="slider" aria-label="Position index"><button id="next" aria-label="Next position">+</button><button id="rest">Rest</button></div><div id="data" aria-live="polite"></div></section>
+<section><div class="bar" style="margin:0"><h2>Inspect a pair</h2><small id="paircount"></small></div><select id="focus" aria-label="Isolate a pair of groups"></select><p id="detail" aria-live="polite"></p></section>
+<section><small class="orange">DECISION &nbsp; / &nbsp; KEEP IN SIMULATION</small><p id="desc"></p><div class="tools cases"><button id="issue">R3 shin · C067</button><button id="wrist">R4 cuff · J114</button></div><p>Every sampled position still has contact with the digital wearer. No physical fit or protection has been established.</p></section></aside></div>
+<div class="foot"><details><summary>How to read the results</summary><p>At rest, the large numbers count strict crossings between groups. The second method counts surface touches too. That adds two ankle contacts on the original. Elsewhere only the second method ran. Each pair counts once regardless of how many triangles touch. Colours identify entire groups. They do not locate the exact crossing.</p><p>Both models follow the same 81 arm poses and 30 alignment shifts. C067 is a separate test. Choose R3 shin, then R4 to inspect the same pair. Choose R4 cuff for J114, a separate pose that moves both arms and shifts the equipment. Pairs 22/70 and 22/72 compare the right cuff with two helmet parts. The large scores always refer to the wearer. The camera uses a common scale. The viewer rounds display coordinates to 0.05 mm. All counts come from the original floating-point files.</p></details>
+<footer>KESTREL MARK I &nbsp; / &nbsp; GENESIS<br>Digital display study · 74 groups · 56,432 triangles per model<br>Neutral alignment, arm movement and whole-equipment shifts. No force, injury or performance predictions.</footer></div></main>
+<script>__RENDER__
+const DATA=__DATA__;
+const $=id=>document.getElementById(id), on=(id,fn)=>$(id).onclick=fn, M=DATA.meshes, raw=M.map(m=>Studio.load(m.pack)), labels=['Original','Fewer crossings','Keep contacts','Motion trial','Retest'];
+let rev=4, pose=0, az=.34, el=.027, style='natural', chosen=0, pending=false, displays=[];
+const fam={rest:'Neutral',forward:'Arms forward',bend:'Elbow bend',side:'Side lift',opposed:'Opposite arm swing',reach:'Combined reach',registration_x:'Offset X',registration_y:'Offset Y',registration_z:'Offset Z'};
+function nameOf(i){if(i===112)return 'C067  Shin contact';if(i===113)return 'J114  Cuff and helmet';let [f,v,sh,r,b]=DATA.states[i];return 'P'+String(i).padStart(3,'0')+'  '+fam[f]+(i?'  '+v+(f.startsWith('reg')?' mm':'°'):'')+(f==='reach'?' / '+Math.round(b)+'°':'')}
+DATA.states.forEach((d,i)=>$('poses').add(new Option(nameOf(i),i)));
+const pairids=k=>[Math.floor(k/100)-1,k%100-1],pn=i=>M[0].pack.parts[i].name.replace(/^Pilot • /,'');
+function present(m,k){
+ const state=m.states[pose];
+ return (k>=1300?(state[2]||[]):state[0]).includes(k)
+}
+const surfaces={};
+function build(j,id){
+ let m=M[j],src=raw[j],parts=[],groups=(surfaces[id]||{}).groups||[],[family,value,shift,angles,bend]=DATA.states[pose];
+ let set=new Set(m.states[pose][0].map(z=>z%100-1));
+ let pair=chosen?pairids(chosen):[],only=chosen||style==='color';
+ for(let i=0;i<74;i++){
+ let g=src[i],slot=groups[i]||(groups[i]={v:new Float32Array(g.v.length),n:new Float32Array(g.n.length),c:new Float32Array(g.c.length),id:i}),v=slot.v,n=slot.n,c=slot.c,lo=[Infinity,Infinity,Infinity],hi=[-Infinity,-Infinity,-Infinity];
+ let u=null,d=null,mix=false,far=false;
+ for(let side=0;side<2;side++){
+ let k=4+4*side,s=18+8*side,t=48+4*side;
+ if([k,s,s+1,t,t+1,k+1,s+2,s+3,t+2,t+3].includes(i)){[u,d]=angles[side];mix=i===k;far=[k+1,s+2,s+3,t+2,t+3].includes(i)}
+ }
+ const rgb=only?(i<12||chosen&&i===pair[0]?[.38,.78,.85]:((chosen?present(m,chosen)&&i===pair[1]:set.has(i))?[1,.54,.18]:(chosen?[.45,.93,.63]:[.33,.40,.47]))):null;
+ v.set(g.v);n.set(g.n);c.set(g.c);
+ for(let p=0;p<v.length;p+=3){
+ let x=v[p],y=v[p+1],z=v[p+2];
+ if(u&&pose){
+ if(bend&&(far||mix)){let w=far?1:Math.min(1,Math.max(0,(1308-z)/120));w=w*w*(3-2*w);
+ let yp=d[4]*x+d[5]*y+d[6]*z+d[7],zp=d[8]*x+d[9]*y+d[10]*z+d[11];y+=w*(yp-y);z+=w*(zp-z)}
+ v[p]=x*u[0]+y*u[1]+z*u[2]+u[3];v[p+1]=x*u[4]+y*u[5]+z*u[6]+u[7];v[p+2]=x*u[8]+y*u[9]+z*u[10]+u[11];
+ }
+ for(let k=0;k<3;k++){if(i>=12)v[p+k]+=shift[k];if(rgb)c[p+k]=rgb[k];lo[k]=Math.min(lo[k],v[p+k]);hi[k]=Math.max(hi[k],v[p+k])}
+ }
+ if(u&&pose){for(let p=0;p<v.length;p+=9){let x=v[p+3]-v[p],y=v[p+4]-v[p+1],z=v[p+5]-v[p+2],a=v[p+6]-v[p],b=v[p+7]-v[p+1],h=v[p+8]-v[p+2],X=y*h-z*b,Y=z*a-x*h,Z=x*b-y*a,q=Math.hypot(X,Y,Z)||1;for(let k=0;k<9;k+=3){n[p+k]=X/q;n[p+k+1]=Y/q;n[p+k+2]=Z/q}}}
+ parts.push({...m.pack.parts[i],bounds:lo.concat(hi)});
+ }
+ let canvas=$(id);
+ if(!surfaces[id])surfaces[id]={groups,canvas,draw:Studio.cpu(canvas.getContext('2d'),groups)};surfaces[id].parts=parts;return surfaces[id]
+}
+function paint(){
+ pending=false;
+ let ps=displays[0].parts.map((p,i)=>({...p,bounds:p.bounds.map((x,k)=>(k<3?Math.min:Math.max)(x,displays[1].parts[i].bounds[k]))}));
+ let model={parts:ps,bounds:M[0].pack.bounds};
+ for(let d of displays){let cv=d.canvas,w=cv.clientWidth,h=cv.clientHeight,r=Math.min(devicePixelRatio<1.4?1.65:devicePixelRatio,2),a=Math.round(w*r),b=Math.round(h*r);
+ if(cv.width!==a||cv.height!==b){cv.width=a;cv.height=b}
+ let cam=Studio.camera(model,{az,el,zoom:1,layer:style==='pilot'?'wearer':style,spread:0,selected:-1,subset:chosen?pairids(chosen):null},w,h,9,12);
+ d.draw(cv,cam)}
+}
+function later(){if(!pending){pending=true;requestAnimationFrame(paint)}}
+function refresh(){
+ $('slider').value=pose;$('poses').value=pose;$('pos').textContent=pose===112?'C067':pose===113?'J114':(pose+1)+' / 112';
+ $('back').disabled=!pose;$('next').disabled=pose===113;
+ for(let v of [1,2,3,4])$('r'+v).setAttribute('aria-pressed',rev===v);
+ for(let k of ['natural','color','frame','pilot'])$(k).setAttribute('aria-pressed',!chosen&&k===style);
+ $('title').innerHTML='<b>HX-R'+rev+'</b> &nbsp; '+labels[rev];
+ let A=M[0],B=M[rev],a=A.states[pose][0],b=B.states[pose][0],n=b.filter(x=>!a.includes(x)),keys=[...new Set([...n,...b,...a])];
+ if(pose===112&&!keys.includes(425))keys.unshift(425);
+ if(pose===113)keys.unshift(2270,2272);
+ if(!keys.includes(chosen))chosen=0;
+ for(let [i,m] of [[1,A],[2,B]]){
+ $('s'+i).textContent=pose?m.states[pose][0].length:Object.keys(m.strict).length;
+ $('t'+i).textContent=pose?'wearer contacts':'strict crossing pairs';
+ }
+ $('data').innerHTML=['Wearer contacts','Equipment contacts',pose?'New wearer pairs vs original':'Crossing triangle pairs'].map((s,i)=>'<span>'+s+'</span><b>'+(i===0?a.length+' → '+b.length:i===1?A.states[pose][1]+' → '+B.states[pose][1]:pose?n.length:[A,B].map(m=>Object.values(m.strict).reduce((x,y)=>x+y,0).toLocaleString('en-US')).join(' → '))+'</b>').join('');
+ $('paircount').textContent=keys.length+' OPTIONS';
+ let f=$('focus');f.length=0;f.add(new Option('All groups',0));
+ for(let k of keys){let [i,j]=pairids(k);f.add(new Option((i+1)+'/'+(j+1)+'  '+pn(j)+' · '+(!present(A,k)&&!present(B,k)?'clear':!present(A,k)?'new':!present(B,k)?'original only':'both'),k))}
+ f.value=chosen;
+ $('detail').textContent=chosen?pairids(chosen).map(pn).join(' × ')+' · '+[A,B].map(m=>!present(m,chosen)?'clear':pose?'contact':(m.strict[chosen]||'tangent')).join(' → ')+(pose?'':' (crossing triangles or tangency)'):(pose?'Surface contact includes touching. Counts compare the same position in both models.':'The original has two extra ankle touches. The strict test excludes these tangencies.');
+ $('legend').innerHTML=chosen>=1300?'Blue marks the cuff. Orange marks a helmet contact. Green means the pair is clear.':chosen||style==='color'?'<i></i> Orange marks equipment in contact. Blue marks the wearer.'+(chosen?' Green marks a clear pair.':''):'Drag either model to rotate both. Select a pair to see the two groups alone.';
+ $('desc').textContent=rev===1?'R1 moves 66 pieces. At rest, 53 previous contacts between pieces disappear and 158 appear. Two pieces lose all contact with other equipment.':rev===2?'R2 moves four pieces. At rest it retains all 1,174 original contacts between pieces and adds none. Only four strict crossings disappear.':rev===3?'R3 added no pairs at the 112 sampled positions. Choose R3 shin to inspect the new contact at a different alignment.':'R4 restores both lower-leg drawings. This removes the C067 regression. At rest, 28 previous contacts between pieces disappear and 76 appear. No additional pieces become isolated.';
+ if(pose===113&&rev===4)$('desc').textContent='The equipment total falls from 134 to 132. Yet the right cuff touches the crown and jaw guard. Inspect pairs 22/70 and 22/72 to see both new contacts.';
+ if(pose===112&&rev===4)$('desc').textContent='In C067, the R3 shin touched the right foot. Restoring the lower-leg drawings in R4 removed that contact. Four other crossing pairs returned at rest.';
+ displays=[build(0,'a'),build(rev,'b')];paint()
+}
+on('r4',()=>{rev=4;refresh()});on('r3',()=>{rev=3;refresh()});
+function showCase(r,k,i,yaw,pitch){
+ rev=r;chosen=k;az=yaw;el=pitch;position(i);
+ if(window.matchMedia('(max-width:860px)').matches)document.querySelector('.twin').scrollIntoView({block:'start'})
+}
+on('issue',()=>showCase(3,425,112,.34,.027));
+on('wrist',()=>showCase(4,2270,113,-.55,.19));
+on('r1',()=>{rev=1;refresh()});on('r2',()=>{rev=2;refresh()});
+function position(i){pose=Math.max(0,Math.min(113,+i));refresh()}
+$('slider').oninput=e=>position(e.target.value);$('poses').onchange=e=>position(e.target.value);$('focus').onchange=e=>{chosen=+e.target.value;refresh()};
+on('next',()=>position(pose+1));on('back',()=>position(pose-1));on('rest',()=>{chosen=0;az=.34;el=.027;position(0)});
+for(let k of ['natural','color','frame','pilot'])on(k,()=>{chosen=0;style=k;refresh()});
+on('reset',()=>{chosen=0;style='natural';az=.34;el=.027;refresh()});on('rotL',()=>{az-=Math.PI/6;later()});on('rotR',()=>{az+=Math.PI/6;later()});
+for(let id of ['a','b']){let c=$(id),pt=null;c.onpointerdown=e=>{pt=[e.clientX,e.clientY];c.setPointerCapture(e.pointerId)};c.onlostpointercapture=()=>pt=null;c.onpointermove=e=>{if(pt){az+=(e.clientX-pt[0])*.012;el=Studio.clamp(el+(e.clientY-pt[1])*.009,-1.25,1.25);pt=[e.clientX,e.clientY];later()}};
+c.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();az+=(e.key==='ArrowLeft'?-.22:e.key==='ArrowRight'?.22:0);el=Studio.clamp(el+(e.key==='ArrowUp'?.15:e.key==='ArrowDown'?-.15:0),-1.25,1.25);later()}}}
+refresh();window.addEventListener('resize',later);document.fonts.ready.then(later)
+</script></html>
