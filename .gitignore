@@ -1,0 +1,21 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.venv-*/
+# Machine-local output
+.DS_Store
+*.log
+*.tmp
+.env
+.env.*
+viewer/qa/
+fit/intersections.json
+# Keep local working copies and archive exports out of commits
+/private/
+/scratch/
+*.zip
+*.step
+*.xlsx
+*.pdf
