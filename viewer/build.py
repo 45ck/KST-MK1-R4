@@ -103,8 +103,30 @@ def build(dest):
     added=set(data['meshes'][4]['states'][113][2])-set(data['meshes'][0]['states'][113][2])
     assert added=={2270,2272}=={int(p.replace('/','')) for p in joint['introduced_ids'].split()}
     s=(here/'lab.html').read_text()
+    for part in ("html","css","js"):
+        s=s.replace("__MOTOR_"+part.upper()+"__", (here/("motor."+part)).read_text())
+    traces=json.loads((here/"motor-data.json").read_text())
+    if set(traces)!={"load","steady","brake"} or any(len(v)!=2001 for v in traces.values()):
+        raise ValueError("Incomplete motor data")
+    s=s.replace("__MOTOR_DATA__", json.dumps(traces, separators=(",",":"), allow_nan=False))
     for font in ['inter','inter-bold','condensed','mono']:s=s.replace('__'+font+'__',base64.b64encode((here/(font+'.woff')).read_bytes()).decode())
     s=s.replace('__RENDER__',(here/'render.js').read_text()).replace('__DATA__',json.dumps(data,separators=(',',':')))
     s+='\n<!-- Embedded fonts and licences\n'+'\n'.join(p.read_text() for p in sorted(here.glob('*-OFL.txt')))+'\n-->\n'
     dest.write_bytes(s.encode('utf-8'))
-if __name__=='__main__':build(Path(sys.argv[1]) if len(sys.argv)>1 else here.parent/'Kestrel-Lab.html')
+if __name__ == '__main__':
+    import argparse
+    from tempfile import TemporaryDirectory
+
+    parser = argparse.ArgumentParser(description="Pack the offline motion and motor viewer.")
+    parser.add_argument("destination", type=Path, nargs="?", default=here.parent/'Kestrel-Lab.html')
+    parser.add_argument("--check", action="store_true", help="Compare without overwriting the page")
+    args = parser.parse_args()
+    if args.check:
+        with TemporaryDirectory() as folder:
+            candidate = Path(folder)/'viewer.html'
+            build(candidate)
+            if candidate.read_bytes() != args.destination.read_bytes():
+                raise SystemExit("Viewer differs from the generated page. Rebuild after reviewing the inputs.")
+            print("The offline page matches the source, meshes and motor data.")
+    else:
+        build(args.destination)

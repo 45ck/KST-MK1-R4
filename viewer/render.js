@@ -68,20 +68,38 @@ function webgl(gl,groups){
  gl.useProgram(program);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);
  const U={},L={};for(const k of ['rt','up','eye','scale','centre','shift','plane','tone'])U[k]=gl.getUniformLocation(program,k);
  for(const k of ['v','n','c']){L[k]=gl.getAttribLocation(program,k);gl.enableVertexAttribArray(L[k])}
- for(const group of groups){
-   group.buffers={};for(const k in L){
-     const b=gl.createBuffer();group.buffers[k]=b;gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,group[k],gl.STATIC_DRAW);
-   }
+ // Keep all three attributes in one allocation. Only the lab's rebuild
+ // changes these arrays. Orbit and resize change uniforms alone.
+ const first=[];
+ let size=0;
+ for(const group of groups){first.push(size/3);size+=group.v.length}
+ const packed=new Float32Array(3*size);
+ const buffer=gl.createBuffer();
+ if(!buffer)throw Error('No WebGL buffer');
+ gl.bindBuffer(gl.ARRAY_BUFFER,buffer);
+ const fields=['v','n','c'];
+ for(const [index,key] of fields.entries()){
+   gl.vertexAttribPointer(L[key],3,gl.FLOAT,false,0,index*size*packed.BYTES_PER_ELEMENT);
  }
- return function draw(canvas,m){
+ let uploaded=null;
+ return function draw(canvas,m,version){
+   if(uploaded!==version){
+     let offset=0;
+     for(const key of fields)for(const group of groups){
+       packed.set(group[key],offset);
+       offset+=group[key].length;
+     }
+     gl.bufferData(gl.ARRAY_BUFFER,packed,gl.DYNAMIC_DRAW);
+     if(gl.getError()!==gl.NO_ERROR)throw Error('Failed to refresh WebGL mesh');
+     uploaded=version;
+   }
    gl.viewport(0,0,canvas.width,canvas.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
    for(const k of ['rt','up','eye'])gl.uniform3fv(U[k],m[k]);
    gl.uniform2f(U.centre,m.ox,m.oy);gl.uniform2f(U.scale,2*m.scale/m.w,2*m.scale/m.h);gl.uniform1f(U.plane,m.plane);
    for(const i of m.active){
      const g=groups[i];
      gl.uniform3fv(U.shift,m.offsets[i]);gl.uniform1f(U.tone,m.tone(i));
-     for(const k in L){gl.bindBuffer(gl.ARRAY_BUFFER,g.buffers[k]);gl.vertexAttribPointer(L[k],3,gl.FLOAT,false,0,0)}
-     gl.drawArrays(gl.TRIANGLES,0,g.v.length/3);
+     gl.drawArrays(gl.TRIANGLES,first[i],g.v.length/3);
    }
  };
 }
@@ -139,14 +157,42 @@ function cpu(ctx,groups){
  };
 }
 function create(canvas,groups){
- const pick=cpu(null,groups);
- const gl=typeof location!=='undefined'&&location.search==='?gpu=1'?canvas.getContext('webgl',{alpha:true,antialias:true}):null;
- if(gl){
-   try{return {render:webgl(gl,groups),gpu:true,canvas,pick}}catch(e){
-     const clone=canvas.cloneNode(false);canvas.replaceWith(clone);canvas=clone;
-   }
+ // Keep the original 2D canvas and event handlers even if the driver fails.
+ const ctx=canvas.getContext('2d'),fallback=cpu(ctx,groups),pick=cpu(null,groups);
+ const mode=typeof location==='undefined'?'0':new URLSearchParams(location.search).get('gpu');
+ let layer=null,gl=null,renderGL=null,version=0,lastCamera=null;
+ function useCpu(){
+   renderGL=null;gl=null;layer=null;
+   canvas.dataset.renderer='cpu';
+   if(lastCamera)fallback(canvas,lastCamera);
  }
- return {render:cpu(canvas.getContext('2d'),groups),gpu:false,canvas,pick};
+ canvas.dataset.renderer='cpu';
+ if(mode!=='0'){
+   try{
+     layer=canvas.ownerDocument.createElement('canvas');
+     gl=layer.getContext('webgl',{alpha:true,antialias:true,failIfMajorPerformanceCaveat:mode!=='1'});
+     if(gl){
+       layer.addEventListener('webglcontextlost',useCpu,{once:true});
+       renderGL=webgl(gl,groups);
+       canvas.dataset.renderer='webgl';
+     }else useCpu();
+   }catch(_){useCpu()}
+ }
+ function draw(cv,cam){
+   lastCamera=cam;
+   if(!renderGL)return fallback(cv,cam);
+   try{
+     if(layer.width!==cv.width)layer.width=cv.width;
+     if(layer.height!==cv.height)layer.height=cv.height;
+     renderGL(layer,cam,version);
+     if(gl.isContextLost())return useCpu();
+     ctx.clearRect(0,0,cv.width,cv.height);
+     ctx.drawImage(layer,0,0);
+   }catch(_){useCpu()}
+ }
+ return {canvas,groups,draw,render:draw,pick,get gpu(){return !!renderGL},
+   update(parts,key){this.parts=parts;version=key}
+ };
 }
 return {clamp,camera,create,cpu,load,middle};
 })();

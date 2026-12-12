@@ -19,3 +19,7 @@ fit/intersections.json
 *.step
 *.xlsx
 *.pdf
+
+# Rust build products and optional experiment outputs
+/target/
+/output/

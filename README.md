@@ -4,11 +4,11 @@
 
 **Could a person inside a suit this big raise an arm without the wrist hitting the helmet?** In one of our tests the total number of equipment contacts went down, yet the right cuff touched two parts of the helmet. You can replay that exact pose.
 
-[Download the motion lab](https://github.com/45ck/KST-MK1-R4/raw/refs/heads/main/Kestrel-Lab.html) · [Download the R4 model](https://github.com/45ck/KST-MK1-R4/raw/refs/heads/main/assets/Kestrel-HX-R4.glb) · [Get the full source](https://github.com/45ck/KST-MK1-R4/archive/refs/heads/main.zip)
+[Download the offline lab](https://github.com/45ck/KST-MK1-R4/raw/refs/heads/main/Kestrel-Lab.html) · [Download the R4 model](https://github.com/45ck/KST-MK1-R4/raw/refs/heads/main/assets/Kestrel-HX-R4.glb) · [Get the full source](https://github.com/45ck/KST-MK1-R4/archive/refs/heads/main.zip)
 
 Kestrel is an open-source study of a human-scale, powered space suit. **Mark I** is the first design generation. **Genesis** is its codename. **R4** is the fourth revision of the digital model. Earlier files use **HX** for the suit.
 
-The code tests geometry, movement and a few simplified physics models. No physical suit has been built or worn. **Fit, strength and protection remain unverified.**
+The Rust core tests a rotating display, a passive pivot and a simulated motor. Python and independent solvers check the calculations. No physical suit has been built or worn. **Fit, strength and protection remain unverified.**
 
 ## Try it in a minute
 
@@ -18,8 +18,32 @@ Save [Kestrel-Lab.html](Kestrel-Lab.html) and open it in a browser. GitHub’s f
 2. Select **R3 shin · C067**. The right foot touches the revised shin. Switch to **R4 · Retest** to see the same pair clear.
 3. Select **R4 cuff · J114**. The equipment count falls from 134 to 132. Under **Inspect a pair**, compare 22/70 and 22/72. Both are new contacts.
 4. Select **Rest** and **Highlight pairs**. Orange marks entire groups with contact. The colour cannot tell you the depth or severity of a crossing.
+5. Open **Motor test**. Choose **More load** and compare **10 s** with **20 s**. The motor slows down as it heats up. Select **Brake** to see why the temperature stays above ambient after the rotor stops.
 
 The [GLB](assets/Kestrel-HX-R4.glb) has 74 named groups and 56,432 triangles. It opens as a static model in Blender. The motion lab applies the poses.
+
+## Run the engineering studies
+
+Software 0.2 keeps the R4 geometry. The Rust core uses only the standard library. With Rust 1.85 or later installed, run these commands from the extracted source folder.
+
+```sh
+cargo run --release --locked --offline -- check
+cargo run --release --locked --offline -- motor load
+cargo run --release --locked --offline -- turn 1000 2100 10 0 90
+```
+
+| Question | How to check it | What the model shows |
+| --- | --- | --- |
+| Does the display clear the opening during the entire turn? | [Rust and Python](docs/ENGINEERING.md) | Both endpoints clear. The right side overlaps by 1.11 mm near 12.21°. |
+| Does a slower motor run cooler? | [Rust and OpenModelica](modelica/README.md) | Under the heavier load, speed falls 36% and temperature rise increases 27% against the steady case at 20 s. |
+| Does the pivot complete three cycles? | [Rust and SciPy](docs/PENDULUM.md) | Changing the assumed drag can leave too few crossings to time. |
+| Can a contact calculation give the right speed but the wrong bounce? | [Project Chrono](chrono/README.md) | A deliberately poor setting predicts an 18.04 mm apex where the reference is 6.25 mm. |
+| Does a finite element mesh reproduce a known deflection? | [Open CASCADE and CalculiX](mechanics/README.md) | In a separate beam model, refinement cuts the error from 66.7% to 0.195%. |
+| What happens when a playback sample arrives late? | [TLA+](formal/README.md) and [SystemVerilog](hdl/README.md) | Both agree with the JavaScript timeline across 79,244 transitions. A stale sample freezes the cursor until reset. |
+
+[Run all engineering checks](docs/ENGINEERING.md) or [inspect the verified results](docs/checked-run.json). The tabletop studies use hypothetical inputs. Their results cannot establish how a person in a suit would move, what loads the shell could carry or how long a battery would last.
+
+HTML packages the offline interface, fonts and model data. The browser can render the display with WebGL or the CPU. The motor charts replay Rust output. GitHub excludes the generated pages from language statistics. The editable templates remain visible.
 
 ## What would the suit let someone do?
 

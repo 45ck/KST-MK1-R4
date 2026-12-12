@@ -1,0 +1,62 @@
+{
+  "scope": "Synthetic linear elastic benchmark only",
+  "ocp": "7.8.1.1",
+  "calculix": "2.23",
+  "input": {
+    "length_mm": 120.0,
+    "width_mm": 12.0,
+    "depth_mm": 6.0,
+    "modulus_mpa": 10000.0,
+    "moment_nmm": 30.0
+  },
+  "poisson_ratio": 0,
+  "element": "C3D8",
+  "step_inertia_mm4": 216.0,
+  "exact_tip_mm": -0.1,
+  "reversed_load_rejected": "Tip displacement has wrong sign",
+  "final_order": 1.99159,
+  "meshes": [
+    {
+      "axial_cells": 10,
+      "elements": 20,
+      "tip_mm": -0.03333333,
+      "reaction_nmm": -30.0,
+      "relative_error": 0.6666667
+    },
+    {
+      "axial_cells": 20,
+      "elements": 40,
+      "tip_mm": -0.06666667,
+      "reaction_nmm": -30.0,
+      "relative_error": 0.3333333
+    },
+    {
+      "axial_cells": 40,
+      "elements": 80,
+      "tip_mm": -0.08888889,
+      "reaction_nmm": -30.0,
+      "relative_error": 0.1111111
+    },
+    {
+      "axial_cells": 80,
+      "elements": 160,
+      "tip_mm": -0.0969697,
+      "reaction_nmm": -30.0,
+      "relative_error": 0.030303
+    },
+    {
+      "axial_cells": 160,
+      "elements": 320,
+      "tip_mm": -0.09922481,
+      "reaction_nmm": -30.0,
+      "relative_error": 0.0077519
+    },
+    {
+      "axial_cells": 320,
+      "elements": 640,
+      "tip_mm": -0.09980507,
+      "reaction_nmm": -30.0,
+      "relative_error": 0.0019493
+    }
+  ]
+}

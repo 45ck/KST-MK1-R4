@@ -1,0 +1,194 @@
+{
+  "scope": "Off-body numerical and software benchmarks. No measurements of physical hardware.",
+  "date_sydney": "2026-12-13",
+  "command": "python engineering.py --all",
+  "environment": {
+    "os": "Linux x86-64",
+    "Rust": "1.85.1",
+    "Python": "3.12.16",
+    "Node": "24.24.0",
+    "Icarus": "12.0",
+    "Chromium": "158.0.8127.0, software WebGL via SwiftShader",
+    "Playwright": "1.62.0",
+    "PyChrono": "9.0.1",
+    "CalculiX": "2.23",
+    "Open CASCADE Python": "7.8.1.1"
+  },
+  "suites": [
+    "browser",
+    "chrono",
+    "formal",
+    "hdl",
+    "mechanics",
+    "modelica",
+    "python",
+    "rust",
+    "viewer-data"
+  ],
+  "checks": {
+    "format": "pass",
+    "clippy": "pass",
+    "cargo-tests": "pass",
+    "release": "pass",
+    "records": "pass",
+    "unittest": "pass",
+    "footprints": "pass",
+    "motor-data": "pass",
+    "viewer-build": "pass",
+    "modelica": "pass",
+    "beam": "pass",
+    "beam-tests": "pass",
+    "chrono": "pass",
+    "tlc": "pass",
+    "systemverilog": "pass",
+    "lab": "pass",
+    "controls": "pass",
+    "motor-panel": "pass",
+    "webgl": "pass"
+  },
+  "tests": {
+    "Rust": 20,
+    "Python record and runner": 11,
+    "Python beam": 5
+  },
+  "comparison": {
+    "modelica": {
+      "openmodelica": "v1.28.0-dev.beta.1.19+ge970447.cmake",
+      "solver": "ida",
+      "samples_per_case": 2001,
+      "absolute_tolerance": 1e-06,
+      "negative_controls_rejected": 4,
+      "max_absolute_difference": {
+        "steady": {
+          "current_A": 3.116563007665718e-09,
+          "speed_rad_s": 4.8980822953126335e-08,
+          "rise_K": 2.792496900383412e-09,
+          "input_J": 5.545128800577004e-09,
+          "work_J": 9.623242647194274e-09,
+          "room_J": 1.02123323131309e-08,
+          "residual_J": 4.2356502305551664e-08
+        },
+        "brake": {
+          "current_A": 5.0274034935071654e-09,
+          "speed_rad_s": 4.8980822953126335e-08,
+          "rise_K": 5.074544340288867e-09,
+          "input_J": 5.545128800577004e-09,
+          "work_J": 2.138546051355661e-08,
+          "room_J": 1.6214460885066728e-08,
+          "residual_J": 8.877390304855247e-08
+        },
+        "load": {
+          "current_A": 3.116563007665718e-09,
+          "speed_rad_s": 4.8980822953126335e-08,
+          "rise_K": 3.2138816052906805e-09,
+          "input_J": 5.545128800577004e-09,
+          "work_J": 2.656762987385264e-08,
+          "room_J": 1.2515268821289283e-08,
+          "residual_J": 7.061227624838295e-08
+        }
+      }
+    },
+    "tlc": {
+      "solver": "TLC 2.19",
+      "states": 3602,
+      "events": 22,
+      "edges": 79244,
+      "seekCases": 4326002,
+      "negativeControls": {
+        "stale": {
+          "sequence": [
+            "play",
+            "stale"
+          ],
+          "expected": "fault/0",
+          "observed": "playing/1"
+        },
+        "boundary": {
+          "sequence": [
+            "play",
+            "limit"
+          ],
+          "expected": "playing/1",
+          "observed": "fault/0"
+        },
+        "reset": {
+          "sequence": [
+            "badSeek",
+            "reset"
+          ],
+          "expected": "paused/0",
+          "observed": "fault/0"
+        },
+        "noEventualReset": "temporal counterexample"
+      },
+      "scope": "Offline replay only. Liveness depends on valid samples and user reset."
+    },
+    "systemverilog": {
+      "status": "PASS",
+      "states": 3602,
+      "eventClasses": 22,
+      "edges": 79244,
+      "checkedClockEdges": 292901,
+      "rejectedMutants": {
+        "stale": "row=3 expected=3/0 actual=1/1",
+        "retry": "row=4 expected=3/0 actual=0/0",
+        "skip": "row=8 expected=3/1 actual=1/3",
+        "end": "row=1210 expected=2/1200 actual=1/1200"
+      }
+    }
+  },
+  "other_results": {
+    "release": [
+      "pendulum: 810 dry + 40 drag cases agree, maximum period error 2.214e-11 s",
+      "DC bench: 3 scenarios x 2001 samples, max energy residual 3.060e-9 J, scaled step difference 3.485e-9, linear reference 2.475e-9",
+      "Display: 2,000 projections agree with the Python mesh study, maximum rounded gap difference 4.976e-7 mm"
+    ],
+    "footprints": [
+      "Checked 5 planar hulls and 166 extreme points."
+    ],
+    "motor-data": [
+      "All 6,003 chart samples match the Rust traces at five decimal places."
+    ],
+    "viewer-build": [
+      "The offline page matches the source, meshes and motor data."
+    ],
+    "lab": [
+      "Passed [1440, 1024, 768, 390, 320] offline, C067, J114 and 560 pairs of contact totals by model and position."
+    ],
+    "controls": [
+      "320 pass",
+      "390 pass",
+      "768 pass",
+      "1250 pass"
+    ],
+    "motor-panel": [
+      "PASS. Three scenarios, 18,009 plotted values, five widths, pause, seek, return and resume."
+    ],
+    "webgl": [
+      "R4 rest min overlap 0.9962 max mean RGB error 3.204",
+      "R4 highlight min overlap 0.9962 max mean RGB error 2.742",
+      "R4 reach min overlap 0.9957 max mean RGB error 2.884",
+      "R1 reach min overlap 0.9958 max mean RGB error 2.884",
+      "R3 C067 min overlap 0.9957 max mean RGB error 0.676",
+      "R4 C067 min overlap 0.9952 max mean RGB error 0.647",
+      "R4 J114 crown min overlap 0.9972 max mean RGB error 0.677",
+      "R4 J114 jaw min overlap 0.9967 max mean RGB error 0.959",
+      "camera orbit min overlap 0.9966 max mean RGB error 0.922",
+      "context loss min overlap 0.9966 max mean RGB error 0.922",
+      "rest after loss min overlap 0.9963 max mean RGB error 2.742",
+      "forced CPU min overlap 1.0000 max mean RGB error 0.000",
+      "no WebGL min overlap 1.0000 max mean RGB error 0.000"
+    ]
+  },
+  "evidence": {
+    "chrono/results.json": "778be4b7600d153c2faa50bf2d79f588108a8b345af5459f449aac04a63f5997",
+    "mechanics/reference.json": "117bbeead9e2511826f352e349dc0ad9d0bd1c21d91e2631e14fc3b0f0c8f713",
+    "Kestrel-Lab.html": "3bd908cf92787e1bee13fd5a78605fd1497dd5eb0f8788edd7b639357ae87a45",
+    "viewer/motor-data.json": "02819f6351be9c4045a85817890c035c5a6dfeb14d736c70334baf72048822e3",
+    "aperture/footprints.csv": "e538c24464174b5aec99d0e21a6b89d68c4c86f94b2b0ff5d17d4b81f61e07a7"
+  },
+  "retries": [
+    "The initial controls run crashed in Chromium. All checks were rerun."
+  ],
+  "limits": "Shared model assumptions, sampled states and software rendering only. No calibration, hardware certification or suit performance claim."
+}

@@ -3,7 +3,7 @@ Wayrest Advanced Research • Wayrest Technology and Kestrel contributors, 2026
 https://github.com/45ck/KST-MK1-R4
 
 Code and technical documentation
-The project’s original Python, JavaScript, HTML and documentation are released under the Apache License, Version 2.0. The full licence is in LICENSE.
+The project’s original Rust, Modelica, Python, SystemVerilog, TLA+, JavaScript, HTML and documentation are released under the Apache License, Version 2.0. The full licence is in LICENSE.
 
 Visual assets and data
 The project’s original meshes, renderings and numerical datasets, including the GLB, NPZ, PNG, CSV and JSON files and corresponding content embedded in the viewer, are released under Creative Commons Attribution 4.0 International.

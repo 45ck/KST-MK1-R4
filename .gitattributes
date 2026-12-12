@@ -4,3 +4,9 @@
 *.woff binary
 *.png binary
 *.npz binary
+
+# Standalone exports, built by viewer/build.py and control/verify.cjs
+Kestrel-Lab.html linguist-generated=true
+control/timeline.html linguist-generated=true
+viewer/motor-data.json linguist-generated=true
+aperture/footprints.csv linguist-generated=true
