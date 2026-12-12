@@ -2,38 +2,40 @@
 
 ![Three views of the Kestrel R4 model, from the clothed wearer through the exposed frame to the complete shell](images/kestrel.png)
 
-**Could a person inside a suit this big raise an arm without the wrist hitting the helmet?** In one of our tests the total number of equipment contacts went down, yet the right cuff touched two parts of the helmet. You can replay that exact pose.
+**R5 clears the wearer at rest. The right shoulder still touches the flight garment as soon as the arm starts to rise.** In the normal simulation, the first contact we found occurs at 1.223 s, after just 0.32° of rotation.
 
-[Download the offline lab](https://github.com/45ck/KST-MK1-R4/raw/refs/heads/main/Kestrel-Lab.html) · [Download the R4 model](https://github.com/45ck/KST-MK1-R4/raw/refs/heads/main/assets/Kestrel-HX-R4.glb) · [Get the full source](https://github.com/45ck/KST-MK1-R4/archive/refs/heads/main.zip)
+[Download the offline lab](https://github.com/45ck/KST-MK1-R4/raw/refs/heads/main/Kestrel-Lab.html) · [Download R5 in GLB format](https://github.com/45ck/KST-MK1-R4/raw/refs/heads/main/assets/Kestrel-HX-R5.glb) · [Print the paper display](observations/display/Kestrel-Tabletop.pdf) · [Get the full source](https://github.com/45ck/KST-MK1-R4/archive/refs/heads/main.zip)
 
-Kestrel is an open-source study of a human-scale, powered space suit. **Mark I** is the first design generation. **Genesis** is its codename. **R4** is the fourth revision of the digital model. Earlier files use **HX** for the suit.
+Kestrel is an open-source study of a human-scale powered space suit. **Mark I** is the first design generation. **Genesis** is its codename. The repository keeps its R4 name so existing links work. Earlier drawings use **HX** for the suit.
 
-The Rust core tests a rotating display, a passive pivot and a simulated motor. Python and independent solvers check the calculations. No physical suit has been built or worn. **Fit, strength and protection remain unverified.**
+Rust simulates a tabletop display with two powered pivots. The [R5 rig](docs/RIG.md) maps those angles to the digital shoulders and checks the full drawing for contacts. The rest of the body stays still. The simulation does not apply contact forces. **No physical suit has been built or worn. Fit, strength and protection remain unverified.**
 
 ## Try it in a minute
 
-Save [Kestrel-Lab.html](Kestrel-Lab.html) and open it in a browser. GitHub’s file preview cannot run the lab. The downloaded file works offline.
+Save [Kestrel-Lab.html](Kestrel-Lab.html) and open it in a browser. The downloaded file works offline.
 
-1. Select **Wearer**, then **Frame**, then **Full suit**. Drag either view to turn both models together.
-2. Select **R3 shin · C067**. The right foot touches the revised shin. Switch to **R4 · Retest** to see the same pair clear.
-3. Select **R4 cuff · J114**. The equipment count falls from 134 to 132. Under **Inspect a pair**, compare 22/70 and 22/72. Both are new contacts.
-4. Select **Rest** and **Highlight pairs**. Orange marks entire groups with contact. The colour cannot tell you the depth or severity of a crossing.
-5. Open **Motor test**. Choose **More load** and compare **10 s** with **20 s**. The motor slows down as it heats up. Select **Brake** to see why the temperature stays above ambient after the rotor stops.
+1. Open **R5 rig**. At zero seconds, choose **Wearer**, **Frame** and **Full suit**. Drag the model to turn it.
+2. Select **First flagged sample**. The viewer isolates the garment and right shoulder dome at 1.3 s. A separate search at 1 ms intervals finds this contact earlier.
+3. Select **Power cut**, then **Largest error**. At 4.7 s the arms are 83.4° from the target. Drag the time control past 7 s to see recovery.
+4. In **Motion lab**, replay **R4 cuff · J114**. The total falls from 134 to 132, yet the cuff touches two new helmet groups. [R5 clears these two pairs](docs/R5.md) while other contacts remain.
+5. Open **Motor test** and choose **More load**. Compare 10 s with 20 s to see how heat affects speed in the single-motor experiment.
 
-The [GLB](assets/Kestrel-HX-R4.glb) has 74 named groups and 56,432 triangles. It opens as a static model in Blender. The motion lab applies the poses.
+The static [R5 GLB](assets/Kestrel-HX-R5.glb) has 74 named groups and 66,732 triangles. The [R4 GLB](assets/Kestrel-HX-R4.glb) has the same groups and 56,432 triangles. The offline lab supplies the motion.
 
 ## Run the engineering studies
 
-Software 0.2 keeps the R4 geometry. The Rust core uses only the standard library. With Rust 1.85 or later installed, run these commands from the extracted source folder.
+Software 0.3 includes R5 and preserves the earlier drawings. The Rust core uses only the standard library. With Rust 1.85 or later installed, run these commands from the extracted source folder.
 
 ```sh
 cargo run --release --locked --offline -- check
 cargo run --release --locked --offline -- motor load
-cargo run --release --locked --offline -- turn 1000 2100 10 0 90
+cargo run --release --locked --offline -- rig outage
+cargo run --release --locked --offline -- turn r5 1000 2100 10 0 90
 ```
 
 | Question | How to check it | What the model shows |
 | --- | --- | --- |
+| How far can the pivots follow the target? | [Rust, SciPy and mesh replay](docs/RIG.md) | Peak sampled error is 11.54° in the normal run, 49.36° with limited energy and 83.39° during the outage. |
 | Does the display clear the opening during the entire turn? | [Rust and Python](docs/ENGINEERING.md) | Both endpoints clear. The right side overlaps by 1.11 mm near 12.21°. |
 | Does a slower motor run cooler? | [Rust and OpenModelica](modelica/README.md) | Under the heavier load, speed falls 36% and temperature rise increases 27% against the steady case at 20 s. |
 | Does the pivot complete three cycles? | [Rust and SciPy](docs/PENDULUM.md) | Changing the assumed drag can leave too few crossings to time. |
@@ -41,9 +43,9 @@ cargo run --release --locked --offline -- turn 1000 2100 10 0 90
 | Does a finite element mesh reproduce a known deflection? | [Open CASCADE and CalculiX](mechanics/README.md) | In a separate beam model, refinement cuts the error from 66.7% to 0.195%. |
 | What happens when a playback sample arrives late? | [TLA+](formal/README.md) and [SystemVerilog](hdl/README.md) | Both agree with the JavaScript timeline across 79,244 transitions. A stale sample freezes the cursor until reset. |
 
-[Run all engineering checks](docs/ENGINEERING.md) or [inspect the verified results](docs/checked-run.json). The tabletop studies use hypothetical inputs. Their results cannot establish how a person in a suit would move, what loads the shell could carry or how long a battery would last.
+[Run all engineering checks](docs/ENGINEERING.md) or [inspect the software checks](docs/checked-0.3.json). The tabletop studies use hypothetical inputs. Their results cannot establish how a person in a suit would move, what loads the shell could carry or how long a battery would last.
 
-HTML packages the offline interface, fonts and model data. The browser can render the display with WebGL or the CPU. The motor charts replay Rust output. GitHub excludes the generated pages from language statistics. The editable templates remain visible.
+HTML packages the offline interface, fonts and model data. The browser can render the display with WebGL or the CPU. The motor and rig charts replay Rust output. [Git attributes](.gitattributes) mark generated pages for exclusion from language statistics. The editable templates remain visible.
 
 ## What would the suit let someone do?
 
@@ -80,7 +82,10 @@ The same clothed reference appears in every revision. A strict crossing means a 
 | R1 | 25 | 25 | Two pieces lost every contact with other equipment. |
 | R2 | 55 | 57 | All 1,174 original contacts between equipment pieces remained at rest. |
 | R3 | 32 | 34 | The first 112 positions hid the shin problem in C067. |
-| **R4** | **36** | **38** | Restoring both lower-leg groups cleared C067. Four crossings returned at rest. |
+| R4 | 36 | 38 | Restoring both lower-leg groups cleared C067. Four crossings returned at rest. |
+| **R5** | **0** | **0** | All 123 pairs between equipment groups remained at rest. C067 and the two specific J114 pairs are clear. |
+
+**R5 compared with R4.** Of 752 matched positions, 718 had fewer wearer contacts, 27 had the same count and 7 had more. Only four were clear, including rest. [See the seven regressions and the limits of this comparison](docs/R5.md).
 
 R4 had fewer wearer contacts than the original in all **512 additional positions** with movement and alignment varied separately. Every position retained contact. In a separate **128-case** study that varied both together, J114 introduced two equipment contacts. These are sampled positions, not an estimate of real-world reliability.
 
@@ -88,7 +93,7 @@ R4 had fewer wearer contacts than the original in all **512 additional positions
 
 ## Contribute
 
-A useful first contribution is a smaller example of J114 or a test that catches a missed position between samples. Include the group IDs, the input pose, expected and observed pairs, and a command that reproduces the result. Preserve the original reference for comparison.
+A useful first contribution is a reproducible correction for pair 1/49 at the start of the reach or a method for detecting contact between samples. Include the group IDs, the input pose, expected and observed pairs, and a command that reproduces the result. Preserve the original reference for comparison.
 
 ## Licences
 

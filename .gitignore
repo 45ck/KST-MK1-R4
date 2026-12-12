@@ -23,3 +23,5 @@ fit/intersections.json
 # Rust build products and optional experiment outputs
 /target/
 /output/
+!/observations/display/Kestrel-Tabletop.pdf
+/var/cache/fontconfig/

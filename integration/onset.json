@@ -1,0 +1,59 @@
+{
+  "scope": "501 samples per distinct supply, 1.000 to 1.500 s inclusive. Earlier contacts between samples remain possible. Outage matches nominal here.",
+  "nominal": {
+    "wearer": {
+      "last_clear_ms": 1222,
+      "first_hit_ms": 1223,
+      "arm_deg": 0.321295,
+      "pairs": [
+        [
+          1,
+          49
+        ]
+      ]
+    },
+    "equipment": {
+      "last_clear_ms": 1433,
+      "first_hit_ms": 1434,
+      "arm_deg": 2.731983,
+      "pairs": [
+        [
+          35,
+          50
+        ],
+        [
+          38,
+          54
+        ]
+      ]
+    }
+  },
+  "limited": {
+    "wearer": {
+      "last_clear_ms": 1223,
+      "first_hit_ms": 1224,
+      "arm_deg": 0.324791,
+      "pairs": [
+        [
+          1,
+          49
+        ]
+      ]
+    },
+    "equipment": {
+      "last_clear_ms": 1434,
+      "first_hit_ms": 1435,
+      "arm_deg": 2.740396,
+      "pairs": [
+        [
+          35,
+          50
+        ],
+        [
+          38,
+          54
+        ]
+      ]
+    }
+  }
+}

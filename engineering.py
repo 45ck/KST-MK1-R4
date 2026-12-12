@@ -13,7 +13,7 @@ import sys
 import time
 
 ROOT = Path(__file__).resolve().parent
-SUITES = ("rust", "python", "viewer-data", "modelica", "mechanics", "chrono", "formal", "hdl", "browser")
+SUITES = ("rust", "python", "viewer-data", "modelica", "mechanics", "chrono", "rig", "formal", "hdl", "browser")
 FLAGS = ("--locked", "--offline")
 
 
@@ -46,7 +46,7 @@ def plan(selected, env):
         yield Step("rust", "clippy", ("cargo", "clippy", *FLAGS, "--all-targets", "--", "-D", "warnings"))
         yield Step("rust", "cargo-tests", ("cargo", "test", *FLAGS))
         yield Step("rust", "release", ("cargo", "run", "--release", *FLAGS, "--", "check"))
-    elif selected.intersection(("modelica", "viewer-data")):
+    elif selected.intersection(("modelica", "viewer-data", "rig")):
         yield Step("build", "release", ("cargo", "build", "--release", *FLAGS, "--bin", "kestrel"))
     if "python" in selected:
         yield Step("python", "records", (py, "verify.py"))
@@ -63,6 +63,14 @@ def plan(selected, env):
         yield Step("mechanics", "beam-tests", (py, "mechanics/test_check.py", "-v"))
     if "chrono" in selected:
         yield Step("chrono", "chrono", (env.get("PYCHRONO_PYTHON") or py, "chrono/check.py", "--json"))
+    if "rig" in selected:
+        yield Step("rig", "r5-geometry", (py, "fit/build_r5.py"))
+        yield Step("rig", "r5-contacts", (py, "fit/audit_r5.py"))
+        yield Step("rig", "r5-glb", (py, "glb/test_export.py", "-v"))
+        yield Step("rig", "r5-scale", (py, "observations/display/verify.py"))
+        yield Step("rig", "independent-dynamics", (py, "integration/check_rig.py", "--binary", binary), True)
+        yield Step("rig", "mesh-replay", (py, "integration/replay.py", "--binary", binary), True)
+        yield Step("rig", "contact-onset", (py, "integration/onset.py"))
     if "formal" in selected:
         yield Step("formal", "tlc", ("node", "formal/check.cjs"))
     if "hdl" in selected:
@@ -71,12 +79,13 @@ def plan(selected, env):
         yield Step("browser", "lab", (py, "viewer/test_view.py"))
         yield Step("browser", "controls", (py, "control/ui.py"))
         yield Step("browser", "motor-panel", (py, "viewer/test_motor.py"))
+        yield Step("browser", "rig-panel", (py, "viewer/test_rig.py"))
         yield Step("browser", "webgl", (py, "viewer/test_webgl.py"))
 
 
 def incomplete(name, output):
     """Some test frameworks exit successfully even if no tests actually ran."""
-    if name in {"unittest", "beam-tests"} and not re.search(r"Ran [1-9]\d* tests? in ", output):
+    if name in {"unittest", "beam-tests", "r5-glb"} and not re.search(r"Ran [1-9]\d* tests? in ", output):
         return "No Python tests ran"
     if name == "cargo-tests" and not re.search(r"test result: ok\. [1-9]\d* passed", output):
         return "No Rust tests ran"
@@ -129,7 +138,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False, epilog="""
 Default: Rust formatting, Clippy, tests and release checks. Requires Python 3.10+
 and Rust with rustfmt and Clippy. Cargo runs offline. Select --all for Python
-records and hulls, viewer data, Modelica, CAD/FEA, Chrono, TLC, HDL and browser
+records, R5 geometry and rig, viewer data, Modelica, CAD/FEA, Chrono, TLC, HDL and browser
 tests. External suites require their own tools. Set OMC, PYCHRONO_PYTHON,
 TLA2TOOLS_JAR, CHROMIUM or CHROME_BIN as needed. Cargo uses CARGO_TARGET_DIR
 or the local target folder. Any missing or failed check gives a nonzero exit.

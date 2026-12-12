@@ -1,6 +1,6 @@
 # Research record
 
-**Use R4 as a digital reference.** It fixes one reproducible shin contact, but the cuff can still reach the helmet. The model contains a single clothed, 1.95 m human reference. It does not establish that anyone could wear the assembly.
+**Start with [R5](R5.md) for the current model.** The following record preserves R4 as the comparison drawing. It fixes one reproducible shin contact, but the cuff can still reach the helmet. The model contains a single clothed, 1.95 m human reference. It does not establish that anyone could wear the assembly.
 
 ## What the lab counts
 
@@ -8,7 +8,7 @@ The test starts with 12 groups of wearer geometry and 62 groups of equipment. Th
 
 - A **strict crossing** requires an edge of one triangle to pass through the interior of another. The [original reference](../fit/reference.json) records 59 crossing pairs at rest and 9,249 crossing triangle pairs.
 - A **contact** includes touching surfaces. A second method found all 59 crossing pairs plus two ankle touches. The [pose study](../poses/summary.md) explains that difference.
-- A **piece** is a connected region of the equipment mesh. There are 646 pieces. The test for a newly isolated piece asks whether it lost all contact with its equipment neighbours. Touching triangles cannot establish a working joint.
+- A **piece** is a connected region of the equipment mesh. The R4 input has 646 pieces. The test for a newly isolated piece asks whether it lost all contact with its equipment neighbours. Touching triangles cannot establish a working joint.
 - A **new pair** compares two drawings at the same position. A pair can be new in one position even when it occurs elsewhere on both drawings.
 
 ## Why the selected drawing has more crossings than R1
@@ -56,8 +56,8 @@ Every grid is deterministic. The case counts are not probabilities. A surface te
 
 | Priority | Question | Evidence that would help |
 | --- | --- | --- |
-| 1 | Can the cuff clear the helmet without bringing back four wearer contacts? | A smaller J114 example, neighbouring poses and a same-position comparison that keeps C067 clear |
-| 2 | Which of the 36 resting crossings and 104 changes to contacts between pieces are intentional? | An annotated list with one decision per pair, retaining unresolved cases |
+| 1 | Can the right shoulder clear the garment when the display pivots? | Recheck 1/49 at 1.222 and 1.223 s, then replay all three traces, C067 and J114 |
+| 2 | Can the seven worse R5 positions improve without moving a problem elsewhere? | Retest all 752 positions and the individual equipment pieces. Keep the digital wearer unchanged |
 | 3 | Can the coarse motion grid miss an earlier contact? | A continuous or adaptively sampled path checked against an independent reference |
 | 4 | Do the tabletop calculations predict a real observation? | Independent off-body measurements taken after fixing the simulated inputs and prediction |
 | 5 | Does the viewer work for more people and devices? | Observed tasks on physical touch devices and additional browsers, plus keyboard and assistive-technology review |

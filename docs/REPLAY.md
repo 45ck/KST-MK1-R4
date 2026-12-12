@@ -4,9 +4,9 @@ For the Rust core and cross-tool checks, see [Run the engineering studies](ENGIN
 
 ## Explore the model
 
-Download the [source archive](https://github.com/45ck/KST-MK1-R4/archive/refs/heads/main.zip) and extract it. Open `Kestrel-Lab.html` in a desktop browser. It contains the renderer, five drawings, 112 shared positions and two extra examples. No server or account is required.
+Download the [source archive](https://github.com/45ck/KST-MK1-R4/archive/refs/heads/main.zip) and extract it. Open `Kestrel-Lab.html` in a desktop browser. The motion comparison covers five historical drawings, 112 shared positions and two extra examples. Select **R5 rig** to see the latest model and three motion traces. No server or account is required.
 
-The viewer uses a 0.05 mm drawing grid. The tests use the original floating-point coordinates. The colours refer to groups. They cannot indicate penetration depth. The [GLB](../assets/Kestrel-HX-R4.glb) uses metres and Y up. The [input meshes](../fit/) use millimetres and Z up.
+The historical viewer uses a 0.05 mm drawing grid. The R5 rig uses 32-bit coordinates in millimetres. The tests use the original floating-point coordinates. The colours refer to groups. They cannot indicate penetration depth. The [R5 GLB](../assets/Kestrel-HX-R5.glb) uses metres and Y up. The [input meshes](../fit/) use millimetres and Z up.
 
 ## Check saved results
 
@@ -22,7 +22,7 @@ python -m unittest discover -s tests -v
 
 The verifier checks the stored group identities, counters, input hashes and known failures. It does not rerun the entire solver. Keep Python assertions enabled. The tests also reject altered records to exercise the failure paths.
 
-## Recompute the experiments
+## Recompute the original through R4 experiments
 
 Use a working copy. The study scripts write their tables and summaries alongside their inputs. Install Node.js for the JavaScript calculations. The recorded environment used Node.js 24.24.0 with no npm packages.
 
@@ -40,18 +40,24 @@ python replay.py --all
 
 The order matters. R1 and R2 use the alternative drawings produced by `fit/reshape.py` and `fit/affine.py`. R3 uses the selected group changes. R4 replays the C067 counterexample from the challenge data. Solver and collision-library versions can affect exact choices. For a changed result, compare group IDs and coordinates before updating the expected values.
 
+## Test R5
+
+Install the [rig dependencies](ENGINEERING.md) and run `python engineering.py --suite rig`. The [R5 record](R5.md) describes exact comparisons and separate regeneration commands. The legacy replay above preserves the earlier tests.
+
 ## Regenerate the public files
 
 ```sh
 python glb/build_r4.py
 python glb/check_r4.py
+python glb/build_r4.py --r5
+python glb/check_r4.py --r5
 python viewer/build.py
 ```
 
 The GLB reader checks each vertex, mesh name, triangle order, colour and normal. It deliberately changes one vertex by 1 mm and confirms the check fails. To verify the import independently, use Blender 4.3.2.
 
 ```sh
-blender -b --factory-startup -t 1 --python-exit-code 1 -P glb/import_check_r4.py
+blender -b --factory-startup -t 1 --python-exit-code 1 -P glb/import_check_r4.py -- --r5
 ```
 
 ## Check the browser controls
@@ -65,6 +71,7 @@ export CHROME_BIN="$CHROMIUM"
 python viewer/test_view.py
 python control/ui.py
 python viewer/test_motor.py
+python viewer/test_rig.py
 python viewer/test_webgl.py
 python docs/overview.py
 ```

@@ -22,7 +22,7 @@ WebGLRenderingContext.prototype.bufferData = function(...args) {
 # The reference uses the same camera and transformed geometry as the actual draw.
 # Pixel differences can arise from antialiasing, precision and edge fill rules.
 COMPARE = """
-() => displays.map(d => {
+rig => (rig ? [window.rigDisplay] : displays).map(d => {
     const actual = d.canvas, expected = document.createElement('canvas');
     const w = expected.width = actual.width, h = expected.height = actual.height;
     Studio.cpu(expected.getContext('2d'),d.groups)(expected, d.latest);
@@ -44,9 +44,9 @@ COMPARE = """
 """
 
 
-def check_frame(page, label, renderers, expected_uploads):
-    results = page.evaluate(COMPARE)
-    assert len(results) == len(renderers) == 2
+def check_frame(page, label, renderers, expected_uploads, *, rig=False):
+    results = page.evaluate(COMPARE, rig)
+    assert len(results) == len(renderers) == (1 if rig else 2)
     for pane, (score, mode) in enumerate(zip(results, renderers)):
         assert score['renderer'] == mode, (label, pane, score)
         assert score['pixels'] > 1000, (label, pane, score)
@@ -56,6 +56,55 @@ def check_frame(page, label, renderers, expected_uploads):
     assert page.evaluate('uploads') == expected_uploads, (label, 'wrong geometry upload count')
     print(label, 'min overlap %.4f' % min(r['overlap'] for r in results),
           'max mean RGB error %.3f' % max(r['meanError'] for r in results))
+
+
+def check_rig(page):
+    # The R5 canvas is lazy. Capture its actual draw camera and group arrays
+    # without altering geometry, update keys or the WebGL implementation.
+    page.evaluate("""() => {
+        const create = Studio.create;
+        Studio.create = (cv, groups) => {
+            const view = create(cv, groups);
+            if(cv.id==='rigCanvas'){
+                window.rigDisplay = view;
+                const draw = view.draw;
+                view.draw = (canvas, camera) => {
+                    view.latest = camera;
+                    draw(canvas, camera);
+                };
+            }
+            return view;
+        };
+    }""")
+    page.click('#rigTab')
+    assert page.evaluate('webglContexts.size') == 3
+    check_frame(page, 'R5 rest', ['webgl'], 16, rig=True)
+    before = page.evaluate("Array.from(rigDisplay.groups[21].v.slice(0,3))")
+
+    def seek(t):
+        page.locator('#rigTime').evaluate("""(el,time) => {
+            el.value=time;
+            el.dispatchEvent(new Event('input'));
+        }""", t)
+        assert page.get_attribute('#rigCanvas', 'data-sample') == str(round(t * 10))
+
+    seek(3.5)
+    assert page.evaluate("Array.from(rigDisplay.groups[21].v.slice(0,3))") != before
+    check_frame(page, 'R5 reach', ['webgl'], 17, rig=True)
+    page.click('#rigColour')
+    check_frame(page, 'R5 contacts', ['webgl'], 18, rig=True)
+    page.click('#rigOutage')
+    seek(5.5)
+    assert page.inner_text('#rigMode') == 'Supply off'
+    check_frame(page, 'R5 outage', ['webgl'], 20, rig=True)
+    page.evaluate("""() => {
+        const gl = [...webglContexts][2];
+        gl.getExtension('WEBGL_lose_context').loseContext();
+    }""")
+    page.wait_for_function("() => rigDisplay.canvas.dataset.renderer === 'cpu'", timeout=5000)
+    check_frame(page, 'R5 context loss', ['cpu'], 20, rig=True)
+    seek(8.3)
+    check_frame(page, 'R5 recovery after loss', ['cpu'], 20, rig=True)
 
 
 def main():
@@ -113,6 +162,7 @@ def main():
         check_frame(page, 'context loss', ['webgl', 'cpu'], 14)
         page.click('#rest')
         check_frame(page, 'rest after loss', ['webgl', 'cpu'], 15)
+        check_rig(page)
         load('?gpu=0')
         check_frame(page, 'forced CPU', ['cpu', 'cpu'], 0)
         page.add_init_script("""
