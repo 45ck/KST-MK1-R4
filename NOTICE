@@ -6,7 +6,7 @@ Code and technical documentation
 The project’s original Rust, Modelica, Python, SystemVerilog, TLA+, JavaScript, HTML and documentation are released under the Apache License, Version 2.0. The full licence is in LICENSE.
 
 Visual assets and data
-The project’s original meshes, renderings and numerical datasets, including the GLB, NPZ, PNG, CSV and JSON files and corresponding content embedded in the viewer, are released under Creative Commons Attribution 4.0 International.
+The project’s original meshes, renderings and numerical datasets, including the GLB, NPZ, PNG, PDF, CSV and JSON files and corresponding content embedded in the viewer, are released under Creative Commons Attribution 4.0 International.
 https://creativecommons.org/licenses/by/4.0/
 Suggested credit
 Kestrel Mark I — Genesis, Wayrest Technology and Kestrel contributors, https://github.com/45ck/KST-MK1-R4, CC BY 4.0. Identify any changes.
@@ -18,3 +18,5 @@ Inter — Copyright 2016 and 2020 The Inter Project Authors
 The bundled WOFF files and their embedded copies retain SIL Open Font License 1.1 terms. See viewer/barlow-condensed-OFL.txt, viewer/dm-mono-OFL.txt and viewer/inter-OFL.txt.
 
 The project licences apply only to material the contributors can license. References to other works identify creative influences. No game franchise, character, trademark or third-party artwork is licensed by this project. No affiliation or endorsement is implied.
+
+The R5 study edits original Kestrel display geometry with Manifold, NumPy and SciPy. These libraries and the optional readers and simulators are external tools. They retain their own licences.

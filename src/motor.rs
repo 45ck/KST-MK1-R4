@@ -1,15 +1,15 @@
 //! Transient DC motor on a hypothetical inertial bench. See modelica/README.md.
 use std::fmt::Write;
 
-const R0: f64 = 2.0;
-const ALPHA: f64 = 0.003;
-const L: f64 = 0.04;
-const K: f64 = 0.045;
-const J: f64 = 0.0015;
-const B: f64 = 0.0003;
+pub(crate) const R0: f64 = 2.0;
+pub(crate) const ALPHA: f64 = 0.003;
+pub(crate) const L: f64 = 0.04;
+pub(crate) const K: f64 = 0.045;
+pub(crate) const J: f64 = 0.0015;
+pub(crate) const B: f64 = 0.0003;
 const LOAD: f64 = 0.0005;
-const CAPACITY: f64 = 12.0;
-const COOLING: f64 = 0.25;
+pub(crate) const CAPACITY: f64 = 12.0;
+pub(crate) const COOLING: f64 = 0.25;
 const OUTPUT_DT: f64 = 0.01;
 const OUTPUTS: usize = 2000;
 const SWITCH: usize = OUTPUTS / 2;
@@ -38,13 +38,19 @@ impl Case {
 // work on the external viscous load, heat rejected to the room.
 type State = [f64; 6];
 
+/// Shared constitutive law for the single-motor and coupled tabletop studies.
+pub(crate) fn resistance_and_loss(i: f64, w: f64, rise: f64, alpha: f64) -> (f64, f64) {
+    let r = R0 * (1.0 + alpha * rise);
+    (r, r * i * i + B * w * w)
+}
+
 fn rate(y: State, voltage: f64, load: f64, alpha: f64) -> State {
     let [i, w, rise, ..] = y;
-    let r = R0 * (1.0 + alpha * rise);
+    let (r, heat) = resistance_and_loss(i, w, rise, alpha);
     [
         (voltage - r * i - K * w) / L,
         (K * i - (B + load) * w) / J,
-        (r * i * i + B * w * w - COOLING * rise) / CAPACITY,
+        (heat - COOLING * rise) / CAPACITY,
         voltage * i,
         load * w * w,
         COOLING * rise,

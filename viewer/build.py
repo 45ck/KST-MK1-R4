@@ -22,6 +22,9 @@ def pack(name):
     lookup=lookup.reshape(-1)
     assert len(palette)<65536
     buf=[]
+    # R5 has small new triangles at the digital trim lines. A 0.05 mm
+    # grid collapses some of them. Use binary32 world coordinates instead.
+    precise = name == 'r5'
     for i,p in enumerate(parts):
         assert p['layer'] in ('wearer','frame','shell','helmet')
         mask=(index==i)
@@ -39,11 +42,19 @@ def pack(name):
         block=np.zeros((p['count'],10),dtype='<i2')
         block[:,:9]=np.rint(local).reshape(-1,9)
         block[:,9]=lookup[mask].astype(np.uint16).view(np.int16)
-        buf.append(block.tobytes())
+        if precise:
+            data32 = np.empty((p['count'], 10), dtype='<f4')
+            data32[:, :9] = points.reshape(-1,9)
+            data32[:, 9] = lookup[mask]
+            buf.append(data32.tobytes())
+        else:
+            buf.append(block.tobytes())
     # Only the identity, drawing transforms and buffers enter the viewer.
     parts=[{key:p[key] for key in ('id','name','layer','shift','bounds','count','origin')} for p in parts]
     payload={'parts':parts,'palette':palette.tolist(),'total':len(index),'bounds':np.round(np.r_[tri.min((0,1)),tri.max((0,1))],4).tolist(),
         'sha256':hashlib.sha256((src/(name+'.npz')).read_bytes()).hexdigest(),'packed':base64.b64encode(b''.join(buf)).decode()}
+    if precise:
+        payload['encoding'] = 'xyzrgb32'
     return payload
 def read(path):return list(csv.DictReader(path.open(encoding='utf-8-sig')))
 joint_rows = {r['kind']:r for r in read(poses/'mixed.csv') if r['index']=='114'}
@@ -98,6 +109,35 @@ def state(s):
         lo=transform(-bend,0.,np.array([338*side,-22.,1248.]))
         rotations.append([np.column_stack(p).reshape(-1).tolist() for p in [upper,lo]])
     return [family,value,shift,rotations,bend]
+def rig_data():
+    inputs = here.parent / 'integration' / 'telemetry.json'
+    traces = json.loads(inputs.read_text())
+    if set(traces) != {'nominal', 'limited', 'outage'}:
+        raise ValueError('Missing rig scenarios')
+    fields = ('time_s', 'right_deg', 'left_deg', 'target_right_deg', 'target_left_deg',
+              'bus_V', 'remaining_J', 'drawn_J', 'right_rise_K', 'left_rise_K')
+    for scenario, rows in traces.items():
+        if len(rows) != 121 or rows[0]['remaining_J'] <= 0:
+            raise ValueError(f'Incomplete rig trace in {scenario}')
+        for i, row in enumerate(rows):
+            if (not all(np.isfinite(row[key]) for key in fields) or
+                    abs(row['time_s'] - i / 10) > 1e-9 or
+                    row['mode'] not in {'idle', 'tracking', 'limited', 'outage'}):
+                raise ValueError(f'Invalid rig sample {i} in {scenario}')
+            for key, count in [('wearer_pairs', 'wearer_count'), ('added_equipment', 'equipment_count')]:
+                pairs = row[key]
+                if (len(pairs) != len(set(pairs)) or
+                        (len(pairs) != row[count] if key == 'wearer_pairs' else len(pairs) > row[count])):
+                    raise ValueError(f'Invalid {key} count at sample {i}')
+                for pair in pairs:
+                    first, second = divmod(pair, 100)
+                    if not (type(pair) is int and 1 <= first < second <= 74 and second > 12
+                            and (first <= 12) == (key == 'wearer_pairs')):
+                        raise ValueError(f'Invalid {key} identifier at sample {i}')
+    onset = json.loads(inputs.with_name('onset.json').read_text())
+    return {'traces': traces, 'mesh': pack('r5'), 'onset': onset}
+
+
 def build(dest):
     data={'meshes':[records(n) for n in ['mesh','large','linked','stable','review']],'states':list(map(state,configs()))+[state(regression),state(wrist_case)]}
     added=set(data['meshes'][4]['states'][113][2])-set(data['meshes'][0]['states'][113][2])
@@ -105,6 +145,9 @@ def build(dest):
     s=(here/'lab.html').read_text()
     for part in ("html","css","js"):
         s=s.replace("__MOTOR_"+part.upper()+"__", (here/("motor."+part)).read_text())
+        s=s.replace("__RIG_"+part.upper()+"__", (here/("rig."+part)).read_text())
+    payload = json.dumps(rig_data(), separators=(',', ':'), allow_nan=False)
+    s = s.replace("__RIG_DATA__", payload.replace('<', r'\u003c'))
     traces=json.loads((here/"motor-data.json").read_text())
     if set(traces)!={"load","steady","brake"} or any(len(v)!=2001 for v in traces.values()):
         raise ValueError("Incomplete motor data")

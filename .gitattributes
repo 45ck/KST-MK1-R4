@@ -10,3 +10,7 @@ Kestrel-Lab.html linguist-generated=true
 control/timeline.html linguist-generated=true
 viewer/motor-data.json linguist-generated=true
 aperture/footprints.csv linguist-generated=true
+integration/telemetry.json linguist-generated=true
+integration/geometry.json linguist-generated=true
+integration/onset.json linguist-generated=true
+observations/display/Kestrel-Tabletop.pdf binary linguist-generated=true

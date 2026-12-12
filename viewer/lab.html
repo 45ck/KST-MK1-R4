@@ -8,8 +8,9 @@
 @media(max-width:490px){.twin canvas{height:clamp(254px,84vw,389px)}.bar .tools{gap:4px}.bar .tools button{font-size:12px;min-height:41px}.tag{max-width:93px;text-align:right}header b{font-size:19px}.bar{gap:5px}.label b{display:block}.spread .tools button{padding:0 4px}.bar button{padding:0 8px}.score span{font-size:10px}.tools{gap:5px}.bar .tools:first-child{width:100%}.bar .tools:first-child button{flex:1}.bar .tools:last-child{width:100%}.bar .tools:last-child button{flex:1}}
 @media(max-width:440px){.spread .tools button{min-height:42px;font-size:12px;line-height:1.2}.spread .tools{display:grid;grid-template-columns:1fr 1fr}} @media(min-width:861px) and (max-width:1070px){.spread .tools button{font-size:12px;padding:0 7px}}.cases{margin-top:12px}.cases button{flex:1;font-size:13px;padding:6px}button:disabled{opacity:.53;cursor:default}@media(max-width:860px){.cases button{font-size:12px}}
 __MOTOR_CSS__
+__RIG_CSS__
 </style>
-<header><b><svg viewBox="0 0 46 33" aria-hidden="true"><path d="M0 0L18 2 23 9 37 2 46 2 25 18 30 33 13 15 20 15Z" fill="#93ecd7"/><path d="M9 18L23 32 13 29Z" fill="#e9f5f9"/></svg>KESTREL MARK I</b><nav aria-label="Study"><button id="motionTab" aria-pressed="true" aria-controls="motionPanel">Motion lab</button><button id="motorTab" aria-pressed="false" aria-controls="motorPanel">Motor test</button></nav></header>
+<header><b><svg viewBox="0 0 46 33" aria-hidden="true"><path d="M0 0L18 2 23 9 37 2 46 2 25 18 30 33 13 15 20 15Z" fill="#93ecd7"/><path d="M9 18L23 32 13 29Z" fill="#e9f5f9"/></svg>KESTREL MARK I</b><nav aria-label="Study"><button id="motionTab" aria-pressed="true" aria-controls="motionPanel">Motion lab</button><button id="motorTab" aria-pressed="false" aria-controls="motorPanel">Motor test</button><button id="rigTab" aria-pressed="false" aria-controls="rigPanel">R5 rig</button></nav></header>
 <main><div id="motionPanel"><div class="spread"><h1>Where does the suit overlap?</h1><div class="tools"><button id="r1" aria-pressed="true">R1 · Fit</button><button id="r2" aria-pressed="false">R2 · Links</button><button id="r3" aria-pressed="false">R3 · Motion</button><button id="r4" aria-pressed="false">R4 · Retest</button></div></div>
 <div class="grid"><div><div class="twin">
 <div class="pane"><div class="label"><b>HX</b> &nbsp; Original</div><canvas id="a" tabindex="0" aria-label="Original costume. Use the arrow keys to rotate."></canvas><div class="score"><strong id="s1"></strong><span id="t1"></span></div></div>
@@ -19,10 +20,11 @@ __MOTOR_CSS__
 <aside><section><div class="bar" style="margin:0"><h2>Motion test</h2><small id="pos"></small></div>
 <div class="row"><select aria-label="Test position" id="poses"></select></div><div class="row"><button id="back" aria-label="Previous position">−</button><input type="range" min="0" max="113" value="0" id="slider" aria-label="Position index"><button id="next" aria-label="Next position">+</button><button id="rest">Rest</button></div><div id="data" aria-live="polite"></div></section>
 <section><div class="bar" style="margin:0"><h2>Inspect a pair</h2><small id="paircount"></small></div><select id="focus" aria-label="Isolate a pair of groups"></select><p id="detail" aria-live="polite"></p></section>
-<section><small class="orange">DECISION &nbsp; / &nbsp; KEEP IN SIMULATION</small><p id="desc"></p><div class="tools cases"><button id="issue">R3 shin · C067</button><button id="wrist">R4 cuff · J114</button></div><p>Every sampled position still has contact with the digital wearer. No physical fit or protection has been established.</p></section></aside></div>
+<section><small class="orange">DECISION &nbsp; / &nbsp; KEEP IN SIMULATION</small><p id="desc"></p><div class="tools cases"><button id="issue">R3 shin · C067</button><button id="wrist">R4 cuff · J114</button></div><p>Every sampled position in R1–R4 still has contact with the digital wearer. No physical fit or protection has been established.</p></section></aside></div>
 <div class="foot"><details><summary>How to read the results</summary><p>At rest, the large numbers count strict crossings between groups. The second method counts surface touches too. That adds two ankle contacts on the original. Elsewhere only the second method ran. Each pair counts once regardless of how many triangles touch. Colours identify entire groups. They do not locate the exact crossing.</p><p>Both models follow the same 81 arm poses and 30 alignment shifts. C067 is a separate test. Choose R3 shin, then R4 to inspect the same pair. Choose R4 cuff for J114, a separate pose that moves both arms and shifts the equipment. Pairs 22/70 and 22/72 compare the right cuff with two helmet parts. The large scores always refer to the wearer. The camera uses a common scale. The viewer rounds display coordinates to 0.05 mm. All counts come from the original floating-point files.</p></details>
 <footer>KESTREL MARK I &nbsp; / &nbsp; GENESIS<br>Digital display study · 74 groups · 56,432 triangles per model<br>Neutral alignment, arm movement and whole-equipment shifts. No force, injury or performance predictions.</footer></div></div>
 __MOTOR_HTML__
+__RIG_HTML__
 </main>
 <script>__RENDER__
 const DATA=__DATA__;
@@ -119,4 +121,6 @@ for(let id of ['a','b']){let c=$(id),pt=null;c.onpointerdown=e=>{pt=[e.clientX,e
 c.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();az+=(e.key==='ArrowLeft'?-.22:e.key==='ArrowRight'?.22:0);el=Studio.clamp(el+(e.key==='ArrowUp'?.15:e.key==='ArrowDown'?-.15:0),-1.25,1.25);later()}}}
 refresh();window.addEventListener('resize',later);document.fonts.ready.then(later)
 </script>
-<script>__MOTOR_JS__</script></html>
+<script>__MOTOR_JS__</script>
+<script type="application/json" id="rigInput">__RIG_DATA__</script>
+<script>__RIG_JS__</script></html>

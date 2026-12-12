@@ -1,0 +1,86 @@
+<div id="rigPanel" hidden>
+  <div class="spread">
+    <h1>Can both arms follow the target?</h1>
+    <div class="tools" role="group" aria-label="Rig scenario">
+      <button id="rigNominal" aria-pressed="true">Normal</button>
+      <button id="rigLimited" aria-pressed="false">Low energy</button>
+      <button id="rigOutage" aria-pressed="false">Power cut</button>
+    </div>
+  </div>
+  <div class="grid">
+    <div class="rigStage">
+      <div class="twin">
+        <div class="rigHud"><small>R5 &nbsp; / &nbsp; SIMULATION</small><small id="rigMode"></small></div>
+        <canvas id="rigCanvas" tabindex="0" aria-label="R5 digital display. Drag or use the arrow keys to turn the view."></canvas>
+        <div class="rigHud rigBase"><span id="rigLayer">Full display</span><span id="rigPairTag"></span></div>
+      </div>
+      <div class="row rigSeek">
+        <button id="rigPlay">Play</button>
+        <button id="rigPrev" aria-label="Previous sample">−</button>
+        <input id="rigTime" type="range" aria-label="Rig time in seconds" min="0" max="12" step=".1" value="0">
+        <button id="rigNext" aria-label="Next sample">+</button>
+        <span id="rigClock"></span>
+      </div>
+      <div class="tools rigViews" role="group" aria-label="Display layer">
+        <button id="rigFull" aria-pressed="true">Full suit</button>
+        <button id="rigFrame" aria-pressed="false">Frame</button>
+        <button id="rigBody" aria-pressed="false">Wearer</button>
+        <button id="rigColour" aria-pressed="false">Contacts</button>
+        <button id="rigReset">Reset view</button>
+      </div>
+      <p id="rigLegend">Drag the model to turn it. Press + or − to inspect one sample at a time.</p>
+    </div>
+    <aside>
+      <section>
+        <h2>Shoulder movement</h2>
+        <p id="rigPrompt"></p>
+        <div class="rigAngles">
+          <span>Angle</span><span>Target</span><span>Simulated</span>
+          <span>Right</span><span id="rigRightGoal"></span><span id="rigRight"></span>
+          <span>Left</span><span id="rigLeftGoal"></span><span id="rigLeft"></span>
+        </div>
+        <div id="rigPlot">
+          <svg role="img" aria-label="Shoulder angles over twelve seconds" viewBox="0 0 360 96" preserveAspectRatio="none">
+            <path class="guide" d="M0 1H360M0 48H360M0 95H360M120 0V96M240 0V96"/>
+            <path id="rigRightPlan" class="rPlan"/>
+            <path id="rigLeftPlan" class="rPlan"/>
+            <path id="rigRightPath" class="rActual"/>
+            <path id="rigLeftPath" class="rActual"/>
+            <path id="rigCursor"/>
+          </svg>
+          <div class="rigTicks"><span>0 s</span><span>4 s</span><span>8 s</span><span>12 s</span></div>
+        </div>
+        <div class="rigKey"><span>Right</span><span>Left</span><span>Targets</span></div>
+        <button id="rigWorst">Largest angle error</button>
+      </section>
+      <section>
+        <div class="bar"><h2>Shared energy</h2><small id="rigSupply"></small></div>
+        <div class="rigMeter" aria-hidden="true"><div id="rigFill"></div></div>
+        <div class="rigReadings">
+          <span>Remaining</span><span id="rigAvailable"></span>
+          <span>Mean draw over last step</span><span id="rigWatts"></span>
+          <span>Temperature rise, R / L</span><span id="rigRise"></span>
+        </div>
+      </section>
+      <section>
+        <h2>Surface contacts</h2>
+        <div class="rigReadings">
+          <span>Wearer and equipment</span><span id="rigWearerCount"></span>
+          <span>Equipment pairs new since rest</span><span id="rigEquipmentCount"></span>
+        </div>
+        <select id="rigFocus" aria-label="Isolate a current surface contact"></select>
+        <button id="rigProblem">First contact</button>
+        <p id="rigFine"></p>
+        <p id="rigEvent" aria-live="polite"></p>
+      </section>
+    </aside>
+  </div>
+  <div class="foot">
+    <details><summary>What does the rig simulate?</summary>
+      <p>The Rust model moves two shoulder pivots on a simulated tabletop rig. The R5 drawing follows the resulting angles. The target angles are commands. The solid curves show how far the pivots actually move in the model.</p>
+      <p>The viewer checks recorded surfaces every 0.1 s. A pair includes both crossing and touching surfaces. Contact colours apply to whole groups. Orange and blue do not indicate the location or severity of a collision.</p>
+      <p>The motor draws energy from a shared source. Mean draw uses the change in energy over the previous 0.1 seconds. The loads are assumptions. No person or physical rig was tested. The contact results do not feed forces back to the pivots.</p>
+    </details>
+    <footer>KESTREL MARK I &nbsp; / &nbsp; R5 DIGITAL STUDY<br>Two shoulder angles, 121 samples per scenario<br>No fit, comfort or protection assessment</footer>
+  </div>
+</div>

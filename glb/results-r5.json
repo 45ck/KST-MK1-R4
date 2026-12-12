@@ -1,0 +1,545 @@
+{
+  "file": "Kestrel-HX-R5.glb",
+  "bytes": 7284828,
+  "sha256": "2dc33cd298d8e1d244e3255a42e7eaba733ac7f74f2222e39a75cd52bef59124",
+  "sources": {
+    "r5.npz": "a256a9240602a46f7dd3197c3c6fee58d607f0f1e725262411edf0982df8036b",
+    "parts.json": "156dd8652bc05a5414c2770f812b4dc828cf1e7f940b61e706d73893bd620397"
+  },
+  "scope": "Kestrel Mark I visual study only. Static digital mesh. No physical performance, fit or protection verified.",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "nodes": 74,
+  "triangles": 66732,
+  "materials": 4,
+  "animations": 0,
+  "topology": "Each source triangle in group order, all three vertices and winding preserved.",
+  "position": "All float32 metre coordinates matched the metric conversion exactly.",
+  "max_axis_error_mm": 9.34600830078125e-05,
+  "colours": "Every vertex matched its original sRGB bytes.",
+  "normals": "All face normals match the decoded winding within 1e-6 per component.",
+  "negative_control": "Rejected 1 mm displacement of one vertex. Passed on unmodified GLB.",
+  "status": "PASS",
+  "zero_area_faces": 0,
+  "reversed_faces": 0,
+  "groups": [
+    {
+      "id": 0,
+      "layer": "wearer",
+      "name": "Pilot • flight garment",
+      "triangles": 1896,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 1,
+      "layer": "wearer",
+      "name": "Pilot • neck and collar",
+      "triangles": 648,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 2,
+      "layer": "wearer",
+      "name": "Right leg • flight suit",
+      "triangles": 1248,
+      "max_error_mm": 3.910064697265625e-05
+    },
+    {
+      "id": 3,
+      "layer": "wearer",
+      "name": "Right foot • soft boot",
+      "triangles": 400,
+      "max_error_mm": 7.152557373046875e-06
+    },
+    {
+      "id": 4,
+      "layer": "wearer",
+      "name": "Right arm • sleeve",
+      "triangles": 1140,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 5,
+      "layer": "wearer",
+      "name": "Right hand • glove",
+      "triangles": 732,
+      "max_error_mm": 2.956390380859375e-05
+    },
+    {
+      "id": 6,
+      "layer": "wearer",
+      "name": "Left leg • flight suit",
+      "triangles": 1248,
+      "max_error_mm": 3.910064697265625e-05
+    },
+    {
+      "id": 7,
+      "layer": "wearer",
+      "name": "Left foot • soft boot",
+      "triangles": 400,
+      "max_error_mm": 7.152557373046875e-06
+    },
+    {
+      "id": 8,
+      "layer": "wearer",
+      "name": "Left arm • sleeve",
+      "triangles": 1140,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 9,
+      "layer": "wearer",
+      "name": "Left hand • glove",
+      "triangles": 732,
+      "max_error_mm": 2.956390380859375e-05
+    },
+    {
+      "id": 10,
+      "layer": "wearer",
+      "name": "Pilot • face",
+      "triangles": 4716,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 11,
+      "layer": "wearer",
+      "name": "Pilot • hair",
+      "triangles": 2100,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 12,
+      "layer": "frame",
+      "name": "Dorsal spine",
+      "triangles": 1516,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 13,
+      "layer": "frame",
+      "name": "Chest harness",
+      "triangles": 4270,
+      "max_error_mm": 5.944720669504022e-05
+    },
+    {
+      "id": 14,
+      "layer": "frame",
+      "name": "Pelvic girdle",
+      "triangles": 1382,
+      "max_error_mm": 5.9285659290253534e-05
+    },
+    {
+      "id": 15,
+      "layer": "frame",
+      "name": "Pack cradle",
+      "triangles": 484,
+      "max_error_mm": 5.817413330078125e-05
+    },
+    {
+      "id": 16,
+      "layer": "frame",
+      "name": "Return reservoir",
+      "triangles": 1210,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 17,
+      "layer": "frame",
+      "name": "Pump housing",
+      "triangles": 1552,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 18,
+      "layer": "frame",
+      "name": "Right shoulder rocker",
+      "triangles": 624,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 19,
+      "layer": "frame",
+      "name": "Right upper-arm strut",
+      "triangles": 1876,
+      "max_error_mm": 5.947960607954883e-05
+    },
+    {
+      "id": 20,
+      "layer": "frame",
+      "name": "Right elbow and forearm",
+      "triangles": 1652,
+      "max_error_mm": 5.926388189436693e-05
+    },
+    {
+      "id": 21,
+      "layer": "frame",
+      "name": "Right wrist cuff",
+      "triangles": 832,
+      "max_error_mm": 2.957649405743723e-05
+    },
+    {
+      "id": 22,
+      "layer": "frame",
+      "name": "Right hip ring",
+      "triangles": 970,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 23,
+      "layer": "frame",
+      "name": "Right thigh cylinder",
+      "triangles": 1284,
+      "max_error_mm": 5.245208740234375e-05
+    },
+    {
+      "id": 24,
+      "layer": "frame",
+      "name": "Right knee and shin",
+      "triangles": 1702,
+      "max_error_mm": 2.956390380859375e-05
+    },
+    {
+      "id": 25,
+      "layer": "frame",
+      "name": "Right ankle stirrup",
+      "triangles": 944,
+      "max_error_mm": 1.4781951904296875e-05
+    },
+    {
+      "id": 26,
+      "layer": "frame",
+      "name": "Left shoulder rocker",
+      "triangles": 624,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 27,
+      "layer": "frame",
+      "name": "Left upper-arm strut",
+      "triangles": 1906,
+      "max_error_mm": 5.9574432043518755e-05
+    },
+    {
+      "id": 28,
+      "layer": "frame",
+      "name": "Left elbow and forearm",
+      "triangles": 1664,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 29,
+      "layer": "frame",
+      "name": "Left wrist cuff",
+      "triangles": 836,
+      "max_error_mm": 2.956390380859375e-05
+    },
+    {
+      "id": 30,
+      "layer": "frame",
+      "name": "Left hip ring",
+      "triangles": 974,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 31,
+      "layer": "frame",
+      "name": "Left thigh cylinder",
+      "triangles": 1298,
+      "max_error_mm": 5.245208740234375e-05
+    },
+    {
+      "id": 32,
+      "layer": "frame",
+      "name": "Left knee and shin",
+      "triangles": 1704,
+      "max_error_mm": 2.956390380859375e-05
+    },
+    {
+      "id": 33,
+      "layer": "frame",
+      "name": "Left ankle stirrup",
+      "triangles": 940,
+      "max_error_mm": 1.4781951904296875e-05
+    },
+    {
+      "id": 34,
+      "layer": "shell",
+      "name": "Right chest shell",
+      "triangles": 610,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 35,
+      "layer": "shell",
+      "name": "Right collar arc",
+      "triangles": 342,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 36,
+      "layer": "shell",
+      "name": "Right side ribs",
+      "triangles": 482,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 37,
+      "layer": "shell",
+      "name": "Left chest shell",
+      "triangles": 658,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 38,
+      "layer": "shell",
+      "name": "Left collar arc",
+      "triangles": 350,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 39,
+      "layer": "shell",
+      "name": "Left side ribs",
+      "triangles": 468,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 40,
+      "layer": "shell",
+      "name": "Chest bridge",
+      "triangles": 222,
+      "max_error_mm": 5.626678466796875e-05
+    },
+    {
+      "id": 41,
+      "layer": "shell",
+      "name": "Abdominal segment 1",
+      "triangles": 212,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 42,
+      "layer": "shell",
+      "name": "Abdominal segment 2",
+      "triangles": 212,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 43,
+      "layer": "shell",
+      "name": "Abdominal segment 3",
+      "triangles": 212,
+      "max_error_mm": 5.817413330078125e-05
+    },
+    {
+      "id": 44,
+      "layer": "shell",
+      "name": "Abdominal segment 4",
+      "triangles": 212,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 45,
+      "layer": "shell",
+      "name": "Pelvic arch",
+      "triangles": 240,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 46,
+      "layer": "shell",
+      "name": "Right hip guard",
+      "triangles": 120,
+      "max_error_mm": 5.7220458984375e-05
+    },
+    {
+      "id": 47,
+      "layer": "shell",
+      "name": "Left hip guard",
+      "triangles": 120,
+      "max_error_mm": 5.817413330078125e-05
+    },
+    {
+      "id": 48,
+      "layer": "shell",
+      "name": "Right shoulder dome",
+      "triangles": 982,
+      "max_error_mm": 5.940331857345882e-05
+    },
+    {
+      "id": 49,
+      "layer": "shell",
+      "name": "Right bicep shell",
+      "triangles": 566,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 50,
+      "layer": "shell",
+      "name": "Right elbow bezel",
+      "triangles": 240,
+      "max_error_mm": 5.7220458984375e-05
+    },
+    {
+      "id": 51,
+      "layer": "shell",
+      "name": "Right forearm shell",
+      "triangles": 932,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 52,
+      "layer": "shell",
+      "name": "Left shoulder dome",
+      "triangles": 974,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 53,
+      "layer": "shell",
+      "name": "Left bicep shell",
+      "triangles": 566,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 54,
+      "layer": "shell",
+      "name": "Left elbow bezel",
+      "triangles": 240,
+      "max_error_mm": 5.817413330078125e-05
+    },
+    {
+      "id": 55,
+      "layer": "shell",
+      "name": "Left forearm shell",
+      "triangles": 932,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 56,
+      "layer": "shell",
+      "name": "Right thigh shell",
+      "triangles": 840,
+      "max_error_mm": 2.956390380859375e-05
+    },
+    {
+      "id": 57,
+      "layer": "shell",
+      "name": "Right outer thigh vane",
+      "triangles": 156,
+      "max_error_mm": 2.86102294921875e-05
+    },
+    {
+      "id": 58,
+      "layer": "shell",
+      "name": "Right knee shell",
+      "triangles": 242,
+      "max_error_mm": 2.86102294921875e-05
+    },
+    {
+      "id": 59,
+      "layer": "shell",
+      "name": "Right shin shell",
+      "triangles": 784,
+      "max_error_mm": 1.4781951904296875e-05
+    },
+    {
+      "id": 60,
+      "layer": "shell",
+      "name": "Right ankle cuff",
+      "triangles": 252,
+      "max_error_mm": 1.4066696166992188e-05
+    },
+    {
+      "id": 61,
+      "layer": "shell",
+      "name": "Right boot",
+      "triangles": 1060,
+      "max_error_mm": 1.430511474609375e-05
+    },
+    {
+      "id": 62,
+      "layer": "shell",
+      "name": "Left thigh shell",
+      "triangles": 840,
+      "max_error_mm": 2.956390380859375e-05
+    },
+    {
+      "id": 63,
+      "layer": "shell",
+      "name": "Left outer thigh vane",
+      "triangles": 156,
+      "max_error_mm": 2.86102294921875e-05
+    },
+    {
+      "id": 64,
+      "layer": "shell",
+      "name": "Left knee shell",
+      "triangles": 242,
+      "max_error_mm": 2.86102294921875e-05
+    },
+    {
+      "id": 65,
+      "layer": "shell",
+      "name": "Left shin shell",
+      "triangles": 784,
+      "max_error_mm": 1.4781951904296875e-05
+    },
+    {
+      "id": 66,
+      "layer": "shell",
+      "name": "Left ankle cuff",
+      "triangles": 252,
+      "max_error_mm": 1.4066696166992188e-05
+    },
+    {
+      "id": 67,
+      "layer": "shell",
+      "name": "Left boot",
+      "triangles": 1060,
+      "max_error_mm": 1.430511474609375e-05
+    },
+    {
+      "id": 68,
+      "layer": "helmet",
+      "name": "Carbon hood",
+      "triangles": 624,
+      "max_error_mm": 5.7220458984375e-05
+    },
+    {
+      "id": 69,
+      "layer": "helmet",
+      "name": "Crown plates",
+      "triangles": 440,
+      "max_error_mm": 9.34600830078125e-05
+    },
+    {
+      "id": 70,
+      "layer": "helmet",
+      "name": "Mirrored faceplate",
+      "triangles": 520,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 71,
+      "layer": "helmet",
+      "name": "Jaw and neck guard",
+      "triangles": 672,
+      "max_error_mm": 5.91278076171875e-05
+    },
+    {
+      "id": 72,
+      "layer": "helmet",
+      "name": "Side terminal R",
+      "triangles": 592,
+      "max_error_mm": 5.817413330078125e-05
+    },
+    {
+      "id": 73,
+      "layer": "helmet",
+      "name": "Side terminal L",
+      "triangles": 680,
+      "max_error_mm": 5.817413330078125e-05
+    }
+  ]
+}

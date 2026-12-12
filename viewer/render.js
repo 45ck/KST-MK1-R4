@@ -3,17 +3,18 @@ const Studio=(()=>{
 const clamp=(x,a,b)=>Math.max(a,Math.min(x,b));
 function load(model){
  const b64=atob(model.packed),u8=new Uint8Array(b64.length);for(let i=0;i<b64.length;i++)u8[i]=b64.charCodeAt(i);
- if(b64.length!==20*model.total)throw Error('Incorrect triangle count');
+ const full=model.encoding==='xyzrgb32', stride=full?40:20;
+ if(b64.length!==stride*model.total)throw Error('Incorrect triangle count');
  const b=new DataView(u8.buffer);let t=0;
  const groups=model.parts.map(part=>{
    const v=new Float32Array(part.count*9),n=new Float32Array(v.length),c=new Float32Array(v.length);
    for(let j=0;j<v.length;j+=9){
-     const colour=model.palette[b.getUint16(t+18,true)];
-     for(let k=0;k<9;k++){v[j+k]=b.getInt16(t+2*k,true)/20+part.origin[k%3];c[j+k]=colour[k%3]/255}
+     const colour=model.palette[full?b.getFloat32(t+36,true):b.getUint16(t+18,true)];
+     for(let k=0;k<9;k++){v[j+k]=full?b.getFloat32(t+4*k,true):b.getInt16(t+2*k,true)/20+part.origin[k%3];c[j+k]=colour[k%3]/255}
      const ax=v[j+3]-v[j],ay=v[j+4]-v[j+1],az=v[j+5]-v[j+2],bx=v[j+6]-v[j],by=v[j+7]-v[j+1],bz=v[j+8]-v[j+2];
      const nx=ay*bz-az*by,ny=az*bx-ax*bz,nz=ax*by-ay*bx,norm=Math.hypot(nx,ny,nz)||1;
      for(let k=j;k<j+9;k+=3){n[k]=nx/norm;n[k+1]=ny/norm;n[k+2]=nz/norm}
-     t+=20;
+     t+=stride;
    }
    return {v,n,c,id:part.id};
  });

@@ -1,0 +1,21 @@
+{
+  "blender": "4.3.2",
+  "file": "Kestrel-HX-R5.glb",
+  "sha256": "2dc33cd298d8e1d244e3255a42e7eaba733ac7f74f2222e39a75cd52bef59124",
+  "objects": 74,
+  "triangles": 66732,
+  "actions": 0,
+  "groups_per_material": {
+    "wearer": 12,
+    "frame": 22,
+    "shell": 34,
+    "helmet": 6
+  },
+  "status": "PASS",
+  "corners_checked": 200196,
+  "zero_area_faces": 0,
+  "reversed_faces": 0,
+  "minimum_area_mm2": 0.00016133204673103975,
+  "max_axis_error_mm": 9.34600830078125e-05,
+  "colours": "All imported sRGB corner bytes matched."
+}

@@ -44,7 +44,11 @@ fn outlines() -> Result<BTreeMap<&'static str, Outline>, String> {
         hull.height = height;
         hull.points.push((number(x)?, number(y)?));
     }
-    if map.len() != 5 || map.values().any(|h| h.points.len() < 3) {
+    let expected = ["mesh", "large", "linked", "stable", "review", "r5"];
+    if map.len() != expected.len()
+        || expected.iter().any(|key| !map.contains_key(key))
+        || map.values().any(|h| h.points.len() < 3)
+    {
         return Err("Incomplete display profiles".into());
     }
     Ok(map)
@@ -132,6 +136,7 @@ fn compare(cases: &str) -> Result<String, String> {
     let mut ids = BTreeSet::new();
     let mut max_error: f64 = 0.0;
     let mut clear = 0;
+    let mut r5_cases = 0;
     for (i, line) in cases.lines().enumerate().skip(1) {
         let row = line.split(',').collect::<Vec<_>>();
         let [name, yaw, w, h, d, l, r, t, status] = row[..] else {
@@ -148,27 +153,34 @@ fn compare(cases: &str) -> Result<String, String> {
         if !ids.insert((name, yaw, w, h, d)) {
             return Err(format!("Repeated case {i}"));
         }
-        let outline = hulls.get(name).ok_or("Unknown display")?;
-        let bounds = if yaw == "full turn" {
-            outline.sweep(0.0, 90.0)?
+        let (start, end) = if yaw == "full turn" {
+            (0.0, 90.0)
         } else {
             let a = number(yaw)?;
-            outline.sweep(a, a)?
+            (a, a)
         };
-        let gaps = bounds.gaps(number(w)?, number(h)?, number(d)?);
         let expected = [number(l)?, number(r)?, number(t)?];
-        for (a, b) in gaps.into_iter().zip(expected) {
-            max_error = max_error.max((a - b).abs())
-        }
-        if max_error > 5.01e-7 || verdict(gaps) != status {
-            return Err(format!("Projection mismatch at case {i}"));
+        // The full R5 vertex calculation in aperture/footprints.py independently
+        // verifies that the 400 R4 reference cases still apply to the R5 hull.
+        let r5 = (name == "review").then_some("r5");
+        for profile in std::iter::once(name).chain(r5) {
+            let outline = hulls.get(profile).ok_or("Unknown display")?;
+            let bounds = outline.sweep(start, end)?;
+            let gaps = bounds.gaps(number(w)?, number(h)?, number(d)?);
+            for (a, b) in gaps.into_iter().zip(expected) {
+                max_error = max_error.max((a - b).abs())
+            }
+            if max_error > 5.01e-7 || verdict(gaps) != status {
+                return Err(format!("Projection mismatch at case {i} ({profile})"));
+            }
+            r5_cases += usize::from(profile == "r5");
         }
         clear += usize::from(status == "clear");
     }
-    if ids.len() != 2000 || clear != 1260 {
+    if ids.len() != 2000 || clear != 1260 || r5_cases != 400 {
         return Err("Unexpected projection coverage".into());
     }
-    Ok(format!("Display: 2,000 projections agree with the Python mesh study, maximum rounded gap difference {max_error:.3e} mm"))
+    Ok(format!("Display: 2,000 original projections and 400 R5 projections agree with the Python mesh study, maximum rounded gap difference {max_error:.3e} mm"))
 }
 
 pub fn check() -> Result<String, String> {
@@ -176,10 +188,15 @@ pub fn check() -> Result<String, String> {
 }
 
 pub fn run(args: &[String]) -> Result<String, String> {
-    const HELP: &str = "turn [width_mm height_mm shift_mm [start_deg end_deg]]";
+    const HELP: &str = "turn [r4|r5] [width_mm height_mm shift_mm [start_deg end_deg]]";
     if matches!(args,[s] if s=="--help") {
         return Ok(HELP.into());
     }
+    let (profile, label, args) = match args.split_first() {
+        Some((s, rest)) if s == "r5" => ("r5", "R5", rest),
+        Some((s, rest)) if s == "r4" => ("review", "R4", rest),
+        _ => ("review", "R4", args),
+    };
     if !matches!(args.len(), 0 | 3 | 5) {
         return Err(HELP.into());
     }
@@ -193,17 +210,49 @@ pub fn run(args: &[String]) -> Result<String, String> {
     }
     let profiles = outlines()?;
     let e = profiles
-        .get("review")
-        .ok_or("Missing R4 footprint")?
+        .get(profile)
+        .ok_or("Missing display footprint")?
         .sweep(a, b)?;
     let gaps = e.gaps(w, h, d);
     let [left, right, top] = gaps;
-    Ok(format!("R4 display, {a} to {b} deg, {w} x {h} mm, shift {d} mm: {}\nMinimum left {left:.6} mm at {:.4} deg, right {right:.6} mm at {:.4} deg, top {top:.6} mm\nRigid projection only. Excludes wearer motion, opening depth and physical tolerances.",verdict(gaps),e.left_at,e.right_at))
+    Ok(format!("{label} display, {a} to {b} deg, {w} x {h} mm, shift {d} mm: {}\nMinimum left {left:.6} mm at {:.4} deg, right {right:.6} mm at {:.4} deg, top {top:.6} mm\nRigid projection only. Excludes wearer motion, opening depth and physical tolerances.",verdict(gaps),e.left_at,e.right_at))
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn r5_cli_keeps_the_default_at_r4() {
+        let usage = run(&["--help".into()]).unwrap();
+        assert!(usage.contains("[r4|r5]"));
+        let default = run(&[]).unwrap();
+        assert!(default.starts_with("R4 display"));
+        assert_eq!(default, run(&["r4".into()]).unwrap());
+        let args = ["r5", "1000", "2100", "10", "0", "90"].map(String::from);
+        let result = run(&args).unwrap();
+        assert!(result.starts_with("R5 display"));
+        assert!(result.contains("right -1.106630 mm at 12.2085 deg"));
+        assert_eq!(result, run(&["r5".into()]).unwrap());
+        assert!(run(&["r5".into(), "1000".into()]).is_err());
+        assert!(run(&["r6".into()]).is_err());
+    }
+
+    #[test]
+    fn r5_matches_full_mesh_quarter_turn() {
+        // Unreduced R5 vertex projections from aperture/footprints.py.
+        let hulls = outlines().unwrap();
+        let outline = &hulls["r5"];
+        let e = outline.sweep(0., 90.).unwrap();
+        assert!((e.left + 480.).abs() < 1e-9);
+        assert!((e.right - 491.106_630_243_351_1).abs() < 1e-9);
+        assert!((e.right_at - 12.208_513_454_536_622).abs() < 1e-9);
+        assert_eq!(e.left_at, 0.);
+        assert_eq!(e.height, 2034.);
+        assert_eq!(verdict(e.gaps(1000., 2100., 10.)), "overlap");
+        assert_eq!(verdict(e.gaps(1000., 2100., 0.)), "clear");
+        assert_eq!(verdict(e.gaps(1000., 2100., 500. - e.right)), "touch");
+    }
 
     #[test]
     fn endpoint_only_check_misses_overlap() {

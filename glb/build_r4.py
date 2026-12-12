@@ -1,6 +1,6 @@
-"""Static metric glTF for the R4 public visual study. Requires NumPy only."""
+"""Static metric glTF for the public visual study. Pass --r5 for the CSG revision. Requires NumPy only."""
 from pathlib import Path
-import hashlib, json, struct, sys
+import argparse, hashlib, json, struct
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent
@@ -8,17 +8,22 @@ SRC = ROOT.parent / "fit"
 OUT = ROOT.parent / "assets" / "Kestrel-HX-R4.glb"
 FINISH = {"wearer": (.03,.73), "frame": (.53,.31), "shell": (.20,.44), "helmet": (.24,.31)}
 
-def build(src, out):
+def build(src, out, *, r5=False):
+    if not __debug__:
+        raise RuntimeError("Enable assertions")
+    revision = "R5" if r5 else "R4"
+    mesh = "r5.npz" if r5 else "review.npz"
+
     parts = json.loads((src / 'parts.json').read_text())
-    with np.load(src / 'review.npz') as z:
+    with np.load(src / mesh, allow_pickle=False) as z:
         xyz, rgb, groups = z['xyz'], z['rgb'], z['part']
     assert len(parts) == 74 and set(groups) == set(range(74))
-    doc = dict(asset=dict(version="2.0", generator="Project Kestrel / Mark I Genesis / HX R4"),
-               scene=0, scenes=[dict(name="Kestrel HX R4 • Kestrel Mark I visual study",nodes=list(range(len(parts))))],
+    doc = dict(asset=dict(version="2.0", generator=f"Project Kestrel / Mark I Genesis / HX {revision}"),
+               scene=0, scenes=[dict(name=f"Kestrel HX {revision} • Kestrel Mark I visual study",nodes=list(range(len(parts))))],
                nodes=[], meshes=[], materials=[], accessors=[], bufferViews=[],
                extras=dict(scope="Kestrel Mark I visual study only. Static digital mesh. No physical performance, fit or protection verified.",
                            units="metres", up="Y", sha256={k:hashlib.sha256((src / k).read_bytes()).hexdigest()
-                                                          for k in ('review.npz','parts.json')}))
+                                                          for k in (mesh,'parts.json')}))
     data = bytearray()
     def attribute(values):
         a=np.ascontiguousarray(values, dtype='<f4').reshape(-1,3)
@@ -38,7 +43,17 @@ def build(src, out):
         pos=(xyz[keep][:,:,[0,2,1]] * np.array([.001,.001,-.001])).astype('<f4')
         tri=pos.astype(float)
         n=np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0])
-        n/=np.linalg.norm(n,axis=1,keepdims=True)
+        lengths=np.linalg.norm(n,axis=1,keepdims=True)
+        if not np.all(lengths > 0):
+            raise ValueError(f"Zero-area face in exported group {i+1}")
+        # The metric transform rotates the model. Compare in the same axes.
+        source=xyz[keep].astype(float)
+        reference=np.cross(source[:,1]-source[:,0],source[:,2]-source[:,0])
+        rotated=reference[:,[0,2,1]]*[1,1,-1]
+        flipped=np.flatnonzero(np.sum(rotated*n,axis=1)<=0)
+        if flipped.size:
+            raise ValueError(f"Face orientation changed at {np.flatnonzero(keep)[flipped].tolist()}")
+        n/=lengths
         c=rgb[keep]/255.
         c=np.where(c<=.04045,c/12.92,((c+.055)/1.055)**2.4)
         attrs=dict(POSITION=attribute(pos), NORMAL=attribute(n.repeat(3,axis=0)), COLOR_0=attribute(c.repeat(3,axis=0)))
@@ -56,4 +71,10 @@ def build(src, out):
     print(out, len(stream), hashlib.sha256(stream).hexdigest())
 
 if __name__=='__main__':
-    build(Path(sys.argv[1]) if len(sys.argv)>1 else SRC, Path(sys.argv[2]) if len(sys.argv)>2 else OUT)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--r5", action="store_true")
+    parser.add_argument("src", nargs="?", type=Path, default=SRC)
+    parser.add_argument("out", nargs="?", type=Path)
+    args = parser.parse_args()
+    dest = OUT.with_name("Kestrel-HX-R5.glb") if args.r5 else OUT
+    build(args.src, args.out or dest, r5=args.r5)
