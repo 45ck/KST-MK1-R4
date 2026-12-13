@@ -1,0 +1,3 @@
+{"schema_version":"1.0.0","wearer_id":"syn-small","synthetic":true,"stature_mm":1650,"shoulder_breadth_mm":390,"chest_depth_mm":220,"mass_kg":62,"source":"public bounded demonstration; not measured from a person","uncertainty":{"length_mm":10,"mass_kg":2}}
+{"schema_version":"1.0.0","wearer_id":"syn-reference","synthetic":true,"stature_mm":1800,"shoulder_breadth_mm":440,"chest_depth_mm":250,"mass_kg":82,"source":"public bounded demonstration; not measured from a person","uncertainty":{"length_mm":10,"mass_kg":2}}
+{"schema_version":"1.0.0","wearer_id":"syn-large","synthetic":true,"stature_mm":2050,"shoulder_breadth_mm":520,"chest_depth_mm":310,"mass_kg":118,"source":"public bounded demonstration; not measured from a person","uncertainty":{"length_mm":15,"mass_kg":3}}

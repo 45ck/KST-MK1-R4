@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/45ck/KST-MK1-R4/blob/main/schemas/motion-trace.schema.json",
+  "title": "Kestrel synthetic joint-motion trace",
+  "description": "A synthetic kinematic input. It does not establish human range, comfort, force or injury risk.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "motion_id", "joint", "synthetic", "source", "samples"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "motion_id": {"type": "string", "minLength": 1},
+    "joint": {"type": "string", "minLength": 1},
+    "synthetic": {"const": true},
+    "source": {"type": "string", "minLength": 1},
+    "samples": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["time_s", "angle_deg", "angular_velocity_deg_s", "lower_deg", "upper_deg"],
+        "properties": {
+          "time_s": {"type": "number", "minimum": 0, "maximum": 600},
+          "angle_deg": {"type": "number", "minimum": -180, "maximum": 180},
+          "angular_velocity_deg_s": {"type": "number", "minimum": -1000, "maximum": 1000},
+          "lower_deg": {"type": "number", "minimum": -180, "maximum": 180},
+          "upper_deg": {"type": "number", "minimum": -180, "maximum": 180}
+        }
+      }
+    }
+  }
+}

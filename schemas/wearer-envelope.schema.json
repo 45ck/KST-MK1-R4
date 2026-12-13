@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/45ck/KST-MK1-R4/blob/main/schemas/wearer-envelope.schema.json",
+  "title": "Kestrel synthetic wearer envelope",
+  "description": "A bounded public geometry envelope. It is not a measured person or a biomechanical model.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "wearer_id",
+    "synthetic",
+    "stature_mm",
+    "shoulder_breadth_mm",
+    "chest_depth_mm",
+    "mass_kg",
+    "source",
+    "uncertainty"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "wearer_id": {"type": "string", "minLength": 1},
+    "synthetic": {"const": true},
+    "stature_mm": {"type": "number", "minimum": 1200, "maximum": 2300},
+    "shoulder_breadth_mm": {"type": "number", "minimum": 250, "maximum": 700},
+    "chest_depth_mm": {"type": "number", "minimum": 120, "maximum": 500},
+    "mass_kg": {"type": "number", "minimum": 30, "maximum": 250},
+    "source": {"type": "string", "minLength": 1},
+    "uncertainty": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["length_mm", "mass_kg"],
+      "properties": {
+        "length_mm": {"type": "number", "minimum": 0, "maximum": 100},
+        "mass_kg": {"type": "number", "minimum": 0, "maximum": 20}
+      }
+    }
+  }
+}

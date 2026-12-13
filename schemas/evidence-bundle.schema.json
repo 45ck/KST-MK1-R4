@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/45ck/KST-MK1-R4/blob/main/schemas/evidence-bundle.schema.json",
+  "title": "Kestrel public evidence bundle manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "bundle_id",
+    "producer",
+    "classification",
+    "coordinate_system",
+    "units",
+    "validity_domain",
+    "limitations",
+    "files"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "bundle_id": {"type": "string", "minLength": 1},
+    "producer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["repository", "commit", "generated_at"],
+      "properties": {
+        "repository": {"type": "string", "minLength": 1},
+        "commit": {"type": "string", "pattern": "^[0-9A-Fa-f]{40}$"},
+        "generated_at": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"}
+      }
+    },
+    "classification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["synthetic", "personal_data", "clinical_claim", "physical_safety_claim"],
+      "properties": {
+        "synthetic": {"const": true},
+        "personal_data": {"const": false},
+        "clinical_claim": {"const": false},
+        "physical_safety_claim": {"const": false}
+      }
+    },
+    "coordinate_system": {"type": "string", "minLength": 1},
+    "units": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["length", "angle", "time", "mass"],
+      "properties": {
+        "length": {"const": "mm"},
+        "angle": {"const": "deg"},
+        "time": {"const": "s"},
+        "mass": {"const": "kg"}
+      }
+    },
+    "validity_domain": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "limitations": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "files": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "sha256", "bytes", "media_type", "schema"],
+        "properties": {
+          "path": {"type": "string", "minLength": 1},
+          "sha256": {"type": "string", "pattern": "^[0-9A-Fa-f]{64}$"},
+          "bytes": {"type": "integer", "minimum": 0},
+          "media_type": {"const": "application/x-ndjson"},
+          "schema": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  }
+}

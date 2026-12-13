@@ -1,0 +1,44 @@
+name: Rust integration gate
+
+on:
+  pull_request:
+    paths:
+      - Cargo.toml
+      - Cargo.lock
+      - src/**
+      - schemas/**
+      - fixtures/synthetic/kestrel-integration-v1/**
+      - .github/workflows/rust-integration.yml
+  push:
+    branches: [main]
+    paths:
+      - Cargo.toml
+      - Cargo.lock
+      - src/**
+      - schemas/**
+      - fixtures/synthetic/kestrel-integration-v1/**
+      - .github/workflows/rust-integration.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@1.85.1
+        with:
+          components: rustfmt, clippy
+      - name: Format
+        run: cargo fmt --check
+      - name: Lint
+        run: cargo clippy --all-targets --locked --offline -- -D warnings
+      - name: Test
+        run: cargo test --release --locked --offline
+      - name: Check Rust studies
+        run: cargo run --release --locked --offline -- check
+      - name: Verify public synthetic bundle
+        run: cargo run --release --locked --offline -- integration-check fixtures/synthetic/kestrel-integration-v1
