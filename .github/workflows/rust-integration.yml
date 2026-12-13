@@ -7,6 +7,7 @@ on:
       - Cargo.lock
       - src/**
       - schemas/**
+      - formal/**
       - fixtures/synthetic/kestrel-integration-v1/**
       - .github/workflows/rust-integration.yml
   push:
@@ -16,6 +17,7 @@ on:
       - Cargo.lock
       - src/**
       - schemas/**
+      - formal/**
       - fixtures/synthetic/kestrel-integration-v1/**
       - .github/workflows/rust-integration.yml
   workflow_dispatch:
@@ -42,3 +44,21 @@ jobs:
         run: cargo run --release --locked --offline -- check
       - name: Verify public synthetic bundle
         run: cargo run --release --locked --offline -- integration-check fixtures/synthetic/kestrel-integration-v1
+
+  model-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Fetch pinned TLA+ tools
+        run: |
+          curl --fail --location --retry 3 \
+            --output "$RUNNER_TEMP/tla2tools.jar" \
+            https://github.com/tlaplus/tlaplus/releases/download/v1.7.4/tla2tools.jar
+          echo '936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88  '"$RUNNER_TEMP/tla2tools.jar" | sha256sum --check
+      - name: Model-check evidence release
+        run: node formal/check-evidence.cjs "$RUNNER_TEMP/tla2tools.jar"
