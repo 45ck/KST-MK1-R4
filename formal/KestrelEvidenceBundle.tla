@@ -65,7 +65,10 @@ Release == /\ state = "Verified"
                            physicalSafetyClaim, hashesVerified, schemasVerified,
                            hasWearers, hasMotions>>
 
-Next == Load \/ VerifyAccept \/ VerifyReject \/ Release
+Terminal == /\ state \in {"Rejected", "Released"}
+            /\ UNCHANGED vars
+
+Next == Load \/ VerifyAccept \/ VerifyReject \/ Release \/ Terminal
 
 Spec == Init
         /\ [][Next]_vars
