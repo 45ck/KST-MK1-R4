@@ -1,9 +1,10 @@
-use kestrel::{motor, pendulum, rig, turn};
+use kestrel::{integration, motor, pendulum, rig, turn};
 use std::io::{self, Write};
 use std::process::ExitCode;
 const HELP: &str = "Kestrel • desktop experiments and digital display geometry
 Usage: kestrel <command>
   check                               verify all Rust studies
+  integration-check <bundle-dir>      verify a public synthetic evidence bundle
   motor [steady|brake|load] [--voltage V] [--csv]
   pendulum [dry_mNm [damping_ratio [release_deg]]]
   turn [r4|r5] [width_mm height_mm shift_mm [start_deg end_deg]]
@@ -20,8 +21,10 @@ fn execute(args: &[String]) -> Result<String, String> {
             motor::check()?,
             turn::check()?,
             rig::check()?,
+            integration::check()?,
         ]
         .join("\n")),
+        "integration-check" => integration::run(params),
         "motor" => motor::run(params),
         "pendulum" => pendulum::run(params),
         "turn" => turn::run(params),

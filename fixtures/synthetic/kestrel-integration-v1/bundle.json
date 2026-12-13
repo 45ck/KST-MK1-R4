@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "bundle_id": "kestrel-public-synthetic-v1",
+  "producer": {
+    "repository": "45ck/KST-MK1-R4",
+    "commit": "a36d050ab65278c967be63642065f405f4effec1",
+    "generated_at": "2026-12-14T00:00:00Z"
+  },
+  "classification": {
+    "synthetic": true,
+    "personal_data": false,
+    "clinical_claim": false,
+    "physical_safety_claim": false
+  },
+  "coordinate_system": "right-handed; X forward; Y left; Z up",
+  "units": {
+    "length": "mm",
+    "angle": "deg",
+    "time": "s",
+    "mass": "kg"
+  },
+  "validity_domain": [
+    "public software integration",
+    "schema and provenance validation",
+    "kinematic input exchange"
+  ],
+  "limitations": [
+    "not measured from a person",
+    "not calibrated to human biomechanics",
+    "not evidence of fit, comfort, injury risk, strength or protection"
+  ],
+  "files": [
+    {
+      "path": "wearers.jsonl",
+      "sha256": "75fed1e2f26cf77750d9d8d13c8457a6601772ef227ac1ff2c10ffd494913469",
+      "bytes": 776,
+      "media_type": "application/x-ndjson",
+      "schema": "schemas/wearer-envelope.schema.json"
+    },
+    {
+      "path": "motions.jsonl",
+      "sha256": "5b3d0e377e75a83ee686dac1193ed5054bc8ee860f081aaf166cb702e3e65782",
+      "bytes": 3046,
+      "media_type": "application/x-ndjson",
+      "schema": "schemas/motion-trace.schema.json"
+    }
+  ]
+}
