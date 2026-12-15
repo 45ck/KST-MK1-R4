@@ -1,0 +1,17 @@
+[
+  {
+    "id": "DISC-001",
+    "issue": 6,
+    "question": "Can two clearance improvements jointly create earlier contact?",
+    "test": "Cross two geometry adjustments under identical digital motion paths. Compare the first contact with a separate mesh check.",
+    "decision": "Estimate clearance while moving",
+    "unit": "non-worn fixture and motion family",
+    "base": "static geometry",
+    "metric": "first-contact timing error",
+    "stop": "A moving fixture makes contact where predicted clearance was positive.",
+    "use": "Rank virtual designs by worst-case clearance. Simulation grants no wearable qualification.",
+    "grade": 0,
+    "status": "proposed",
+    "evidence": {}
+  }
+]
