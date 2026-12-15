@@ -98,3 +98,17 @@ A useful first contribution is a reproducible correction for pair 1/49 at the st
 ## Licences
 
 The software and technical documentation use [Apache 2.0](LICENSE). The original Kestrel visual assets and numerical datasets use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The included fonts retain their SIL Open Font Licences. See [NOTICE](NOTICE) for attribution and scope.
+
+## Research purpose
+
+This project separates two questions. **What explains the behaviour, and where does that explanation fail?** A reproducible finding, including a null result, has scientific value even without an immediate application.
+
+**Who benefits, and who can retain that value?** Follow the evidence across industries. Treat software as one possible tool. Demand for it can grow, shift to a service or disappear. The evidence can justify changing the business model or pursuing no opportunity.
+
+Two changes that improve static clearance may worsen contact during motion. Compare simpler geometry with added complexity and keep claims within the digital model.
+
+## Emergent properties
+
+**Can two clearance improvements jointly create earlier contact?** [DISC-001 · #6](https://github.com/45ck/KST-MK1-R4/issues/6) is an open research question. Cross two geometry adjustments under identical digital motion paths. Compare the first contact with a separate mesh check.
+
+Rank virtual designs by worst-case clearance. Simulation grants no wearable qualification. See the [discovery protocol](emergence/README.md) and [evidence register](emergence/register.json).
